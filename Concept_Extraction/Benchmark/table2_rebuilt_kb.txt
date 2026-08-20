@@ -1,0 +1,12 @@
+/Volumes/Mac_Studio_Ext/Repos/epicausal-graph/Concept_Extraction/leiden_semantic_consistency.py:94: RuntimeWarning: invalid value encountered in divide
+  sil = (b - a) / np.maximum(a, b)
+Patched load_all_kus() → single source C8_merged (OKU+CKU+ECKU, deduped)
+  (--use-merged) Loaded 569 reconciled OKUs from /Volumes/Mac_Studio_Ext/Repos/epicausal-graph/Concept_Extraction/KnowledgeBase/C8_merged/OKU
+  (--use-merged) loaded from C8_merged: 569 OKU, 431 CKU, 304 ECKU
+graph: 716 OKU nodes, 2043 edges | causal edges: 735
+
+method                      groups  cohesion  retention   chance   lift
+Leiden (modularity)             45     0.468      52.7%    10.8%   4.9x
+Random partition                45     0.447       6.3%     4.3%   1.4x
+Semantic k-means                45     0.607      10.6%     5.4%   2.0x
+EpiCausal (set-cover)          149     0.585      28.6%     9.2%   3.1x

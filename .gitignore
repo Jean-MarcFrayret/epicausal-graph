@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*env/
+
+# Corpus PDFs — not redistributable; papers are listed by DOI / arXiv ID in the paper
+Concept_Extraction/Corpus/
+Learning_From_Paper/GraphRAG*/input/
+
+# Generated artifacts — regenerable from the pipeline (see README "Reproduce")
+Concept_Extraction/KnowledgeBase/
+Concept_Extraction/Benchmark/*.json
+Concept_Extraction/Benchmark/*.pkl
+Learning_From_Paper/GraphRAG*/cache/
+Learning_From_Paper/GraphRAG*/output/
+Learning_From_Paper/GraphRAG*/logs/
+*.parquet
+
+# Raw stdout run logs stay local; the token/latency .jsonl.gz counters are published
+Concept_Extraction/logs/*
+!Concept_Extraction/logs/README.md
+!Concept_Extraction/logs/*.jsonl.gz
+
+nohup.out
+.DS_Store

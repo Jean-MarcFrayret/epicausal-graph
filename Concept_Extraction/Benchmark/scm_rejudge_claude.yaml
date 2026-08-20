@@ -1,0 +1,405 @@
+model: claude-sonnet-4-6
+conditions:
+  C3:
+    Q01:
+      quality: 5.0
+      reason: The candidate answer is comprehensive and accurate, covering the core
+        definition (demand variability amplification moving upstream), causes, measurement
+        (amplification ratio), consequences (excess inventory, stockouts, higher costs),
+        and mitigation strategies, all consistent with the reference answer.
+    Q02:
+      quality: 4.0
+      reason: The candidate correctly identifies the four classic causes (forecasting/demand
+        signal processing, order batching, price fluctuations, shortage gaming) and
+        adds lead times, information asymmetry, and behavioral factors, matching most
+        of the reference; it lacks some depth on mechanisms like safety-stock corrections,
+        pipeline inventory, and how causes interact, but is largely accurate and well-organized.
+    Q03:
+      quality: 4.0
+      reason: The candidate answer correctly covers the core definition, key elements
+        (redundancy, flexibility, visibility, risk management, contingency planning,
+        adaptability), and distinguishes robustness from resilience, but lacks the
+        reference's temporal framework (anticipation, resistance, response, recovery,
+        adaptation phases), specific metrics (time-to-survive, time-to-recover, cumulative
+        service-loss area), and the cost/efficiency trade-off point.
+    Q04:
+      quality: 5.0
+      reason: The candidate answer comprehensively covers the triple bottom line (environmental,
+        social, economic), key practices like responsible sourcing, emissions reduction,
+        labor rights, collaboration across supply chain tiers, and risk management,
+        aligning well with the reference's core content, though it doesn't explicitly
+        mention Scope 3 emissions or life-cycle perspective/burden shifting.
+    Q05:
+      quality: 4.0
+      reason: Covers most key contract types (buyback, revenue-sharing, quantity-flexibility,
+        sales-rebate, quantity discounts) with accurate descriptions, mentions double
+        marginalization and profit-sharing; minor gaps include wholesale-price contracts,
+        two-part tariffs, option/capacity-reservation contracts, and limited discussion
+        of risk allocation and coordination conditions.
+    Q06:
+      quality: 5.0
+      reason: The candidate answer is comprehensive and accurate, covering the core
+        definition, when it's used (demand uncertainty, high variability, inventory
+        optimization), all major types (manufacturing, assembly, packaging/labeling,
+        time, and even price postponement), the risk pooling mechanism implicitly
+        through demand uncertainty discussion, real-world examples, and the concept
+        of moving the differentiation point closer to the customer — matching or exceeding
+        the reference answer.
+    Q07:
+      quality: 4.0
+      reason: The candidate answer covers many key metric categories (customer service,
+        inventory, supplier performance, production/quality, delivery, environmental)
+        and aligns well with the reference, but lacks specific formulas (inventory
+        turnover, cash-to-cash cycle), misses financial/asset metrics (ROA, working
+        capital, margin), omits flexibility/resilience indicators, and doesn't mention
+        balanced scorecard frameworks like SCOR or the caution against optimizing
+        isolated metrics at the expense of total-system performance.
+    Q08:
+      quality: 4.0
+      reason: The candidate answer correctly distinguishes SCRM as a systematic process
+        versus resilience as a capability, covers key elements of both (risk identification,
+        assessment, mitigation; anticipate/prepare/respond/adapt), and notes their
+        complementary relationship. It misses some nuances from the reference such
+        as specific risk management tools (risk registers, probability-impact assessments),
+        specific resilience enablers like agility and collaboration, and the emphasis
+        on resilience handling unpredicted/low-probability high-impact events, but
+        is otherwise accurate and well-structured.
+    Q09:
+      quality: 4.0
+      reason: The candidate correctly identifies the core mechanism—signal processing
+        of downstream orders, safety stock amplification, lead time effects, and recursive
+        upstream compounding—but lacks the precise mathematical framing (order-up-to
+        logic, Oₜ = Dₜ + (Sₜ − Sₜ₋₁)) and the nuance about forecasting a forecast
+        or POS visibility limitations mentioned in the reference.
+    Q10:
+      quality: 4.0
+      reason: 'The candidate correctly identifies the core mechanism—batching creates
+        large infrequent orders that distort demand signals upstream—and mentions
+        cost/efficiency motivations and production volatility, but omits key details
+        from the reference: synchronized ordering cycles amplifying variability, specific
+        enablers (periodic review, end-of-period targets, MOQs), mitigation strategies
+        (staggered cycles, electronic ordering, smaller lots), and the local-vs-system
+        trade-off framing.'
+    Q11:
+      quality: 4.0
+      reason: The candidate answer correctly identifies the core mechanisms by which
+        information sharing reduces the bullwhip effect—reducing uncertainty, improving
+        coordination, addressing forecasting errors and information asymmetry, and
+        enabling better visibility—and mentions demand information sharing and technology
+        as facilitators. However, it lacks the reference's depth on specific mechanisms
+        (CPFR, VMI, POS sharing), the nuanced point that information availability
+        ≠ coordination, the conditions under which bullwhip can persist despite full
+        visibility (batching, promotions, behavioral biases), and the distinction
+        between biased forecasts vs. underlying sales/inventory data.
+    Q12:
+      quality: 5.0
+      reason: The candidate answer correctly explains the core mechanism—suppliers
+        allocating based on order size incentivizes over-ordering, inflated orders
+        misrepresent true demand, upstream managers misinterpret them as genuine surges
+        leading to overproduction, and when shortage eases orders collapse—matching
+        all key points in the reference, including mitigation strategies like historical
+        sales-based allocation and information sharing.
+    Q13:
+      quality: 4.0
+      reason: 'The candidate answer correctly identifies the core mechanisms—conflicting
+        objectives/metrics, suboptimal allocation, ownership disputes, and decentralized
+        structures—and aligns well with the reference''s key points about silos optimizing
+        local metrics at the expense of end-to-end performance. However, it misses
+        several important aspects from the reference: specific functional examples
+        (purchasing seeking volume discounts, production wanting long runs, sales
+        wanting maximum availability), the role of poor communication/incompatible
+        systems/weak master data, forecast bias, duplicated safety stocks, channel-fill
+        incentives vs. consumption-based metrics, and the remedies (S&OP, IBP, shared
+        metrics, executive sponsorship).'
+    Q14:
+      quality: 4.0
+      reason: The candidate correctly explains the core mechanism—buyback contracts
+        reduce retailer overage risk, transfer inventory risk to the supplier, and
+        incentivize larger orders to reach the supply-chain-optimal quantity—and mentions
+        calibrating w and b to coordinate. However, it lacks the explicit critical
+        fractile formulas and the mathematical condition for coordination that the
+        reference provides, and omits practical complications and profit-division
+        aspects.
+    Q15:
+      quality: 3.0
+      reason: The candidate correctly identifies interconnectedness, dependencies,
+        and cascading effects as drivers of propagation, but conflates the ripple
+        effect with the bullwhip effect (which the reference explicitly distinguishes
+        as separate phenomena), and omits key mechanisms like limited inventory buffers,
+        lean operations, hidden common suppliers, low visibility, and mitigation strategies
+        like multi-tier visibility and backup capacity.
+    Q16:
+      quality: 5.0
+      reason: 'The candidate answer accurately captures the key points: bullwhip is
+        less established at aggregate industry level, Cachon et al. (2007) found it
+        absent in most manufacturing and retail industries, aggregation bias causes
+        firm-level amplification to cancel out, and firm-level data shows much stronger
+        evidence (~65% of firms exhibit bullwhip), all consistent with the reference
+        answer.'
+    Q17:
+      quality: 3.0
+      reason: The candidate answer correctly identifies information sharing as a mitigation
+        mechanism and mentions some relevant factors (uncertainty reduction, forecasting
+        accuracy, IT enablement), but lacks the nuanced assessment of evidence strength
+        across analytical, simulation, experimental, and field study types, misses
+        the heterogeneity of field evidence, omits behavioral biases that persist
+        under full information, and doesn't address the difficulty of isolating information
+        sharing effects from other simultaneous changes—all key aspects of the reference
+        answer.
+    Q18:
+      quality: 4.0
+      reason: The candidate answer correctly identifies the unsettled nature of the
+        claim, highlights contextual moderators, implementation costs, trade-offs,
+        and coordination challenges, aligning well with the reference; however, it
+        lacks the reference's depth on specific performance dimensions, meta-analytic
+        evidence, methodological limitations (reverse causality, common-method bias,
+        publication bias), and the distinction among upstream/internal/downstream
+        practices.
+    Q19:
+      quality: 3.0
+      reason: The candidate correctly identifies VMI's mechanisms (decision transfer,
+        information sharing, coordination) and acknowledges implementation challenges,
+        but overstates confidence by calling it 'strong consensus' and a 'powerful
+        tool' without distinguishing between analytical/simulation evidence and weaker
+        field evidence, missing the reference's key nuance that field causal evidence
+        is limited, selection bias exists, and VMI can merely shift inventory upstream
+        rather than universally cure demand distortion.
+    Q20:
+      quality: 4.0
+      reason: The candidate answer correctly conveys the nuanced, cautious view of
+        the literature—acknowledging both utility and significant limitations of quantitative
+        models—and identifies key issues like restrictive assumptions, optimization-replication
+        trade-offs, and implementation gaps. However, it lacks the reference's specificity
+        about particular methods (stochastic programming, robust optimization, simulation,
+        Monte Carlo, etc.), validation approaches (out-of-sample tests, sensitivity
+        analysis, stress scenarios), and the explicit conclusion that models are decision
+        aids whose fitness must be validated for a stated purpose rather than universal
+        representations of supply-chain uncertainty.
+    Q21:
+      quality: 4.0
+      reason: The candidate answer covers the core rationale (interdependence, incentive
+        alignment, revenue sharing, bullwhip effect, demand forecasting, inventory
+        management, cost efficiency, risk resilience) and matches most reference points,
+        but lacks specifics on point-of-sale visibility, joint forecasting mechanisms
+        like VMI/CPFR, logistics gains, promotion/assortment planning, and the important
+        caveat about not merely shifting costs onto distributors.
+    Q22:
+      quality: 4.0
+      reason: The candidate correctly identifies the bullwhip effect as the primary
+        cause and covers key elements like demand variability, inventory behavior,
+        and production smoothing. However, it misses several important causes (order
+        batching, promotions/forward buying, rationing/shortage gaming, long lead
+        times, behavioral overreaction) and remedies (point-of-sale visibility, shared
+        demand signals, better forecasting, de-synchronized ordering, coordinated
+        promotions). The caution about not blindly smoothing production and the diagnostic
+        approach comparing echelons are also absent.
+    Q23:
+      quality: 3.0
+      reason: Covers the basic holding-cost vs. stockout trade-off and mentions production
+        smoothing, capital investment, bullwhip effect, and postponement, but misses
+        key reference concepts like centralized vs. decentralized pooling, echelon
+        positioning, push-pull/order-penetration point, safety stock drivers (demand/lead-time
+        uncertainty, service level, forecast error), distinct inventory roles (cycle,
+        safety, pipeline, seasonal, decoupling), and resilience/disruption considerations;
+        the answer is correct but shallow and incomplete relative to the reference.
+    Q24:
+      quality: 4.0
+      reason: The candidate answer covers most key concepts including diversification,
+        buffer stocks, visibility, contingency planning, and the distinction between
+        disruptions and ordinary variability, but lacks the reference's depth on specific
+        metrics (time-to-survive, time-to-recover), layered response framework (prevention/absorption/response/recovery),
+        sub-tier dependency mapping, and the emphasis on scenario thinking vs. distributional
+        forecasting for routine variability.
+    Q25:
+      quality: 4.0
+      reason: The candidate answer covers the main levers well (environmental, social,
+        economic/operational, governance) and aligns with the reference on key themes
+        like triple bottom line, circular economy, multi-tier management, transparency,
+        and ethical sourcing. However, it lacks the reference's critical discussion
+        of evidence quality—meta-analyses, heterogeneous effects, observational bias,
+        reverse causality, and the distinction between better-supported environmental/operational
+        outcomes versus weaker financial and social evidence—which is a significant
+        omission from the reference answer.
+  C8d:
+    Q01:
+      quality: 3.0
+      reason: 'Captures the core concept of upstream demand amplification but misses
+        key details: the multi-echelon nature (customers→retailers→distributors→manufacturers→suppliers),
+        the bullwhip ratio as a measure, root causes (ordering policies, delays, behavioral
+        responses), and the full range of consequences like shortages, unstable production,
+        and expediting costs.'
+    Q02:
+      quality: 4.0
+      reason: Covers the four classic causes correctly and adds forecast updating,
+        but misses lead times, information delays, and the interaction effects described
+        in the reference.
+    Q03:
+      quality: 3.0
+      reason: Captures some key elements (robustness, redundancy, flexibility) but
+        misses important temporal capabilities (anticipation, response, adaptation),
+        key enablers (visibility, risk awareness, contingency planning, collaboration,
+        alternative logistics), metrics, and the full definition covering performance
+        before/during/after disruptions.
+    Q04:
+      quality: 4.0
+      reason: Correctly captures the triple bottom line integration and multi-stakeholder
+        scope, but lacks detail on specific practices, Scope 3 emissions, life-cycle
+        perspective, burden shifting, and the distinction from green supply chain
+        management.
+    Q05:
+      quality: 3.0
+      reason: Covers several key contract types (buyback, revenue-sharing, quantity-discount,
+        sales-rebate, quantity-flexibility, options) but misses important concepts
+        like wholesale-price contracts and double marginalization, two-part tariffs,
+        capacity-reservation contracts, and the broader coordination theory including
+        profit allocation, information asymmetry, and participation constraints.
+    Q06:
+      quality: 3.0
+      reason: The candidate correctly defines postponement and its core mechanism
+        (delaying differentiation to gather demand info), but the conditions listed
+        are partially wrong or oddly specific—'random walk processes' and 'negatively
+        correlated demands' are not standard criteria, and 'medium capacity' is not
+        a recognized condition; the reference emphasizes uncertain demand, numerous
+        variants, common components, economical late customization, and customer tolerance
+        for lead time, which are largely missing.
+    Q07:
+      quality: 3.0
+      reason: Covers some correct categories (inventory, customer service, forecasting)
+        but lacks specific metrics like cash-to-cash cycle, on-time delivery rates,
+        cost components, SCOR framework, and the multidimensional/trade-off emphasis
+        of the reference.
+    Q08:
+      quality: 4.0
+      reason: Correctly captures the core distinction between risk management (identify/assess/mitigate)
+        and resilience (withstand/recover), and mentions key enablers like flexibility
+        and redundancy, but misses some depth on adaptation/learning, the complementary
+        nature of the concepts, and resilience's particular importance for unpredicted/cascading
+        events.
+    Q09:
+      quality: 3.0
+      reason: Captures the basic mechanism of interpreting downstream orders as demand
+        signals and mentions lead times and safety stock, but misses the precise order-up-to
+        logic (Oₜ = Dₜ + ΔSₜ), the multi-period inventory correction effect, and the
+        compounding 'forecasting a forecast' amplification across echelons.
+    Q10:
+      quality: 4.0
+      reason: Captures the core mechanism (batching creates surges, overlapping cycles
+        amplify variability) but omits causes of batching (fixed costs, MOQs, periodic
+        review) and remedies, which are part of the reference.
+    Q11:
+      quality: 4.0
+      reason: Captures the core mechanism correctly but omits important details like
+        specific mechanisms (VMI, CPFR, POS sharing), the caveat that information
+        sharing mitigates rather than eliminates bullwhip, and factors like batching/promotions/behavioral
+        biases that can sustain bullwhip even with full visibility.
+    Q12:
+      quality: 3.0
+      reason: Captures the core mechanism (proportional allocation incentivizes inflated
+        orders) but misses the downstream consequences (artificial collapse when supply
+        improves, phantom demand, investment distortions) and mitigation strategies,
+        and conflates 'proportional to order size' with the more precise 'proportional
+        to orders placed.'
+    Q13:
+      quality: 3.0
+      reason: Captures the core idea of misaligned incentives and local optimization
+        hurting overall performance, but misses important specifics like functional
+        silos (purchasing/sales/production/logistics/finance), poor communication/incompatible
+        systems, duplicated safety stocks, and remedies like S&OP/IBP.
+    Q14:
+      quality: 3.0
+      reason: Captures the basic intuition (risk transfer, aligning incentives, matching
+        profit functions) but lacks the critical fractile formula, the specific mechanics
+        of how parameters are chosen, and the nuances around participation constraints
+        and practical complications.
+    Q15:
+      quality: 3.0
+      reason: Captures the cascading/multi-tier nature but conflates the ripple effect
+        with the bullwhip effect (which the reference explicitly distinguishes as
+        separate phenomena), and misses key mechanisms like limited inventory/capacity
+        buffers, network interconnectedness, and secondary bottlenecks.
+    Q16:
+      quality: 4.0
+      reason: The candidate correctly identifies that bullwhip is not universally
+        observed across all industries, is found in wholesale but not broadly, and
+        that aggregation can mask firm-level dynamics—all matching the reference.
+        Minor gaps include not explicitly mentioning Cachon, Randall, and Schmidt
+        (2007) by name, and less detail on seasonality sensitivity and retail/manufacturing
+        distinctions, but the overall verdict aligns well with the reference conclusion.
+    Q17:
+      quality: 3.0
+      reason: 'The candidate correctly identifies that evidence is strong and covers
+        multiple source types, but misses critical nuances from the reference: that
+        field evidence is more heterogeneous, that behavioral biases can preserve
+        bullwhip even under full information, that information sharing rarely eliminates
+        bullwhip entirely, and that batching/promotions/gaming remain as uncorrected
+        causes. The candidate presents an overly optimistic picture without the important
+        caveats about causality isolation, implementation context, and information
+        quality dependencies.'
+    Q18:
+      quality: 3.0
+      reason: The candidate correctly identifies that evidence varies by metric and
+        that some claims are speculative, but presents a structured table format that
+        oversimplifies the nuanced picture; it misses key moderators (industry, firm
+        size, geography, time horizon), methodological limitations (reverse causality,
+        common-method bias, publication bias), and the important distinction among
+        upstream/internal/downstream practices that the reference emphasizes.
+    Q19:
+      quality: 3.0
+      reason: 'The candidate correctly identifies that VMI enables inventory reductions
+        and that information transparency reduces bullwhip, and notes the evidence
+        is indirect/inferential, but misses key nuances from the reference: the distinction
+        between analytical/simulation evidence vs. field evidence, the conditional
+        nature of VMI''s effectiveness, risks of poorly designed VMI shifting inventory
+        upstream, and the moderate-to-strong vs. lower confidence distinction between
+        mechanism and universal applicability.'
+    Q20:
+      quality: 3.0
+      reason: 'The candidate correctly identifies that literature confidence is moderate
+        and notes gaps (e.g., models rarely integrate all uncertainty sources), aligning
+        with the reference''s cautious conclusion. However, it frames the answer primarily
+        around a structured evidence-confidence taxonomy from specific sources rather
+        than addressing the full landscape the reference covers (stochastic programming,
+        robust optimization, simulation, deep uncertainty, validation requirements,
+        model risk, hybrid approaches). It misses key reference points: the need for
+        out-of-sample testing and recalibration, behavioral adaptation, structural
+        breaks, rare events, and the explicit conclusion that models are decision
+        aids whose fitness must be validated per purpose rather than universal representations.'
+    Q21:
+      quality: 3.0
+      reason: Covers some key points (bullwhip effect, demand forecasting, inventory,
+        production planning) but lacks depth on specific mechanisms like VMI, joint
+        forecasting, POS data sharing, and misses important areas like logistics optimization,
+        promotion coordination, stockout/overstock reduction, and the principle of
+        creating total-chain value rather than shifting costs.
+    Q22:
+      quality: 3.0
+      reason: Correctly identifies bullwhip effect and several causes (forecasting,
+        order batching, shortage gaming, distorted signals), but the remedies are
+        vague and generic rather than cause-specific, mischaracterizes production
+        smoothing as amplifying bullwhip, omits important causes (lead times, promotions,
+        forward buying, batching economics), and lacks the diagnostic framework and
+        measurement approach present in the reference.
+    Q23:
+      quality: 2.0
+      reason: 'The candidate answer touches on a few relevant points (holding costs,
+        safety stock, decentralization) but misses most of the reference''s key concepts:
+        cycle/pipeline/anticipation inventory roles, service-cost balance, pooling
+        effects of centralization vs. decentralization, postponement/push-pull strategy,
+        transport and production economics, resilience factors, and total-system optimization.
+        The three points given are narrow and partially misdescribed.'
+    Q24:
+      quality: 4.0
+      reason: Covers key distinctions and preparation elements (resilience, buffers,
+        flexibility, visibility, structural vulnerabilities) but lacks depth on scenario
+        mapping, time-to-survive/recover metrics, playbooks, multi-tier coordination,
+        and the deep-uncertainty framing present in the reference.
+    Q25:
+      quality: 3.0
+      reason: The candidate identifies some relevant levers (monitoring/governance,
+        information management, social/environmental integration, technology) but
+        misses major categories well-covered in the reference (upstream sourcing,
+        eco-design/LCA, logistics optimization, circular economy/reverse logistics,
+        renewable energy, cleaner production). The evidence assessment is superficial
+        and lacks the reference's nuanced discussion of meta-analytic findings, heterogeneity,
+        methodological limitations (reverse causality, common-method bias, self-reporting),
+        and the distinction between environmental/operational vs. financial outcomes.

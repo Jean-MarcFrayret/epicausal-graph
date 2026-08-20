@@ -1,0 +1,298 @@
+# Gold Standard — 2602.05665v1.pdf
+# "Graph-based Agent Memory: Taxonomy, Techniques, and Applications" (Yang et al., 2026)
+#
+# Purpose: evaluate extraction pipeline combinations (P#1/P#2/P#3 x chunking strategy x search mechanism)
+# Quality criteria: recall (how many of these 15 KUs did the pipeline find?),
+#                   completeness (how many required fields were filled?),
+#                   accuracy (does the extracted definition match expected content?)
+#
+# Distribution key:
+#   concentrated — best definition is in one paragraph; other mentions are incidental
+#   distributed  — the complete picture requires passages from 2+ distinct sections
+
+---
+
+OKUs:
+
+  - id: GOLD-OKU-001
+    label: "Knowledge Memory"
+    distribution: distributed
+    primary_location: "Section III.C (page 4-5)"
+    secondary_locations:
+      - "Section IV (memory extraction sources)"
+      - "Section VI (retrieval for knowledge memory)"
+      - "Figure 2 caption and examples"
+    expected_definition: >
+      The agent's passive and static repository of objective, global, and verifiable
+      information. Functions as an internal reference library containing canonical facts,
+      universal rules, established procedures, and general truths. Typically pre-loaded,
+      slowly updated, and context-independent. Contrasted with Experience Memory.
+    expected_properties:
+      update_frequency: slow
+      dependency: context-independent
+      role: passive, static
+    expected_parent: "Agent Memory"
+    expected_contrast_with: "Experience Memory"
+    notes: >
+      The formal definition is in Section III.C, but the full picture (what it stores,
+      how it differs from experience memory, how it's retrieved) is only complete after
+      reading Sections IV and VI. A chunk-only extractor will get a thin definition.
+
+  - id: GOLD-OKU-002
+    label: "Experience Memory"
+    distribution: distributed
+    primary_location: "Section III.C (page 5)"
+    secondary_locations:
+      - "Figure 2 (examples across application scenarios)"
+      - "Section IV (extraction from interaction trajectories)"
+      - "Section VII (evolution mechanisms)"
+    expected_definition: >
+      The agent's personal logbook, proactively and dynamically recording its specific
+      interactions, observations, and outcomes of actions. Includes user dialogue history,
+      execution logs, trial-and-error trajectories, and feedback. Dynamic, personalized,
+      and forms the basis for learning from practice.
+    expected_properties:
+      update_frequency: continuous
+      dependency: context-specific
+      role: proactive, dynamic
+    expected_parent: "Agent Memory"
+    expected_contrast_with: "Knowledge Memory"
+
+  - id: GOLD-OKU-003
+    label: "Graph-based Agent Memory"
+    distribution: distributed
+    primary_location: "Section III.E (page 5)"
+    secondary_locations:
+      - "Section I (introduction, motivation)"
+      - "Section V (storage structures: KG, temporal, hypergraph, hybrid)"
+      - "Figure 3 (comparison with traditional memory)"
+      - "Section III.E last paragraph (re-conceptualization)"
+    expected_definition: >
+      A memory paradigm that models memory content as a dynamic, structured Memory Graph,
+      where memory units (events, entities, concepts, observations) are abstracted as nodes
+      and semantic, temporal, causal, or logical relationships are abstracted as edges.
+      Provides explicit relationship modeling, hierarchical organization, temporal structuring,
+      and efficient structured retrieval beyond semantic similarity.
+    expected_properties:
+      structure: graph (nodes + edges)
+      advantages: "multi-hop reasoning, hierarchical organization, temporal tracking, explainability"
+    notes: >
+      This is the central concept of the paper. Its definition is built across the introduction,
+      Section III.E, and the opening of Section V. Any single-chunk extractor will get a fragment.
+      This is the canonical "distributed KU" test case.
+
+  - id: GOLD-OKU-004
+    label: "Short-term Memory"
+    distribution: concentrated
+    primary_location: "Section III.A (page 3)"
+    expected_definition: >
+      Maintains recent, immediately relevant information with rapid access and limited capacity.
+      Includes current conversation context, active reasoning traces, and transient state variables.
+      Volatile — typically discarded after immediate task completion.
+    expected_parent: "Agent Memory"
+    expected_contrast_with: "Long-term Memory"
+    notes: >
+      Clean, self-contained definition in one paragraph. Good test of baseline extraction.
+      A pipeline that misses this has a serious recall problem.
+
+  - id: GOLD-OKU-005
+    label: "Long-term Memory"
+    distribution: concentrated
+    primary_location: "Section III.A (page 4)"
+    expected_definition: >
+      Stores persistent information across sessions, including accumulated knowledge,
+      historical interactions, learned patterns, and user preferences. Supports continuity
+      across episodes, enables transfer learning, and provides the foundation for
+      personalization and adaptive behavior over extended timescales.
+    expected_parent: "Agent Memory"
+    expected_contrast_with: "Short-term Memory"
+
+  - id: GOLD-OKU-006
+    label: "Memory Lifecycle"
+    distribution: distributed
+    primary_location: "Section II, Definition II.3 (page 3)"
+    secondary_locations:
+      - "Section IV (Extraction stage detail)"
+      - "Section V (Storage stage detail)"
+      - "Section VI (Retrieval stage detail)"
+      - "Section VII (Evolution stage detail)"
+    expected_definition: >
+      The continuous, temporal flow of information processing within the agent, defining
+      how raw data is transformed into stored knowledge and how knowledge evolves over time.
+      Defined as a cyclic process with four stages: Memory Extraction, Memory Storage,
+      Memory Retrieval, and Memory Evolution.
+    expected_parts:
+      - "Memory Extraction"
+      - "Memory Storage"
+      - "Memory Retrieval"
+      - "Memory Evolution"
+    notes: >
+      Formally defined in Section II but each stage is elaborated in dedicated sections.
+      A thin extraction captures only the definition; a rich extraction captures all four
+      stages and their interactions. Key test for distributed KU assembly.
+
+  - id: GOLD-OKU-007
+    label: "Temporal Knowledge Graph"
+    distribution: concentrated
+    primary_location: "Section V.C (page 8)"
+    expected_definition: >
+      An extension of standard Knowledge Graphs that adds a temporal dimension by using
+      quadruples (subject, relation, object, time) instead of triples. Enables tracking
+      of facts that hold validity only within specific time windows, modeling knowledge
+      evolution, and supporting temporally-aware reasoning.
+    expected_parent: "Knowledge Graph"
+    expected_properties:
+      structure: "quadruples (s, r, o, t)"
+      advantage: "temporal validity tracking"
+    notes: >
+      Well-defined in one section. Tests whether the extractor handles formal/technical
+      definitions with mathematical notation.
+
+  - id: GOLD-OKU-008
+    label: "Memory Consolidation"
+    distribution: distributed
+    primary_location: "Section VII.A.1 (page 13-14)"
+    secondary_locations:
+      - "Section VII introduction (motivation for evolution)"
+      - "Figure 8 (taxonomy of evolution mechanisms)"
+    expected_definition: >
+      A core internal self-evolving mechanism that abstracts high-level knowledge from
+      raw experiential data. Involves generalization via graph merging (merging similar
+      subgraph instances into canonical schema nodes), inference and conflict resolution
+      (detecting implicit contradictions), and inductive knowledge enrichment (deriving
+      new attributes via path-based reasoning).
+    expected_parent: "Internal Self-Evolving"
+    expected_parts:
+      - "Generalization via Graph Merging"
+      - "Inference and Conflict Resolution"
+      - "Inductive Knowledge Enrichment"
+    notes: >
+      The concept name appears early but its full meaning (three sub-mechanisms) only
+      emerges in Section VII. Classic distributed KU.
+
+---
+
+CKUs:
+
+  - id: GOLD-CKU-001
+    cause: "knowledge cutoff in LLMs"
+    relation_type: "prevents"
+    effect: "adaptation to dynamic environments"
+    direction_confidence: established
+    primary_location: "Section I (page 1)"
+    expected_mechanism: >
+      LLMs are trained on static datasets with fixed time boundaries. This prevents
+      incorporation of real-time information or domain-specific knowledge beyond
+      pre-training corpora, undermining adaptability to dynamic environments.
+    notes: >
+      Explicitly stated causal chain in the introduction. Should be easy to extract.
+
+  - id: GOLD-CKU-002
+    cause: "similarity-based retrieval"
+    relation_type: "prevents"
+    effect: "multi-hop relational reasoning"
+    direction_confidence: established
+    primary_location: "Section VI.A.1 (page 11)"
+    secondary_locations:
+      - "Section III.D (limitations of vector-based memory)"
+    expected_mechanism: >
+      Similarity-based retrieval matches queries to semantically similar text but cannot
+      traverse explicit relational links. Answers to complex multi-hop queries depend on
+      entities not present in the original query, which pure embedding similarity
+      cannot bridge.
+    notes: >
+      Stated explicitly as a limitation bullet point. Tests CKU extraction from
+      enumerated limitation lists (a common paper structure).
+
+  - id: GOLD-CKU-003
+    cause: "graph structure in memory"
+    relation_type: "enables"
+    effect: "multi-hop relational queries"
+    direction_confidence: established
+    primary_location: "Section III.E (page 5)"
+    secondary_locations:
+      - "Section VI.A.4 (graph-based operator)"
+    expected_mechanism: >
+      By making relationships first-class citizens as typed edges between nodes,
+      graph-based memory supports traversal and subgraph extraction. This enables
+      compositional queries that join multiple facts across the graph — a capability
+      that vector retrievers cannot support structurally.
+    notes: >
+      The enabling relationship is the direct answer to GOLD-CKU-002. Tests whether
+      the pipeline extracts both sides of a contrast.
+
+  - id: GOLD-CKU-004
+    cause: "memory growth over time"
+    relation_type: "degrades"
+    effect: "similarity retrieval precision"
+    direction_confidence: established
+    primary_location: "Section VI.A.1 (page 11)"
+    expected_mechanism: >
+      As memory accumulates more entries, the number of semantically similar segments
+      increases. This leads to redundant or irrelevant retrievals that dilute the signal,
+      degrading precision of similarity-based retrieval at scale.
+    notes: >
+      Listed explicitly as "Scalability introduces noise" — a clear causal claim with
+      mechanism. Tests extraction from bullet-point enumerations.
+
+---
+
+PKUs:
+
+  - id: GOLD-PKU-001
+    claim: "Graph-based memory architectures have demonstrated superior performance over traditional memory in applications requiring multi-session coherence, complex task planning, and hallucination reduction."
+    subject: "Graph-based Agent Memory"
+    claim_type: comparative
+    confidence_level: strong
+    primary_location: "Section III.E (page 5)"
+    expected_confidence_basis: >
+      Authors cite demonstrated empirical results across diverse application scenarios
+      (multi-session coherence, personalized adaptation, complex task planning,
+      hallucination reduction) without qualification, presenting this as established finding.
+    notes: >
+      Stated as fact in the paper with no hedging. Confidence level should be strong.
+
+  - id: GOLD-PKU-002
+    claim: "A basic typed memory structure with episodic, semantic, and procedural types achieves performance comparable to complex memory systems."
+    subject: "Typed Memory Structure"
+    claim_type: comparative
+    confidence_level: strong
+    primary_location: "Section IX.A (page 18)"
+    expected_confidence_basis: >
+      Authors cite the ENGRAM project as empirical evidence that a basic typed memory
+      structure achieves comparable performance to complex systems, presented as an
+      established result from a specific referenced study.
+    notes: >
+      This is a specific, citable empirical claim attributed to ENGRAM. Tests whether
+      the pipeline extracts PKUs that are embedded in application discussion sections,
+      not just in the methods/results sections.
+
+  - id: GOLD-PKU-003
+    claim: "The quality of the memory graph fundamentally constrains the performance, reliability, and adaptability of graph-based agent memory systems."
+    subject: "Memory Graph Quality"
+    claim_type: existence
+    confidence_level: strong
+    primary_location: "Section X (page 20)"
+    expected_confidence_basis: >
+      Stated as an open challenge in the limitations section, framed as a fundamental
+      constraint rather than a hypothesis. Supported by observation that there is a
+      scarcity of metrics designed to explicitly evaluate intrinsic graph quality.
+    notes: >
+      From the limitations section — tests whether the pipeline reads the full paper
+      including discussion/conclusion, not just methods. This is a PKU that a
+      section-level extractor would find but a paragraph-level extractor might miss
+      if it skips the limitations section.
+
+---
+
+# Summary statistics
+# Total KUs: 15  (8 OKU + 4 CKU + 3 PKU)
+# Concentrated (single paragraph): 3  (OKU-004, OKU-005, OKU-007)
+# Distributed (2+ sections needed): 5  (OKU-001, OKU-002, OKU-003, OKU-006, OKU-008)
+# Mixed/section-level: 4 CKUs + 3 PKUs
+#
+# Evaluation scoring per pipeline combination:
+#   Recall    = (KUs found with non-empty definition) / 15
+#   Completeness = mean(required fields filled) across found KUs
+#   Accuracy  = manual spot-check: does definition match expected content? (0/1 per KU)
+#   Distribution bonus = did the pipeline enrich distributed KUs beyond their primary location?

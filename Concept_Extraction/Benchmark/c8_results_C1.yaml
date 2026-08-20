@@ -1,0 +1,277 @@
+queries:
+  Q01:
+    answer: Episodic memory is a core type of long-term memory that stores past experiences
+      linked to spatial contexts, events, dialogue histories, and temporal cues. In
+      modern agent systems, it often functions as an external memory module complementing
+      parametric knowledge and consists of records of concrete experiences such as
+      environment observations, conversation turns, and individual tool calls. It
+      dynamically evolves as the environment changes and is used to enhance decision-making
+      and adaptability in dynamic environments.
+    quality: 3.0
+    judge_note: The candidate correctly describes episodic memory as storing past
+      experiences/events in AI agents, but misses the specific context about risks
+      requiring dedicated study and the 2025 IEEE Conference on Secure and Trustworthy
+      Machine Learning reference that the question seems to be testing for.
+    type: WHAT
+  Q02:
+    answer: Semantic memory refers to memory for facts and concepts about the world,
+      consisting of abstracted, de-contextualized knowledge. In contrast, episodic
+      memory stores past experiences linked to temporal cues, events, dialogue histories,
+      and spatial contexts. While semantic memory is relatively stable, generalizable,
+      and abstracted from cumulative experiences, episodic memory is context-dependent
+      and dynamically evolves as the environment changes.
+    quality: 5.0
+    judge_note: The candidate answer correctly defines semantic memory as factual/conceptual
+      knowledge that is de-contextualized and stable, and accurately contrasts it
+      with episodic memory as context-dependent, temporally-linked past experiences,
+      matching all key points in the reference.
+    type: WHAT
+  Q03:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no information about procedural
+      memory in LLM-based agents.
+    type: WHAT
+  Q04:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no information about working
+      memory in AI agent architectures.
+    type: WHAT
+  Q05:
+    answer: Parametric memory refers to memory embedded directly within a model's
+      parameters and weights, acquired through training processes such as pre-training,
+      fine-tuning, or parameter-efficient adaptation methods like LoRA. It allows
+      for rapid, retrieval-free inference but is limited by expensive update costs,
+      limited interpretability, and susceptibility to catastrophic forgetting when
+      learning new knowledge. Consequently, it is most suitable for relatively static
+      foundational knowledge.
+    quality: 5.0
+    judge_note: 'The candidate answer covers all key aspects of the reference: knowledge
+      embedded in parameters/weights, acquired through pre-training/fine-tuning/LoRA,
+      enables rapid retrieval-free inference, and has drawbacks including expensive
+      updates and catastrophic forgetting, with no significant errors or omissions.'
+    type: WHAT
+  Q06:
+    answer: 'Contextual memory denotes explicit, external information that complements
+      model parameters. It is categorized into two forms: unstructured and structured.
+      Contextual Unstructured Memory stores situational information in formats such
+      as text, images, audio, videos, or embeddings, while Contextual Structured Memory
+      is organized into predefined, interpretable formats or schemata like knowledge
+      graphs, relational tables, experiences, or ontologies.'
+    quality: 2.0
+    judge_note: The candidate describes contextual memory as external/persistent information
+      storage with structured/unstructured forms, while the reference defines it as
+      the immediate ephemeral execution environment (context window) holding active
+      tokens and system prompts during runtime.
+    type: WHAT
+  Q07:
+    answer: 'The 4W Memory Taxonomy is a system used to categorize AI memory systems
+      across four dimensions: When, What, HoW, and Which. These dimensions address
+      memory duration (Lifecycle), the nature of knowledge captured (Type), technical
+      implementation and representation (Storage), and information formats processed
+      (Modality).'
+    quality: 4.0
+    judge_note: Correctly identifies all four dimensions and their meanings, but lacks
+      detail on specific examples (e.g., procedural vs. declarative, parametric vs.
+      external formats) and doesn't mention applicability to single/multi-agent systems.
+    type: WHAT
+  Q09:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no information about memory
+      consolidation in AI agents.
+    type: WHAT
+  Q11:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no information about memory
+      operations.
+    type: WHAT
+  Q13:
+    answer: 'Continual learning enables long-term memory persistence by mitigating
+      catastrophic forgetting in model parameters. It utilizes two main approaches:
+      regularization-based methods, which constrain updates to important weights to
+      preserve vital parametric memory, and replay-based methods, which reinforce
+      memory by reintroducing past samples.'
+    quality: 3.0
+    judge_note: Captures the core concept of catastrophic forgetting in parametric
+      memory but focuses narrowly on regularization and replay methods while missing
+      key aspects like the expensive retraining requirement, the various incremental
+      learning strategies (task/class/domain), and the broader context of updating
+      knowledge over time.
+    type: WHAT
+  Q14:
+    answer: Multi-source memory allows AI systems to reason over internal parameters
+      and external knowledge bases, which include unstructured multi-modal content
+      (text, audio, images, videos) and structured data (tables, knowledge graphs).
+      It introduces key challenges in cross-textual integration and multi-modal coordination.
+      Specifically, it faces difficulties in achieving unified reasoning over heterogeneous
+      memories and resolving factual or semantic conflicts that arise during retrieval
+      and reasoning.
+    quality: 3.0
+    judge_note: Captures the multimodal aspect and some challenges, but misses key
+      specifics like alignment of heterogeneous data streams, short-term/long-term
+      traceability, and multi-agent considerations around concurrency and provenance.
+    type: WHAT
+  Q15:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance instead of providing any answer about context
+      window saturation and performance degradation.
+    type: WHY
+  Q16:
+    answer: Memory consolidation improves long-term agent performance by stabilizing
+      short-term context into enduring representations. These processes extend the
+      agent's temporal memory horizon, enabling the persistent retention of semantic,
+      episodic, and contextual memory across extended interactions with the external
+      environment.
+    quality: 3.0
+    judge_note: Captures the basic idea of stabilizing short-term memory into enduring
+      representations but misses key mechanisms (local consolidation, cluster fusion,
+      global integration, procedural memory) and the critical contrast between isolated
+      interactions vs. temporal coherence that explains *why* performance improves.
+    type: WHY
+  Q17:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance instead of providing any answer.
+    type: WHY
+  Q18:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admitted ignorance instead of providing any relevant
+      information about forgetting mechanisms in AI memory systems.
+    type: WHY
+  Q20:
+    answer: Merging retrieved and parametric content without consistency checks or
+      source attribution leads to hallucinations and factual drift. This occurs because
+      resolving conflicts across heterogeneous sources remains a major challenge in
+      these systems.
+    quality: 2.0
+    judge_note: The candidate touches on consistency checks but misses the core mechanism
+      about multi-source memory merging causing coexistence of contradictory facts,
+      information silos, and how conflicting information gets treated as equally valid
+      leading to hallucinations.
+    type: WHY
+  Q22:
+    answer: Long-term memory allows agents to preserve and leverage information across
+      extended interactions. By equipping agents to encode, retrieve, and utilize
+      historical information, it enables the maintenance of role consistency, the
+      formation of user profiles, and the retention of task execution trajectories.
+    quality: 3.0
+    judge_note: Captures the core idea of encoding/retrieving historical information
+      and user profiles, but misses key aspects like the contrast with stateless/isolated
+      interactions, the transformation from passive tools to adaptive agents, and
+      the abstraction mechanisms for persona coherence.
+    type: WHY
+  Q23:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information about
+      parametric memory.
+    type: WHY
+  Q24:
+    answer: KV cache eviction methods typically result in a more significant performance
+      drop because they achieve higher compression rates but cause greater information
+      loss.
+    quality: 2.0
+    judge_note: The candidate answer focuses narrowly on KV cache eviction as a specific
+      technique and mentions information loss, but misses the core explanation about
+      how compression removes/condenses context needed for accurate responses and
+      the trade-off between inference speed and output quality.
+    type: WHY
+  Q25:
+    answer: Cross-textual integration enables an AI agent to perform deeper reasoning
+      by allowing it to resolve conflicts from multiple textual sources. This process
+      supports responses that are more contextually grounded.
+    quality: 2.0
+    judge_note: The candidate answer is too vague and incomplete, missing key mechanisms
+      like heterogeneous signal fusion, early/global integration, memory continuity,
+      and cross-task planning that the reference covers.
+    type: WHY
+  Q26:
+    answer: The need to expunge sensitive, harmful, or private content requires active,
+      targeted "unlearning" because forgetting in LLM agents involves the removal
+      of previously consolidated long-term memory representations. This process is
+      driven by the necessity to meet external constraints.
+    quality: 3.0
+    judge_note: The candidate answer provides a plausible but vague explanation about
+      removing consolidated long-term memory representations and external constraints,
+      but without a reference answer to compare against, it's unclear if this captures
+      the key technical reasons (e.g., that gradient-based training permanently encodes
+      information into weights, making passive forgetting impossible unlike human
+      memory).
+    type: WHY
+  Q27:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no relevant information
+      about why LLM advancements lead to a surge in memory-related publications.
+    type: WHY
+  Q28:
+    answer: Reliance on long context windows leads to attentional dilution, where
+      the model's ability to focus on any single piece of information degrades as
+      more content is injected. This results in a phenomenon where information placed
+      in the center of a long context is recalled less reliably than information at
+      the beginning or end. Additionally, coarse-grained indexing in retrieval systems
+      can drown the signal in noise by preserving too much context.
+    quality: 3.0
+    judge_note: Captures attentional dilution and noise from retrieval but misses
+      the core argument about finite context windows being unable to accommodate long-term
+      experience accumulation and the bottleneck in semantic relevance matching during
+      retrieval.
+    type: WHY
+  Q30:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance instead of providing the correct answer
+      about strong confidence in the four-chunk limit grounded in the Atkinson-Shiffrin
+      model.
+    type: HOW-SURE
+  Q31:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no relevant information,
+      completely failing to address the question.
+    type: HOW-SURE
+  Q33:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance instead of providing any relevant information
+      about model performance on memory retrieval benchmarks.
+    type: HOW-SURE
+  Q35:
+    answer: KV cache storage optimization methods generally achieve the best trade-off
+      between effectiveness and efficiency. They are noted for balancing efficiency
+      and effectiveness, and their dominance in long context discussions is attributed
+      to this balance and their compatibility with other methods.
+    quality: 2.0
+    judge_note: The candidate answer is vague and doesn't address the strength of
+      evidence or specific findings about performance preservation; it misses key
+      details about compressing latent representations, Mem-0g, and the nuanced moderate-to-strong
+      evidence characterization.
+    type: HOW-SURE
+  Q39:
+    answer: Fusion methods are effective at aligning modalities; however, they often
+      fall short in supporting long-term multimodal memory management. Key challenges
+      that limit their reliability include maintaining consistency across heterogeneous
+      sources and performing dynamic memory updates.
+    quality: 2.0
+    judge_note: The candidate answer addresses fusion methods but misses the specific
+      evidence about Mem-0g and graph-based extensions, doesn't characterize reliability
+      as 'moderately reliable,' and focuses on different limitations than those in
+      the reference.
+    type: HOW-SURE

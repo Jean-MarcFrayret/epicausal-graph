@@ -1,0 +1,469 @@
+generated_at: '2026-06-06T12:04:27'
+model: claude-sonnet-4-6
+runs:
+- Run_004
+- Run_007
+- Run_008
+- Run_009
+- Run_010
+results:
+  Q01:
+    model: claude-sonnet-4-6
+    field: gold_okus
+    selected:
+    - id: OKU-0260
+      rationale: The label 'Episodic Memory in AI Agents' directly names the queried
+        concept, and the source text references a paper specifically about episodic
+        memory in AI agents and its risks.
+  Q02:
+    model: claude-sonnet-4-6
+    field: gold_okus
+    selected:
+    - id: OKU-0057
+      rationale: This KU directly defines declarative memory and explicitly mentions
+        both episodic memory (specific experiences) and semantic memory (general facts)
+        as its subcategories, providing the distinction between the two.
+  Q03:
+    model: claude-sonnet-4-6
+    field: gold_okus
+    selected:
+    - id: OKU-0051
+      rationale: Directly defines procedural memory in LLM-based agents as encapsulating
+        executable knowledge including skills, action workflows, and tool utilization
+        for goal-oriented actions.
+    - id: OKU-0056
+      rationale: Directly describes procedural memory as storing social interaction
+        patterns and behavioral routines, improving efficiency by reusing action sequences,
+        with source excerpt explicitly discussing procedural memory in agent contexts.
+    - id: OKU-0081
+      rationale: Directly defines procedural memory as encompassing action plans,
+        learned behaviors, and tool-calling sequences to optimize task execution efficiency
+        in LLM-based agents.
+  Q04:
+    model: claude-sonnet-4-6
+    field: gold_okus
+    selected:
+    - id: OKU-0266
+      rationale: This KU is directly labeled 'Working Memory for Large Language Model
+        Agents' and defines it as a mechanism to empower LLM agents with temporary
+        information storage and processing, directly answering the query about working
+        memory in AI agent architectures.
+    - id: OKU-0021
+      rationale: This KU is labeled 'Working Memory Model' and describes it as a cognitive
+        psychology model inspiring AI memory system design philosophies, which is
+        relevant to understanding working memory in AI agent architectures.
+    - id: OKU-0269
+      rationale: This KU describes Agent Memory as a critical component in AI agents
+        involving structured representations enabling reasoning, personalization,
+        and continual learning, providing context for working memory within the broader
+        agent memory taxonomy.
+    - id: OKU-0002
+      rationale: This KU describes AI Memory Mechanisms including parametric and non-parametric
+        storage relevant to AI agent architectures, providing foundational context
+        for understanding working memory in AI agents.
+  Q05:
+    model: claude-sonnet-4-6
+    field: gold_okus
+    selected:
+    - id: OKU-0061
+      rationale: Directly defines parametric memory as memory embedded within model
+        parameters and weights, acquired through training, enabling rapid inference
+        without explicit retrieval.
+    - id: OKU-0049
+      rationale: Defines parametric persistent memory as embedded within model weights
+        through pre-training or fine-tuning, used for domain-specific tasks to support
+        rapid inference.
+    - id: OKU-0302
+      rationale: Label directly references parametric and non-parametric memories
+        in language models, indicating relevance to the query.
+  Q06:
+    model: claude-sonnet-4-6
+    field: gold_okus
+    selected:
+    - id: OKU-0033
+      rationale: Directly defines 'Context' as the immediate execution environment
+        holding active tokens, system prompts, and temporary variables, which is a
+        core form of contextual memory in LLMs.
+    - id: OKU-0034
+      rationale: Contrasts memory with context and describes how contextual information
+        persists and is managed at the application level, directly relevant to what
+        contextual memory is and how it functions.
+    - id: OKU-0029
+      rationale: Defines LLM Memory including its two states (parametric and runtime/context
+        window), directly describing forms that contextual memory takes in LLM systems.
+  Q07:
+    model: claude-sonnet-4-6
+    field: gold_okus
+    selected:
+    - id: OKU-0001
+      rationale: Directly labels the 4W Memory Taxonomy and describes it as a structured
+        taxonomy for analyzing AI memory architectures.
+    - id: OKU-0008
+      rationale: 'Directly defines the 4W Memory Taxonomy as a systematic classification
+        framework based on four dimensions: When, What, How, and Which.'
+    - id: OKU-0250
+      rationale: 'Directly labels and describes the 4W Memory Taxonomy as a framework
+        characterizing memory design through four core dimensions: When-What-How-Which.'
+    - id: OKU-0038
+      rationale: Defines the 'When' dimension of the 4W Memory Taxonomy, directly
+        contributing to understanding its components.
+    - id: OKU-0039
+      rationale: Defines the 'What' dimension of the 4W Memory Taxonomy, directly
+        contributing to understanding its components.
+    - id: OKU-0040
+      rationale: Defines the 'How' dimension of the 4W Memory Taxonomy, directly contributing
+        to understanding its components.
+    - id: OKU-0041
+      rationale: Defines the 'Which' dimension of the 4W Memory Taxonomy, directly
+        contributing to understanding its components.
+  Q08:
+    model: claude-sonnet-4-6
+    field: gold_okus
+    selected: []
+  Q09:
+    model: claude-sonnet-4-6
+    field: gold_okus
+    selected:
+    - id: OKU-0018
+      rationale: Phasic Consolidation is directly described as an architectural pattern
+        involving periodic memory stabilization processes, which is a core aspect
+        of memory consolidation in AI agents.
+    - id: OKU-0026
+      rationale: Multiphase consolidation pattern explicitly describes memory consolidation
+        as transforming recent episodic traces into summaries, reflections, and reusable
+        skills, directly answering what memory consolidation is in AI agents.
+    - id: OKU-0089
+      rationale: Consolidation Memory Updates directly defines memory consolidation
+        in AI agents as optimizing storage structures and enhancing retrieval efficiency
+        through semantic abstraction and summarization of fragmented memories.
+    - id: OKU-0092
+      rationale: Cognition-Inspired Sleep-Time Consolidation Mechanism describes a
+        specific memory consolidation mechanism in AI agents that reorganizes, de-duplicates,
+        and abstracts long-term memory entries during offline periods.
+    - id: OKU-0242
+      rationale: Biomimetic Long-Term Memory Consolidation directly describes a memory
+        consolidation mechanism in AI agents that separates rapid acquisition from
+        gradual integration, enabling offline synthesis of raw logs.
+  Q10:
+    model: claude-sonnet-4-6
+    field: gold_okus
+    selected: []
+  Q11:
+    model: claude-sonnet-4-6
+    field: gold_okus
+    selected:
+    - id: OKU-0411
+      rationale: This KU lists specific memory operations (Consolidation, Indexing,
+        Retrieval, Updating) as part of a taxonomy table, directly identifying main
+        memory operations found in the literature.
+  Q12:
+    model: claude-sonnet-4-6
+    field: gold_okus
+    selected: []
+  Q13:
+    model: claude-sonnet-4-6
+    field: gold_okus
+    selected:
+    - id: OKU-0061
+      rationale: Directly defines parametric memory as memory embedded within model
+        parameters acquired through training processes, which is the foundational
+        concept needed to understand continual learning in parametric memory context.
+    - id: OKU-0385
+      rationale: Describes Task Incremental Learning as a continual learning setting
+        and appears in a table specifically about continual learning methods for parametric
+        memory in LLMs.
+    - id: OKU-0386
+      rationale: Describes Class Incremental Learning as a continual learning setting
+        relevant to parametric memory updates in LLMs.
+    - id: OKU-0387
+      rationale: Describes Domain Incremental Learning as a continual learning setting
+        relevant to parametric memory updates in LLMs.
+    - id: OKU-0267
+      rationale: Defines non-parametric continual learning as enabling continual learning
+        without increasing model parameters, directly relevant to understanding what
+        continual learning means in the parametric memory context.
+    - id: OKU-0278
+      rationale: Labels and describes non-parametric continual learning in large language
+        models, relevant to the contrast with parametric continual learning.
+  Q14:
+    model: claude-sonnet-4-6
+    field: gold_okus
+    selected:
+    - id: OKU-0070
+      rationale: Defines multimodal memory as a system integrating information from
+        multiple modalities (text, images, audio, video), which is directly related
+        to multi-source memory concepts.
+    - id: OKU-0043
+      rationale: Defines multimodal memory as integrating text with heterogeneous
+        formats such as images, audio, and video, describing multi-source memory types.
+    - id: OKU-0099
+      rationale: 'Describes a key challenge introduced by multi-source/multi-agent
+        memory: memory isolation preventing accumulation of shared knowledge.'
+    - id: OKU-0210
+      rationale: Describes multi-agent memory applications involving shared memory
+        for collaboration while introducing concurrency and access control challenges,
+        directly relevant to multi-source memory challenges.
+    - id: OKU-0229
+      rationale: Defines multi-agent memory systems supporting shared task state across
+        multiple roles, explicitly noting challenges of concurrency, provenance, and
+        access control management.
+    - id: OKU-0243
+      rationale: Defines unified multimodal memory integrating sensory, linguistic,
+        and environmental states from multiple sources into semantically linked representations.
+  Q15:
+    model: claude-sonnet-4-6
+    field: gold_ckus
+    selected:
+    - id: CKU-0039
+      rationale: Directly explains that finite context windows cannot accommodate
+        long-term experience, leading to retrieval bottlenecks and semantic relevance
+        issues — a mechanism explaining performance degradation from context window
+        saturation.
+  Q16:
+    model: claude-sonnet-4-6
+    field: gold_ckus
+    selected:
+    - id: CKU-0007
+      rationale: Directly describes how memory consolidation (through consolidation,
+        summarization, and schema alignment) transforms validated memories into knowledge,
+        explaining the mechanism by which consolidation improves long-term performance.
+    - id: CKU-0052
+      rationale: Directly explains that local consolidation synthesizes insights by
+        processing raw materials, describing the consolidation mechanism that leads
+        to improved agent performance.
+    - id: CKU-0071
+      rationale: Explains that memory serves as an essential substrate enabling temporal
+        coherence, continual adaptation, and long-horizon competence, directly addressing
+        why memory consolidation improves long-term agent performance.
+    - id: CKU-0012
+      rationale: Explains that storing and reusing action sequences (a form of memory
+        consolidation) reduces repeated learning and improves task performance over
+        time.
+    - id: CKU-0003
+      rationale: Explains that AI memory provides temporal continuity and cognitive
+        consistency, enabling transformation from passive tools to persistently adaptive
+        agents, directly relevant to why consolidation improves long-term performance.
+    - id: CKU-0006
+      rationale: Describes the complementary learning systems theory where consolidation
+        (hippocampus rapidly encodes, neocortex gradually updates) enables capturing
+        new experiences without overwriting existing knowledge, directly explaining
+        why consolidation improves long-term performance.
+    - id: CKU-0044
+      rationale: States that hierarchical memory enables long-term reasoning by organizing
+        information hierarchically for more efficient retrieval and processing over
+        extended periods.
+    - id: CKU-0047
+      rationale: Explains that abstraction mechanisms (a form of consolidation) convert
+        raw interactions into high-level knowledge, preserving long-term persona coherence
+        and improving sustained agent performance.
+  Q17:
+    model: claude-sonnet-4-6
+    field: gold_ckus
+    selected:
+    - id: CKU-0051
+      rationale: Directly explains that parameterized internalization (parametric
+        memory modification) is difficult to modify or remove precisely without unintended
+        side effects, limiting flexibility and adaptability, which corresponds to
+        degrading general reasoning ability.
+  Q18:
+    model: claude-sonnet-4-6
+    field: gold_ckus
+    selected:
+    - id: CKU-0055
+      rationale: Directly explains how frequency-based forgetting improves memory
+        efficiency by retaining frequently accessed entries while discarding inactive
+        ones, maintaining storage equilibrium.
+    - id: CKU-0019
+      rationale: Explains how forgetting curves combined with dynamic weight regulation
+        enable real-time correction and adaptive updating, improving memory efficiency.
+    - id: CKU-0017
+      rationale: Describes how heat-based eviction (a form of forgetting) enables
+        dynamic migration and eviction of dialogue context, improving memory efficiency
+        through selective retention.
+  Q19:
+    model: claude-sonnet-4-6
+    field: gold_ckus
+    selected: []
+  Q20:
+    model: claude-sonnet-4-6
+    field: gold_ckus
+    selected:
+    - id: CKU-0021
+      rationale: Isolated memory models leading to redundancy and information silos
+        is directly related to the problem of merging multi-source memory without
+        conflict checks, as it describes the consequence of not properly integrating
+        and reconciling memories from different sources.
+  Q21:
+    model: claude-sonnet-4-6
+    field: gold_ckus
+    selected: []
+  Q22:
+    model: claude-sonnet-4-6
+    field: gold_ckus
+    selected:
+    - id: CKU-0003
+      rationale: Directly explains how memory enables temporal continuity and cognitive
+        consistency, transforming AI agents from passive tools to persistently adaptive
+        agents.
+    - id: CKU-0077
+      rationale: Directly states that persistent memory and user profiles enable personalized
+        long-term interactions, addressing both continuity and personalisation.
+    - id: CKU-0071
+      rationale: Explains that memory serves as an essential substrate through which
+        agents achieve temporal coherence and continual adaptation, directly addressing
+        continuity.
+    - id: CKU-0047
+      rationale: Explains how abstraction mechanisms preserve long-term persona coherence,
+        directly addressing personalisation in AI agents over extended interactions.
+    - id: CKU-0008
+      rationale: Explains how persistent memory maintains continuity of the user relationship
+        independent of any single inference call, directly addressing why memory enables
+        continuity.
+    - id: CKU-0037
+      rationale: Explains that by recording shared events and private experiences,
+        memory allows agents to retrieve past interactions for continuity, directly
+        addressing the query.
+    - id: CKU-0034
+      rationale: Explains how persistent memory components enable cross-session long-term
+        user profile/preference memory, directly supporting both continuity and personalisation.
+  Q23:
+    model: claude-sonnet-4-6
+    field: gold_ckus
+    selected:
+    - id: CKU-0013
+      rationale: Directly explains that parametric memory is embedded in model parameters
+        acquired through training, enabling rapid inference without explicit retrieval,
+        which underpins its stability compared to contextual memory that depends on
+        dynamic context.
+  Q24:
+    model: claude-sonnet-4-6
+    field: gold_ckus
+    selected:
+    - id: CKU-0073
+      rationale: This KU addresses prompt/memory compression and its effect on inference
+        speed, which is relevant to understanding compression trade-offs, though it
+        focuses on acceleration rather than degradation — it is the closest candidate
+        to the query about compression effects.
+  Q25:
+    model: claude-sonnet-4-6
+    field: gold_ckus
+    selected:
+    - id: CKU-0064
+      rationale: Directly explains that integrating heterogeneous/multi-source signals
+        into unified representations enables deeper downstream reasoning than raw
+        concatenation, which matches the query about cross-textual integration enabling
+        deeper reasoning.
+    - id: CKU-0053
+      rationale: Explains that global integration consolidates structured knowledge
+        from accumulated experience, providing a reliable contextual foundation that
+        enables structured knowledge—directly relevant to why cross-textual integration
+        enables deeper reasoning.
+    - id: CKU-0020
+      rationale: Explains how early fusion and cross-attention integration of multi-source
+        signals (faces, names, timestamps, entities) reduces ambiguity and improves
+        reference resolution, enabling deeper memory-based reasoning.
+  Q27:
+    model: claude-sonnet-4-6
+    field: gold_ckus
+    selected:
+    - id: CKU-0002
+      rationale: This KU directly explains that LLMs lack memory mechanisms, motivating
+        research into AI memory systems, which connects LLM advancement to the surge
+        in memory-related publications.
+  Q28:
+    model: claude-sonnet-4-6
+    field: gold_ckus
+    selected:
+    - id: CKU-0039
+      rationale: Directly explains that finite context windows lead to retrieval bottlenecks
+        and semantic relevance issues, which describes the diminishing signal-to-noise
+        ratio when relying on long context windows and RAG.
+  Q29:
+    model: claude-sonnet-4-6
+    field: gold_pkus
+    selected: []
+  Q30:
+    model: claude-sonnet-4-6
+    field: gold_pkus
+    selected:
+    - id: PKU-0003
+      rationale: This PKU directly claims that human short-term memory holds about
+        four meaningful chunks with strong confidence, directly answering the HOW-SURE
+        query.
+  Q31:
+    model: claude-sonnet-4-6
+    field: gold_pkus
+    selected:
+    - id: PKU-0001
+      rationale: Directly states with strong confidence that a major foundation model
+        provider (OpenAI) has already shipped a long-term memory feature, supporting
+        that long-term memory is a core capability of foundation models.
+    - id: PKU-0029
+      rationale: Strongly asserts that context windows cannot substitute for persistent
+        long-term storage, implying persistent/long-term memory is a necessary and
+        enduring capability for foundation model agents.
+  Q32:
+    model: claude-sonnet-4-6
+    field: gold_pkus
+    selected: []
+  Q33:
+    model: claude-sonnet-4-6
+    field: gold_pkus
+    selected:
+    - id: PKU-0049
+      rationale: Directly claims SELF-PARAM achieves superior performance on factual,
+        associative, and sense-making memory tasks compared to other methods, providing
+        a concrete performance claim on memory retrieval benchmarks.
+    - id: PKU-0018
+      rationale: States that the evaluation landscape for LLM-based agent memory lacks
+        unified assessment criteria, directly addressing confidence/performance assessment
+        on memory benchmarks.
+    - id: PKU-0014
+      rationale: Claims Mem-0g delivers only modest gains over the base system on
+        long-dialogue benchmarks, directly quantifying relative model performance
+        on a memory benchmark.
+    - id: PKU-0034
+      rationale: Claims that a basic typed memory structure (ENGRAM) can achieve comparable
+        performance to complex memory systems, directly stating performance levels
+        on memory benchmarks.
+  Q34:
+    model: claude-sonnet-4-6
+    field: gold_pkus
+    selected: []
+  Q35:
+    model: claude-sonnet-4-6
+    field: gold_pkus
+    selected:
+    - id: PKU-0016
+      rationale: Claims that compressing latent representations (a KV cache/storage
+        optimisation method) achieves competitive performance and accelerated inference,
+        directly addressing the performance-preservation question with strong confidence.
+    - id: PKU-0014
+      rationale: Claims Mem-0g (a graph-based storage optimisation) delivers modest
+        gains over the base system on long-dialogue benchmarks, providing evidence
+        about performance preservation with moderate confidence.
+  Q36:
+    model: claude-sonnet-4-6
+    field: gold_pkus
+    selected: []
+  Q37:
+    model: claude-sonnet-4-6
+    field: gold_pkus
+    selected: []
+  Q38:
+    model: claude-sonnet-4-6
+    field: gold_pkus
+    selected: []
+  Q39:
+    model: claude-sonnet-4-6
+    field: gold_pkus
+    selected:
+    - id: PKU-0014
+      rationale: This PKU directly addresses fusion methods in multimodal memory coordination
+        (M3-Agent, early fusion, cross-attention) and states moderate confidence that
+        Mem-0g delivers modest gains, directly relevant to the reliability of fusion
+        method claims for cross-modal integration.
+  Q40:
+    model: claude-sonnet-4-6
+    field: gold_pkus
+    selected: []

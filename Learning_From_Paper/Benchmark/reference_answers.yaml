@@ -1,0 +1,445 @@
+Q01:
+  query: What is episodic memory in the context of AI agents?
+  type: WHAT
+  gold_ids:
+  - OKU-0260
+  reference: Episodic memory in AI agents refers to a type of memory system that stores
+    specific past experiences or events, analogous to episodic memory in cognitive
+    science. In the context of AI agents, it has been identified as posing particular
+    risks that require dedicated study and mitigation, as highlighted in research
+    presented at the 2025 IEEE Conference on Secure and Trustworthy Machine Learning.
+  model: claude-sonnet-4-6
+Q02:
+  query: What is semantic memory and how does it differ from episodic memory?
+  type: WHAT
+  gold_ids:
+  - OKU-0057
+  reference: Semantic memory refers to general factual knowledge (knowledge about
+    what exists and general truths), and it is one component of the broader declarative
+    (explicit) memory system. It differs from episodic memory in that episodic memory
+    concerns specific past experiences and events, whereas semantic memory holds context-independent
+    general facts. Together, these two forms make up declarative memory, which in
+    AI agents is implemented through structures such as factual knowledge bases, environmental
+    observations, and event logs.
+  model: claude-sonnet-4-6
+Q03:
+  query: What is procedural memory in LLM-based agents?
+  type: WHAT
+  gold_ids:
+  - OKU-0051
+  - OKU-0056
+  - OKU-0081
+  reference: Procedural memory in LLM-based agents encapsulates executable knowledge,
+    including action plans, learned behaviors, tool-calling sequences, and action
+    workflows that enable goal-oriented task execution. It stores and reuses action
+    sequences and behavioral routines — such as social interaction patterns in Generative
+    Agents or navigation behaviors in Minecraft — improving efficiency and task performance
+    over time. This type of memory is typically organized in hierarchical layers and
+    adapts based on interaction history, though it can be overly specialized and may
+    struggle to generalize to new or flexible situations.
+  model: claude-sonnet-4-6
+Q04:
+  query: What is working memory in the context of AI agent architectures?
+  type: WHAT
+  gold_ids:
+  - OKU-0002
+  - OKU-0021
+  - OKU-0266
+  - OKU-0269
+  reference: Working memory in AI agent architectures is a mechanism that provides
+    temporary information storage and processing to empower large language model agents
+    during task execution. Inspired by the cognitive psychology model of Working Memory,
+    it consists of a temporary storage component and a processing module that hold
+    and manipulate information needed in the moment. This concept, alongside the Atkinson–Shiffrin
+    Tri-Store Model, forms part of the interdisciplinary theoretical foundations that
+    bridge biological cognitive principles with computational memory design in AI
+    systems.
+  model: claude-sonnet-4-6
+Q05:
+  query: What is parametric memory in large language models?
+  type: WHAT
+  gold_ids:
+  - OKU-0049
+  - OKU-0061
+  - OKU-0302
+  reference: Parametric memory in large language models refers to knowledge embedded
+    directly within the model's parameters and weights, acquired through training
+    processes such as pre-training, fine-tuning, or parameter-efficient adaptation
+    methods like LoRA. Because the information is encoded in the model's weights,
+    it enables rapid, retrieval-free inference without needing to consult an external
+    source. However, parametric memory has notable drawbacks, including expensive
+    update costs that require gradient-based retraining and susceptibility to catastrophic
+    forgetting when new knowledge is introduced.
+  model: claude-sonnet-4-6
+Q06:
+  query: What is contextual memory and what forms does it take?
+  type: WHAT
+  gold_ids:
+  - OKU-0029
+  - OKU-0033
+  - OKU-0034
+  reference: Contextual memory refers to the immediate execution environment in large
+    language models, functioning as a bounded computational buffer that holds active
+    tokens, system prompts, and temporary variables within the context window. It
+    is one of two states of LLM memory, the other being parametric memory embedded
+    in pre-trained model weights. Unlike persistent memory, which exists at the application
+    level outside the model's ephemeral execution cycle to maintain continuity across
+    interactions, contextual (runtime) memory is ephemeral and can be cleared, shifted,
+    or overwritten during processing.
+  model: claude-sonnet-4-6
+Q07:
+  query: What is the 4W Memory Taxonomy?
+  type: WHAT
+  gold_ids:
+  - OKU-0001
+  - OKU-0008
+  - OKU-0038
+  - OKU-0039
+  - OKU-0040
+  - OKU-0041
+  - OKU-0250
+  reference: 'The 4W Memory Taxonomy is a structured classification framework proposed
+    to enable consistent analysis across diverse AI memory architectures, characterizing
+    memory design through four core dimensions: **When** (the temporal lifecycle of
+    memory, from transient buffers to persistent cross-session storage), **What**
+    (the type of information captured, such as procedural skills, declarative facts,
+    or personalized models), **How** (the storage representation, ranging from implicit
+    parametric weights to explicit external formats like text, vectors, or graphs),
+    and **Which** (the modality of information, distinguishing single-modal from multimodal
+    memory). The taxonomy applies to both single- and multi-agent systems and is intended
+    to systematize the fragmented literature on AI memory mechanisms.'
+  model: claude-sonnet-4-6
+Q09:
+  query: What is memory consolidation in AI agents?
+  type: WHAT
+  gold_ids:
+  - OKU-0018
+  - OKU-0026
+  - OKU-0089
+  - OKU-0092
+  - OKU-0242
+  reference: Memory consolidation in AI agents is a process that optimizes storage
+    structures and enhances retrieval efficiency by performing semantic abstraction
+    and summarization of fragmented memories. It involves periodically transforming
+    recent episodic traces into more stable, generalized forms — such as summaries,
+    reflections, and reusable skills — at strategic moments, inspired by how the biological
+    brain reactivates and integrates experiences during quiet periods like sleep.
+    Architecturally, this is often implemented through mechanisms that reorganize,
+    de-duplicate, and abstract long-term memory entries during offline phases, separating
+    rapid acquisition from gradual integration using a volatile buffer and a stable
+    repository.
+  model: claude-sonnet-4-6
+Q11:
+  query: What are the main memory operations identified in the literature?
+  type: WHAT
+  gold_ids:
+  - OKU-0411
+  reference: Based on the literature, the main memory operations identified are **consolidation**,
+    **indexing**, **retrieval**, and **updating**. Consolidation involves processing
+    and storing information, indexing organizes it for efficient access, retrieval
+    fetches relevant information in response to queries, and updating modifies existing
+    stored information. These operations are applied across various memory tools and
+    components, such as vector databases, graph databases, and retrieval functions,
+    to support tasks like knowledge retrieval and context-augmented generation.
+  model: claude-sonnet-4-6
+Q13:
+  query: What is continual learning in the context of parametric memory?
+  type: WHAT
+  gold_ids:
+  - OKU-0061
+  - OKU-0267
+  - OKU-0278
+  - OKU-0385
+  - OKU-0386
+  - OKU-0387
+  reference: Continual learning in the context of parametric memory refers to the
+    challenge of updating knowledge stored within model parameters and weights over
+    time without suffering from catastrophic forgetting. Because parametric memory
+    is embedded directly in model parameters through training processes such as pre-training,
+    fine-tuning, or parameter-efficient adaptation, updating it to incorporate new
+    knowledge requires expensive gradient-based retraining and risks degrading previously
+    learned information. Approaches to continual learning in this setting include
+    task incremental, class incremental, and domain incremental learning strategies,
+    as well as non-parametric methods that aim to enable ongoing adaptation without
+    increasing model parameters.
+  model: claude-sonnet-4-6
+Q14:
+  query: What is multi-source memory and what challenges does it introduce?
+  type: WHAT
+  gold_ids:
+  - OKU-0043
+  - OKU-0070
+  - OKU-0099
+  - OKU-0210
+  - OKU-0229
+  - OKU-0243
+  reference: Multi-source (multimodal) memory is a memory system that integrates information
+    from multiple modalities — such as text, images, audio, and video — to enable
+    perception and reasoning about complex environments, often implemented via multimodal
+    foundation models. It introduces challenges around aligning heterogeneous data
+    streams (e.g., speaker faces, slide timestamps, and verbal references) into coherent
+    representations, as well as maintaining both short-term compactness and long-term
+    traceability across modalities. In multi-agent settings, such memory systems further
+    require managing concurrency, provenance, and access control to support coordinated
+    task execution and experience reuse across multiple agents.
+  model: claude-sonnet-4-6
+Q15:
+  query: Why does context window saturation cause performance degradation in LLM agents?
+  type: WHY
+  gold_ids:
+  - CKU-0039
+  reference: Context window saturation causes performance degradation in LLM agents
+    because the finite context window cannot accommodate the massive accumulation
+    of long-term experiences required for effective agent operation. Although context
+    windows have expanded over time, they cannot substitute for persistent storage,
+    and when agents rely on externally stored memory systems to compensate, those
+    systems often face bottlenecks in retrieval efficiency and semantic relevance
+    matching. This fundamental architectural conflict between LLMs' inherent limitations
+    and the functional requirements of robust memory systems ultimately hinders the
+    agent's ability to effectively access and utilize relevant past experiences.
+  model: claude-sonnet-4-6
+Q16:
+  query: Why does memory consolidation improve long-term agent performance?
+  type: WHY
+  gold_ids:
+  - CKU-0003
+  - CKU-0006
+  - CKU-0007
+  - CKU-0012
+  - CKU-0044
+  - CKU-0047
+  - CKU-0052
+  - CKU-0071
+  reference: Memory consolidation improves long-term agent performance because it
+    transforms raw, transient interactions into stable, reusable knowledge that agents
+    can draw upon across future tasks. Through processes such as local consolidation,
+    cluster fusion, and global integration, raw materials are synthesized into insights,
+    while procedural memory stores and reuses learned action sequences to reduce repeated
+    learning and improve efficiency over time. Without consolidation, agents lack
+    temporal continuity and treat each interaction as isolated, failing to accumulate
+    experience; with it, they achieve temporal coherence, continual adaptation, and
+    long-horizon competence.
+  model: claude-sonnet-4-6
+Q17:
+  query: Why does parametric memory modification risk degrading general reasoning
+    ability?
+  type: WHY
+  gold_ids:
+  - CKU-0051
+  reference: Parametric memory modification risks degrading general reasoning ability
+    because knowledge internalized into model parameters is difficult to modify or
+    remove precisely without causing unintended side effects. When targeted edits
+    are made to update or correct specific knowledge, those changes can interfere
+    with the broader parameter structure that supports general reasoning, limiting
+    the system's flexibility and adaptability. This is analogous to the problem of
+    catastrophic forgetting, where altering internalized knowledge disrupts other
+    capabilities encoded in the same parameters.
+  model: claude-sonnet-4-6
+Q18:
+  query: Why does forgetting improve memory efficiency in AI systems?
+  type: WHY
+  gold_ids:
+  - CKU-0017
+  - CKU-0019
+  - CKU-0055
+  reference: Forgetting improves memory efficiency in AI systems because it allows
+    selective retention of high-value information while discarding redundant or inactive
+    data, preventing storage from becoming overloaded. Frequency-based forgetting,
+    for example, uses retrieval behavior to prioritize frequently accessed memories
+    and remove unused ones, ensuring efficient retrieval and storage equilibrium.
+    Similarly, heat-based strategies dynamically migrate and evict dialogue context
+    based on usage patterns such as access frequency, interaction depth, and time
+    decay, while importance-driven approaches combine temporal, frequency, and semantic
+    signals to prune low-value content. Together, these mechanisms maintain a balance
+    between storage capacity and retrieval performance by continuously adapting what
+    is kept based on relevance and use.
+  model: claude-sonnet-4-6
+Q20:
+  query: Why does merging multi-source memory without conflict checks cause hallucinations?
+  type: WHY
+  gold_ids:
+  - CKU-0021
+  reference: When multi-source memory is merged without conflict checks, contradictory
+    or redundant information from different agents or sources can coexist in the shared
+    memory without resolution. Because isolated memory models do not share information,
+    they lead to redundant storage and information silos, meaning that when these
+    siloed memories are naively combined, inconsistent facts are treated as equally
+    valid. As a result, the system may retrieve and present conflicting information
+    as coherent knowledge, producing hallucinations where outputs are not grounded
+    in a single consistent representation of reality.
+  model: claude-sonnet-4-6
+Q22:
+  query: Why does long-term memory enable continuity and personalisation in AI agents?
+  type: WHY
+  gold_ids:
+  - CKU-0003
+  - CKU-0008
+  - CKU-0034
+  - CKU-0037
+  - CKU-0047
+  - CKU-0071
+  - CKU-0077
+  reference: Long-term memory enables continuity and personalisation in AI agents
+    because, without it, systems lack temporal continuity and cognitive consistency,
+    treating each interaction as an isolated task and failing to accumulate experience.
+    By encoding, retrieving, and utilising historical information, memory allows agents
+    to form user profiles and retain knowledge across sessions, transforming them
+    from passive tools into persistently adaptive agents. Persistent memory stores
+    user data and interaction history over time, enabling tailored responses and coherent
+    long-horizon behaviour independent of any single inference call, and abstraction
+    mechanisms further preserve long-term persona coherence by converting dialogue
+    turns into high-level, semantically consistent representations.
+  model: claude-sonnet-4-6
+Q23:
+  query: Why does parametric memory provide more stable reasoning than contextual
+    memory?
+  type: WHY
+  gold_ids:
+  - CKU-0013
+  reference: Parametric memory provides more stable reasoning because it is embedded
+    directly within model parameters and weights, allowing the model to access knowledge
+    rapidly during inference without requiring explicit retrieval steps. Since the
+    information is internalized through training processes, it is consistently available
+    and does not depend on the success or quality of an external retrieval mechanism.
+    However, this stability comes at a cost, as parametric memory suffers from catastrophic
+    forgetting when new knowledge is learned and requires expensive gradient-based
+    updates to modify.
+  model: claude-sonnet-4-6
+Q24:
+  query: Why does memory compression lead to performance degradation?
+  type: WHY
+  gold_ids:
+  - CKU-0073
+  reference: Memory compression leads to performance degradation because compressing
+    prompts or memory reduces the input size by removing or condensing information,
+    which can cause the model to lose relevant context or details that are necessary
+    for accurate responses. Although compression accelerates inference by allowing
+    faster processing, the trade-off is that the fidelity of the retained information
+    may be insufficient to maintain the same quality of outputs as when the full,
+    uncompressed memory is available.
+  model: claude-sonnet-4-6
+Q25:
+  query: Why does cross-textual integration of multi-source memory enable deeper reasoning?
+  type: WHY
+  gold_ids:
+  - CKU-0020
+  - CKU-0053
+  - CKU-0064
+  reference: Cross-textual integration of multi-source memory enables deeper reasoning
+    because fusing heterogeneous signals—such as text, tool outputs, environmental
+    feedback, and multimodal cues—into unified representations reduces ambiguity,
+    improves reference resolution, and produces structured knowledge that is more
+    useful for downstream reasoning than raw concatenation or isolated retrieval.
+    Early fusion stabilizes low-level cues and grounds verbal mentions to visual or
+    contextual regions, while global integration consolidates high-level, consistent
+    representations from accumulated experience, distilling task-agnostic principles
+    that support reuse across scenarios. Together, these mechanisms ensure memory
+    continuity, long-term traceability, and a reliable contextual foundation that
+    allows agents to perform complex follow-up reasoning and cross-task planning.
+  model: claude-sonnet-4-6
+Q27:
+  query: Why does the advancement of LLMs lead to a surge in memory-related publications?
+  type: WHY
+  gold_ids:
+  - CKU-0002
+  reference: The advancement of LLMs leads to a surge in memory-related publications
+    because standard LLMs treat each interaction as isolated and stateless, preventing
+    the effective reuse of historical data for subsequent decisions. As LLM-driven
+    agents transition from single-task execution to continuous adaptation and experience
+    accumulation in dynamic environments, memory mechanisms become essential to overcome
+    these limitations. By integrating sophisticated, structured memory architectures,
+    LLM-powered agents can maintain behavioral coherence, make rational decisions,
+    and collaborate effectively—driving significant research interest in this area.
+  model: claude-sonnet-4-6
+Q28:
+  query: Why does reliance on RAG and long context windows create diminishing signal-to-noise
+    ratio?
+  type: WHY
+  gold_ids:
+  - CKU-0039
+  reference: Reliance on RAG and long context windows creates a diminishing signal-to-noise
+    ratio because finite context windows cannot accommodate the massive accumulation
+    of long-term experiences, even as those windows expand. When externally stored
+    memory must be retrieved to compensate, systems face bottlenecks in retrieval
+    efficiency and semantic relevance matching, meaning that more content is injected
+    into the context but with decreasing precision in identifying what is truly relevant.
+    As a result, the useful signal becomes diluted by less pertinent retrieved information,
+    degrading overall memory system performance.
+  model: claude-sonnet-4-6
+Q30:
+  query: How confident is the literature that human short-term memory holds about
+    four meaningful chunks?
+  type: HOW-SURE
+  gold_ids:
+  - PKU-0003
+  reference: The literature expresses strong confidence that human short-term memory
+    holds about four meaningful chunks under normal conditions without rehearsal or
+    grouping. This claim is grounded in the well-established Atkinson–Shiffrin Tri-Store
+    Model, which describes short-term memory as a store of limited capacity, and is
+    explicitly cited in the literature as a foundational psychological framework.
+  model: claude-sonnet-4-6
+Q31:
+  query: How strong is the evidence that long-term memory will remain a core capability
+    of foundation models?
+  type: HOW-SURE
+  gold_ids:
+  - PKU-0001
+  - PKU-0029
+  reference: The evidence is strong that long-term memory will remain a core capability
+    of foundation models. This is supported by the fact that OpenAI's ChatGPT already
+    launched a dedicated Memory feature in 2024 to retain user preferences and cross-session
+    history, indicating industry-wide recognition of its importance. Furthermore,
+    it is well-established that finite context windows cannot substitute for persistent
+    long-term storage, meaning external memory systems are a necessary architectural
+    complement rather than an optional feature.
+  model: claude-sonnet-4-6
+Q33:
+  query: How well do state-of-the-art models perform on memory retrieval benchmarks?
+  type: HOW-SURE
+  gold_ids:
+  - PKU-0014
+  - PKU-0018
+  - PKU-0034
+  - PKU-0049
+  reference: State-of-the-art models show mixed and limited performance on memory
+    retrieval benchmarks. The evaluation landscape itself lacks unified assessment
+    criteria, making direct comparisons difficult. Some systems like Mem-0g deliver
+    only modest gains over base systems on long-dialogue benchmarks, while the ENGRAM
+    project found that a basic typed memory structure (episodic, semantic, and procedural)
+    can achieve performance comparable to more complex memory systems. Certain specialized
+    methods such as SELF-PARAM show superior results on factual, associative, and
+    sense-making memory tasks, but overall the field has yet to establish consistent
+    benchmarks that allow definitive conclusions about state-of-the-art performance.
+  model: claude-sonnet-4-6
+Q35:
+  query: How strong is the evidence that KV cache storage optimisation methods preserve
+    performance?
+  type: HOW-SURE
+  gold_ids:
+  - PKU-0014
+  - PKU-0016
+  reference: The evidence that KV cache storage optimisation methods preserve performance
+    is moderate to strong, but varies by approach and context. Compressing latent
+    representations has been shown with strong evidence to yield competitive performance
+    and accelerated inference, outperforming traditional chain-of-thought prompting
+    and single-agent baselines. Graph-based memory extensions like Mem-0g, which enrich
+    KV-style storage with entity and relation preservation, show only modest gains
+    over base systems on long-dialogue benchmarks, suggesting the performance benefits
+    are real but not dramatic in all settings.
+  model: claude-sonnet-4-6
+Q39:
+  query: How reliable is the claim that fusion methods in multi-modal memory coordination
+    improve cross-modal integration?
+  type: HOW-SURE
+  gold_ids:
+  - PKU-0014
+  reference: The claim that fusion methods in multi-modal memory coordination improve
+    cross-modal integration is moderately reliable. Evidence comes from systems like
+    Mem-0g, a graph-based extension that combines vector search with graph traversal
+    to preserve entities and relations alongside embeddings, which delivers only modest
+    gains over the base system on long-dialogue benchmarks. This suggests that while
+    such fusion approaches do offer benefits—such as improved reference resolution
+    and memory traceability—the improvements are incremental rather than dramatic,
+    and the confidence in the claim is tempered by the limited magnitude of observed
+    gains under specific benchmark conditions.
+  model: claude-sonnet-4-6

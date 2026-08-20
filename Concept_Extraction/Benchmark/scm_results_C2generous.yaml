@@ -1,0 +1,340 @@
+condition: C2_generous
+queries:
+  Q01:
+    text: What is the bullwhip effect in supply chains?
+    type: WHAT
+    answer: I am sorry, but I do not have any data tables provided to answer your
+      question about the bullwhip effect in supply chains. Therefore, I cannot provide
+      a response supported by specific data references as requested.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no information about the
+      bullwhip effect, completely failing to answer the question.
+  Q02:
+    text: What are the main causes of the bullwhip effect?
+    type: WHAT
+    answer: I am sorry, but I do not have any data tables provided to answer this
+      question. Therefore, I cannot provide a response supported by specific data
+      references as requested.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no relevant information
+      about the bullwhip effect causes.
+  Q03:
+    text: What is supply chain resilience and what are its key elements?
+    type: WHAT
+    answer: I am sorry, but I do not have any data tables provided to answer your
+      question about supply chain resilience and its key elements. Therefore, I cannot
+      provide a response supported by specific data references as requested.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no information about supply
+      chain resilience, contradicting the reference entirely.
+  Q04:
+    text: What is sustainable supply chain management?
+    type: WHAT
+    answer: I am sorry, but I do not have any data tables provided to answer your
+      question about sustainable supply chain management. Therefore, I cannot provide
+      a response supported by specific data references as requested.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no relevant information
+      about sustainable supply chain management.
+  Q05:
+    text: What types of contracts are used to coordinate supply chains?
+    type: WHAT
+    answer: I am sorry, but I do not have any data tables provided to answer this
+      question. Therefore, I cannot identify the specific types of contracts used
+      to coordinate supply chains based on the required evidence format.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no relevant information,
+      completely failing to address the question about supply chain contracts.
+  Q06:
+    text: What is postponement in supply chain design and when is it used?
+    type: WHAT
+    answer: I am sorry, but I do not have any data tables provided to answer your
+      question about postponement in supply chain design. Therefore, I cannot provide
+      a response supported by specific data references as requested.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no information about postponement,
+      completely failing to address the question.
+  Q07:
+    text: What metrics are used to measure supply chain performance?
+    type: WHAT
+    answer: I am sorry, but I do not have any data tables provided to answer this
+      question. Therefore, I cannot list specific metrics used to measure supply chain
+      performance based on the required data references.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no relevant information,
+      while the reference contains extensive knowledge about supply chain performance
+      metrics.
+  Q08:
+    text: What is the difference between supply chain risk management and supply chain
+      resilience?
+    type: WHAT
+    answer: I am sorry, but I do not have any data tables or provided information
+      to answer this question. Therefore, I cannot explain the difference between
+      supply chain risk management and supply chain resilience based on the required
+      evidence format.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no answer, completely
+      failing to address the question.
+  Q09:
+    text: Why does demand forecast updating amplify order variability upstream in
+      a supply chain?
+    type: WHY
+    answer: I am sorry, but I do not have any data tables or provided information
+      regarding demand forecast updating or supply chain variability to answer this
+      question.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no relevant information,
+      completely failing to address the question.
+  Q10:
+    text: Why does order batching contribute to the bullwhip effect?
+    type: WHY
+    answer: I am sorry, but I do not have any data tables provided to answer this
+      question. Therefore, I cannot explain why order batching contributes to the
+      bullwhip effect using specific data references.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no relevant information
+      about order batching or the bullwhip effect.
+  Q11:
+    text: Why does information sharing reduce the bullwhip effect?
+    type: WHY
+    answer: I am sorry, but I do not have any data tables provided to answer this
+      question. Therefore, I cannot explain why information sharing reduces the bullwhip
+      effect using specific data references.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no relevant content about
+      information sharing and the bullwhip effect.
+  Q12:
+    text: Why do rationing and shortage gaming distort demand signals in supply chains?
+    type: WHY
+    answer: I am sorry, but I do not have any data tables or provided information
+      regarding why rationing and shortage gaming distort demand signals in supply
+      chains. Therefore, I cannot provide an answer based on the required data references.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no relevant information,
+      completely failing to address the question.
+  Q13:
+    text: Why do organizational barriers lead to poor supply chain inventory performance?
+    type: WHY
+    answer: I am sorry, but I do not have any data tables or provided information
+      regarding why organizational barriers lead to poor supply chain inventory performance.
+      Therefore, I cannot provide a detailed answer supported by specific data references.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant content, while
+      the reference gives a detailed explanation of silos, misaligned incentives,
+      and remedies.
+  Q14:
+    text: How do buyback contracts induce a retailer to order the supply-chain-optimal
+      quantity?
+    type: WHY
+    answer: I am sorry, but I do not have any data tables or provided information
+      regarding buyback contracts or supply-chain-optimal quantities. Therefore, I
+      cannot answer your question based on the required data references.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no information, while
+      the reference gives a detailed explanation of buyback contract mechanics.
+  Q15:
+    text: Why do disruptions propagate through a supply chain as a ripple effect?
+    type: WHY
+    answer: I am sorry, but I do not have any data tables or provided information
+      to answer this question. Therefore, I cannot explain why disruptions propagate
+      through a supply chain as a ripple effect based on the required evidence format.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no relevant information,
+      completely failing to address the question.
+  Q16:
+    text: How well-established is the claim that the bullwhip effect is present in
+      aggregate industry-level data?
+    type: HOW-SURE
+    answer: I am sorry, but I do not have any data tables or provided information
+      to answer this question. Therefore, I cannot determine how well-established
+      the claim is regarding the bullwhip effect in aggregate industry-level data
+      based on the required evidence format.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no substantive answer, completely
+      missing the nuanced discussion about Cachon et al. findings, industry variation,
+      and measurement challenges.
+  Q17:
+    text: How strong is the evidence that information sharing mitigates the bullwhip
+      effect?
+    type: HOW-SURE
+    answer: I am sorry, but I do not have any data tables or provided information
+      regarding the bullwhip effect or information sharing to analyze. Therefore,
+      I cannot provide an assessment of the evidence on this topic based on the required
+      data references.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no relevant content, completely
+      failing to address the question.
+  Q18:
+    text: How settled is the claim that sustainable supply chain practices improve
+      firm performance?
+    type: HOW-SURE
+    answer: I am sorry, but I do not have any data tables provided to analyze this
+      claim. As a result, I cannot provide a summary of evidence or determine how
+      settled the claim is based on specific datasets.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no substantive answer,
+      while the reference requires a nuanced assessment of meta-analytic evidence,
+      moderators, and methodological limitations.
+  Q19:
+    text: How confident is the literature that vendor-managed inventory reduces demand
+      distortion?
+    type: HOW-SURE
+    answer: I am sorry, but I do not have any data tables or literature provided to
+      answer this question. Therefore, I cannot determine how confident the literature
+      is regarding whether vendor-managed inventory reduces demand distortion.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no substantive answer, while
+      the reference contains detailed analysis of VMI's effects on demand distortion.
+  Q20:
+    text: How confident is the literature that quantitative planning models can adequately
+      represent real-world supply chain uncertainty?
+    type: HOW-SURE
+    answer: I am sorry, but I do not have any data tables or provided literature to
+      analyze regarding quantitative planning models and supply chain uncertainty.
+      Therefore, I cannot provide an assessment of how confident the literature is
+      on this topic.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no substantive answer,
+      completely failing to address the question.
+  Q21:
+    text: Why does it make sense for a manufacturer to collaborate with its distributors,
+      and what aspects of its business could be improved through such collaboration?
+    type: EXPLORATORY
+    answer: I am sorry, but I do not have any data tables provided to answer this
+      question. Because there is no input data available to reference, I cannot provide
+      a response supported by specific records as required by your instructions.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant content, completely
+      failing to address the question about manufacturer-distributor collaboration.
+  Q22:
+    text: A firm is experiencing large swings in production volume that its actual
+      customer demand doesn't justify. What could be causing this, and what should
+      it do about it?
+    type: EXPLORATORY
+    answer: I am sorry, but I cannot answer this question because no data tables were
+      provided to analyze the specific situation of the firm. To provide an accurate
+      diagnosis and recommendation based on your requirements, I would need access
+      to the relevant datasets containing production volumes, customer demand figures,
+      or operational logs.
+    quality: 1.0
+    judge_note: The candidate refuses to answer, claiming no data tables were provided,
+      when the question is conceptual and requires knowledge of supply chain phenomena
+      like the bullwhip effect—no data is needed.
+  Q23:
+    text: What trade-offs should a company weigh when deciding how much inventory
+      to hold and where to hold it in its supply chain?
+    type: EXPLORATORY
+    answer: I am sorry, but I do not have any data tables provided to answer this
+      question. Because there is no input data available to reference, I cannot provide
+      a response supported by specific data records as required.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no relevant content, completely
+      failing to address the trade-offs question.
+  Q24:
+    text: How should a supply chain manager prepare for disruptions, and how does
+      that differ from managing ordinary demand variability?
+    type: EXPLORATORY
+    answer: I am sorry, but I do not have any data tables or provided information
+      to answer this question. Therefore, I cannot provide a response based on specific
+      data references as requested.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no relevant content, while
+      the reference contains detailed supply chain disruption management knowledge.
+  Q25:
+    text: If a company wants to make its supply chain more sustainable, what levers
+      does the literature suggest, and how well-supported are they?
+    type: EXPLORATORY
+    answer: I am sorry, but I do not have any data tables or literature provided in
+      the input to answer this question. As I cannot make up information and must
+      rely solely on the provided data for supporting evidence, I am unable to list
+      the specific levers suggested by the literature or determine how well-supported
+      they are.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no relevant content, while
+      the reference contains extensive, detailed information about sustainable supply
+      chain levers and their evidence base.
+  Q26:
+    text: What is the purpose of holding inventory in a supply chain?
+    type: WHAT
+    answer: I am sorry, but I do not have any data tables provided to answer this
+      question. Therefore, I cannot provide a response supported by specific data
+      references as requested.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no answer, completely failing
+      to address the question about inventory purposes in a supply chain.
+  Q27:
+    text: What are the main functions of inventory in a supply chain, and what roles
+      do they play?
+    type: WHAT
+    answer: I am sorry, but I do not have any data tables provided to answer this
+      question. Therefore, I cannot provide a response supported by specific data
+      references as requested.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no answer, completely
+      failing to address the question about inventory functions in a supply chain.
+  Q28:
+    text: Why is order batching considered a trade-off, and what exactly is being
+      traded off?
+    type: WHY
+    answer: I am sorry, but I do not have any data tables or provided information
+      regarding order batching to answer this question. Therefore, I cannot explain
+      why it is considered a trade-off or what specifically is being traded off based
+      on the required evidence format.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no answer, while the reference
+      gives a detailed explanation of the cost-versus-variability trade-off in order
+      batching.
+  Q29:
+    text: Why does a supply chain need buffer inventory for raw materials versus for
+      finished goods, and what does each buffer do?
+    type: WHY
+    answer: I am sorry, but I cannot answer this question because no data tables were
+      provided to support the response.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no answer, completely failing
+      to address the question.
+  Q30:
+    text: My customer demand is volatile. How can I be confident that the bullwhip
+      effect is the cause rather than genuine demand variability?
+    type: HOW-SURE
+    answer: I am sorry, but I do not have any data tables or information provided
+      to answer this question. I cannot determine how to distinguish between the bullwhip
+      effect and genuine demand variability without the supporting evidence or datasets.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no relevant information,
+      while the reference gives a detailed diagnostic framework including the bullwhip
+      ratio, Lee's four causes, and data requirements.
+  Q31:
+    text: I have heard conflicting claims about whether the bullwhip effect is real.
+      How can I tell whether my own organization is actually suffering from it?
+    type: HOW-SURE
+    answer: I am sorry, but I do not have any data tables or provided information
+      regarding the bullwhip effect or how to identify it within an organization.
+      Therefore, I cannot provide a data-supported answer to your question.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no useful information,
+      while the reference gives a detailed, actionable answer about diagnosing the
+      bullwhip effect.
+  Q32:
+    text: If my customer demand is volatile, should I have procurement minimize supply
+      cost, or coordinate with demand and production planning across the internal
+      supply chain?
+    type: EXPLORATORY
+    answer: I am sorry, but I do not have any data tables provided to answer this
+      question. Because there is no input data available to support a specific recommendation
+      or analysis, I cannot provide a response based on evidence.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no answer, completely failing
+      to address the supply chain coordination question.
+  Q33:
+    text: I manufacture semi-custom products for a niche market. Is sharing information
+      with my suppliers and customers actually a good idea, or is it as risky as it
+      feels?
+    type: EXPLORATORY
+    answer: I am sorry, but I cannot answer this question because no data tables were
+      provided to support an analysis of the risks and benefits of sharing information
+      with suppliers and customers in your specific manufacturing context.
+    quality: 1.0
+    judge_note: The candidate refuses to answer, citing lack of data tables, when
+      the question requires conceptual supply chain knowledge that doesn't need data
+      tables to address.

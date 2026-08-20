@@ -1,0 +1,2177 @@
+condition: C8
+generator: gemma4:31b
+queries:
+  Q01:
+    text: What is the bullwhip effect in supply chains?
+    type: WHAT
+    profile_type: DEFINITIONAL
+    retrieved:
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0015
+      pool: oku
+      score: 0.7986
+    - id: Bray,_RL,_Mendelson,_H/OKU-0003
+      pool: oku
+      score: 0.7511
+    - id: Bray,_RL,_Mendelson,_H/OKU-0007
+      pool: oku
+      score: 0.7474
+    - id: SET-1
+      pool: reports
+      score: 0.686
+    - id: SET-188
+      pool: reports
+      score: 0.6721
+    - id: SET-233
+      pool: reports
+      score: 0.6711
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/CKU-0016
+      pool: cku
+      score: 0.6222
+    - id: Christopher,_M,_Peck,_H/CKU-0013
+      pool: cku
+      score: 0.6091
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/ECKU-0001
+      pool: ecku
+      score: 0.6044
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/CKU-0020
+      pool: cku
+      score: 0.6001
+    coherence: 0.6762
+    context_tokens: 185
+    answer: The bullwhip effect is a supply chain phenomenon where demand variability
+      is amplified as it moves upstream from retailers to manufacturers. It occurs
+      when production variance exceeds demand variance, which can result in distorted
+      visibility, increased vulnerability, and inefficiencies such as higher costs
+      and excessive inventory.
+    quality: 3.0
+    judge_note: Captures the core concept of upstream demand amplification and some
+      consequences, but misses key details like the multi-echelon progression, the
+      bullwhip ratio measure, root causes (ordering policies, delays, behavioral responses),
+      and the critical distinction that bullwhip is supply-chain-created variability
+      rather than market-originated variability.
+  Q02:
+    text: What are the main causes of the bullwhip effect?
+    type: WHAT
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0015
+      pool: oku
+      score: 0.7475
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0012
+      pool: oku
+      score: 0.6951
+    - id: Bray,_RL,_Mendelson,_H/OKU-0007
+      pool: oku
+      score: 0.6885
+    - id: SET-1
+      pool: reports
+      score: 0.6274
+    - id: SET-233
+      pool: reports
+      score: 0.611
+    - id: SET-220
+      pool: reports
+      score: 0.611
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/CKU-0016
+      pool: cku
+      score: 0.5954
+    - id: Wang,_X,_Disney,_SM/CKU-0001
+      pool: cku
+      score: 0.5771
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/ECKU-0001
+      pool: ecku
+      score: 0.5724
+    - id: Christopher,_M,_Peck,_H/CKU-0013
+      pool: cku
+      score: 0.5618
+    coherence: 0.6287
+    context_tokens: 171
+    answer: 'The main causes of the bullwhip effect include:
+
+
+      *   **Mechanisms:** Demand forecast updating, order batching, price fluctuations
+      (such as wholesale price discounting), and rationing or shortage gaming.
+
+      *   **Amplifying Factors:** Uncertainty amplification, information lead times,
+      resource constraints that lead to production smoothing, and using sales as a
+      proxy for demand.
+
+      *   **Additional Contributing Factors:** Auto-correlated demand, demand shocks,
+      reworking inventory costs, and the "demand-stealing effect."'
+    quality: 4.0
+    judge_note: Covers the four classic causes correctly and adds relevant amplifying
+      factors, but lacks the detailed explanations of mechanisms (e.g., how forecast
+      updating works, how lead times enlarge pipeline stock) and some specifics like
+      behavioral overreaction or duplicate orders that the reference emphasizes.
+  Q03:
+    text: What is supply chain resilience and what are its key elements?
+    type: WHAT
+    profile_type: DEFINITIONAL
+    retrieved:
+    - id: Christopher,_M,_Peck,_H/OKU-0003
+      pool: oku
+      score: 0.7891
+    - id: Pournader,_M,_Kach,_A,_Talluri,_S/OKU-0012
+      pool: oku
+      score: 0.7546
+    - id: Christopher,_M,_Peck,_H/OKU-0009
+      pool: oku
+      score: 0.7399
+    - id: SET-5
+      pool: reports
+      score: 0.6758
+    - id: SET-115
+      pool: reports
+      score: 0.6628
+    - id: SET-40
+      pool: reports
+      score: 0.6457
+    - id: Pournader,_M,_Kach,_A,_Talluri,_S/CKU-0031
+      pool: cku
+      score: 0.5868
+    - id: Christopher,_M,_Peck,_H/CKU-0005
+      pool: cku
+      score: 0.5853
+    - id: Christopher,_M,_Peck,_H/ECKU-0007
+      pool: ecku
+      score: 0.5725
+    - id: Christopher,_M,_Peck,_H/ECKU-0006
+      pool: ecku
+      score: 0.5663
+    coherence: 0.6579
+    context_tokens: 172
+    answer: "Supply chain resilience is a component of supply chain management defined\
+      \ by the ability to withstand and recover from disruptions by prioritizing flexibility,\
+      \ redundancy, and collaboration over sole cost efficiency. \n\nIts key elements\
+      \ include:\n*   **Robustness:** The capacity to maintain functionality during\
+      \ uncertainties via supplier flexibility and buffer inventories.\n*   **Redundancy:**\
+      \ The strategic use of inventory buffers and surplus capacity to mitigate risk.\n\
+      *   **Enabling factors:** Collaborative working, supplier risk awareness, and\
+      \ the integration of \"real options thinking\" to improve visibility and network\
+      \ agility."
+    quality: 3.0
+    judge_note: Covers robustness, redundancy, and some enablers but misses the temporal
+      phases (anticipation, resistance, response, recovery, adaptation), performance
+      metrics, and the cost/efficiency trade-offs; also omits adaptability/transformation
+      as a distinct capability.
+  Q04:
+    text: What is sustainable supply chain management?
+    type: WHAT
+    profile_type: DEFINITIONAL
+    retrieved:
+    - id: Carter,_CR,_Rogers,_DS/OKU-0006
+      pool: oku
+      score: 0.8028
+    - id: Seuring,_S,_&_Müller,_M/OKU-0001
+      pool: oku
+      score: 0.7725
+    - id: Seuring,_S,_&_Müller,_M/OKU-0002
+      pool: oku
+      score: 0.7715
+    - id: SET-212
+      pool: reports
+      score: 0.6696
+    - id: SET-0
+      pool: reports
+      score: 0.6627
+    - id: SET-96
+      pool: reports
+      score: 0.6587
+    - id: Seuring,_S,_&_Müller,_M/ECKU-0025
+      pool: ecku
+      score: 0.5887
+    - id: Seuring,_S,_&_Müller,_M/ECKU-0011
+      pool: ecku
+      score: 0.5814
+    - id: Carter,_CR,_Rogers,_DS/CKU-0007
+      pool: cku
+      score: 0.5776
+    - id: Seuring,_S,_&_Müller,_M/CKU-0004
+      pool: cku
+      score: 0.5684
+    coherence: 0.6654
+    context_tokens: 180
+    answer: Sustainable Supply Chain Management (SSCM) is a form of supply chain management
+      that strategically and transparently integrates an organization's economic,
+      environmental, and social goals through the systemic coordination of interorganizational
+      business processes. It involves incorporating sustainability principles into
+      the management of capital, information, and material flows across all stages
+      of the supply chain to enhance long-term economic performance.
+    quality: 4.0
+    judge_note: Correctly identifies the triple bottom line integration and systemic
+      coordination across the supply chain, but lacks detail on specific practices
+      (responsible sourcing, emissions reduction, reverse logistics), Scope 3 emissions,
+      life-cycle perspective, traceability/audits, and the distinction from green
+      supply chain management.
+  Q05:
+    text: What types of contracts are used to coordinate supply chains?
+    type: WHAT
+    profile_type: ENUMERATIVE
+    retrieved:
+    - id: SET-103
+      pool: reports
+      score: 0.8175
+    - id: SET-57
+      pool: reports
+      score: 0.8115
+    - id: SET-6
+      pool: reports
+      score: 0.7707
+    - id: Cachon,_GP/OKU-0016
+      pool: oku
+      score: 0.5868
+    - id: Cachon,_GP/CKU-0011
+      pool: cku
+      score: 0.5713
+    - id: Cachon,_GP/OKU-0001
+      pool: oku
+      score: 0.5695
+    - id: Cachon,_GP/CKU-0010
+      pool: cku
+      score: 0.5631
+    - id: Cachon,_GP/OKU-0002
+      pool: oku
+      score: 0.5565
+    - id: Cachon,_GP/ECKU-0002
+      pool: ecku
+      score: 0.5458
+    - id: Cachon,_GP/CKU-0003
+      pool: cku
+      score: 0.5434
+    coherence: 0.6336
+    context_tokens: 461
+    answer: 'Contracts used to coordinate supply chains include:
+
+
+      *   **Buyback Contracts:** Redistribute risk and profit.
+
+      *   **Revenue-Sharing Contracts:** Align incentives by having the retailer share
+      a portion of revenue with the supplier.
+
+      *   **Quantity-Discount Contracts:** Influence engagement and align order quantities
+      with supply chain optima.
+
+      *   **Options-Futures Contracts:** Facilitate credible communication in environments
+      with asymmetric information.'
+    quality: 3.0
+    judge_note: Covers some key contract types (buyback, revenue-sharing, quantity
+      discounts, options) but misses wholesale-price, quantity-flexibility, sales-rebate,
+      two-part tariffs, and omits important context about coordination mechanisms,
+      double marginalization, and factors affecting effectiveness.
+  Q06:
+    text: What is postponement in supply chain design and when is it used?
+    type: WHAT
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: Swaminathan,_JM,_Lee,_HL/OKU-0023
+      pool: oku
+      score: 0.7809
+    - id: Swaminathan,_JM,_Lee,_HL/OKU-0026
+      pool: oku
+      score: 0.7566
+    - id: Swaminathan,_JM,_Lee,_HL/OKU-0021
+      pool: oku
+      score: 0.7359
+    - id: SET-44
+      pool: reports
+      score: 0.6428
+    - id: SET-116
+      pool: reports
+      score: 0.6153
+    - id: SET-129
+      pool: reports
+      score: 0.6105
+    - id: Swaminathan,_JM,_Lee,_HL/CKU-0010
+      pool: cku
+      score: 0.5726
+    - id: Swaminathan,_JM,_Lee,_HL/ECKU-0028
+      pool: ecku
+      score: 0.5662
+    - id: Swaminathan,_JM,_Lee,_HL/CKU-0021
+      pool: cku
+      score: 0.5626
+    - id: Swaminathan,_JM,_Lee,_HL/ECKU-0024
+      pool: ecku
+      score: 0.5555
+    coherence: 0.6399
+    context_tokens: 167
+    answer: 'Postponement is a supply chain strategy that delays product differentiation—including
+      manufacturing, assembly, labeling, and packaging—until the latest possible point
+      in the distribution or production process. It achieves this through component
+      standardization, process standardization, and process resequencing to defer
+      customization until demand is revealed or better understood.
+
+
+      It is used when demand is variable, uncertain, or follows a random walk process
+      in order to improve forecast accuracy, lower inventory investment, and reduce
+      uncertainty by aligning production with actual customer demand.'
+    quality: 4.0
+    judge_note: Covers the core concept and key conditions well, including demand
+      uncertainty, delayed differentiation, and multiple forms; misses risk pooling
+      mechanism, decoupling point concept, and trade-offs like flexible-process costs
+      and capacity bottlenecks.
+  Q07:
+    text: What metrics are used to measure supply chain performance?
+    type: WHAT
+    profile_type: ENUMERATIVE
+    retrieved:
+    - id: SET-170
+      pool: reports
+      score: 0.8354
+    - id: SET-75
+      pool: reports
+      score: 0.8312
+    - id: SET-12
+      pool: reports
+      score: 0.7994
+    - id: Lee,_HL,_Billington,_C/OKU-0021
+      pool: oku
+      score: 0.6275
+    - id: Lee,_HL,_Billington,_C/CKU-0041
+      pool: cku
+      score: 0.5706
+    - id: Gunasekaran,_A,_Patel,_C,_McGaughey,_RE/OKU-0013
+      pool: oku
+      score: 0.5685
+    - id: Gunasekaran,_A,_Patel,_C,_McGaughey,_RE/ECKU-0019
+      pool: ecku
+      score: 0.5611
+    - id: Gunasekaran,_A,_Patel,_C,_McGaughey,_RE/OKU-0017
+      pool: oku
+      score: 0.5562
+    - id: Lee,_HL,_Billington,_C/CKU-0003
+      pool: cku
+      score: 0.5556
+    - id: Gunasekaran,_A,_Patel,_C,_McGaughey,_RE/CKU-0052
+      pool: cku
+      score: 0.5556
+    coherence: 0.6461
+    context_tokens: 438
+    answer: 'Supply chain performance is measured using the following metrics:
+
+
+      *   **Core Performance Metrics:** Inventory metrics (levels, positions, and
+      safety stock), customer service and satisfaction metrics (satisfaction, service
+      fill rates, and meeting demands), response and velocity metrics, and coordination
+      and uncertainty metrics (including the bullwhip effect).
+
+      *   **Operational and Supplier Performance Indicators:** Supplier delivery performance,
+      forecasting accuracy, and efficiency metrics regarding resource utilization
+      across planning, sourcing, producing, and delivering.
+
+      *   **Strategic and Functional Dimensions:** Economic performance, sustainability
+      performance (social and environmental), and performance functionals.'
+    quality: 3.0
+    judge_note: Covers several relevant categories (inventory, customer service, supplier
+      performance, sustainability, forecasting) but lacks specific metrics like fill
+      rate, on-time delivery, cash-to-cash cycle, inventory turnover formula, SCOR
+      framework, and many quantitative indicators mentioned in the reference.
+  Q08:
+    text: What is the difference between supply chain risk management and supply chain
+      resilience?
+    type: WHAT
+    profile_type: COMPARATIVE
+    retrieved:
+    - id: Christopher,_M,_Peck,_H/OKU-0004
+      pool: oku
+      score: 0.7502
+    - id: Christopher,_M,_Peck,_H/OKU-0003
+      pool: oku
+      score: 0.7333
+    - id: Pournader,_M,_Kach,_A,_Talluri,_S/OKU-0065
+      pool: oku
+      score: 0.7109
+    - id: SET-115
+      pool: reports
+      score: 0.6538
+    - id: SET-5
+      pool: reports
+      score: 0.6435
+    - id: SET-56
+      pool: reports
+      score: 0.6301
+    - id: Christopher,_M,_Peck,_H/ECKU-0006
+      pool: ecku
+      score: 0.556
+    - id: Christopher,_M,_Peck,_H/CKU-0005
+      pool: cku
+      score: 0.5527
+    - id: Christopher,_M,_Peck,_H/ECKU-0003
+      pool: ecku
+      score: 0.5522
+    - id: Pournader,_M,_Kach,_A,_Talluri,_S/CKU-0031
+      pool: cku
+      score: 0.5437
+    coherence: 0.6326
+    context_tokens: 179
+    answer: Supply chain risk management is a systematic approach to identifying,
+      assessing, and mitigating internal and external risks to prevent disruptions.
+      Supply chain resilience is the ability of a network to withstand and recover
+      from those disruptions using design principles like flexibility, redundancy,
+      and strategic inventory stockpiles instead of focusing solely on cost efficiency.
+    quality: 3.0
+    judge_note: Captures the basic distinction but misses key aspects like resilience's
+      adaptation/learning dimension, the complementary nature of the concepts, and
+      risk management's full toolkit (probability-impact assessments, risk registers,
+      etc.); also oversimplifies resilience enablers and omits the important point
+      about resilience handling unpredicted events.
+  Q09:
+    text: Why does demand forecast updating amplify order variability upstream in
+      a supply chain?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0011
+      pool: oku
+      score: 0.7895
+    - id: Wang,_X,_Disney,_SM/OKU-0003
+      pool: oku
+      score: 0.7244
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0030
+      pool: oku
+      score: 0.7226
+    - id: SET-3
+      pool: reports
+      score: 0.6518
+    - id: SET-174
+      pool: reports
+      score: 0.6494
+    - id: SET-24
+      pool: reports
+      score: 0.6419
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/CKU-0002
+      pool: cku
+      score: 0.6127
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/CKU-0034
+      pool: cku
+      score: 0.5726
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/ECKU-0003
+      pool: ecku
+      score: 0.5619
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/ECKU-0006
+      pool: ecku
+      score: 0.5582
+    coherence: 0.6485
+    context_tokens: 170
+    answer: Demand forecast updating amplifies upstream order variability because
+      each member of the supply chain interprets order data from their immediate downstream
+      partner as a signal of future demand and adjusts their own forecasts accordingly.
+      This repetitive processing, often exacerbated by forecasting techniques like
+      exponential smoothing that continuously update safety stock levels and future
+      demand, leads to exaggerated fluctuations in order quantities as signals propagate
+      upward.
+    quality: 3.0
+    judge_note: 'Captures the core idea of repeated signal processing and forecast
+      updating amplifying variability, but misses key mechanisms: the order-up-to
+      logic formula, how lead times magnify corrections across multiple periods, the
+      inventory replenishment component (cycle stock, safety stock, pipeline inventory
+      adjustments), and the mathematical relationship between forecast changes and
+      order variability.'
+  Q10:
+    text: Why does order batching contribute to the bullwhip effect?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0015
+      pool: oku
+      score: 0.7439
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0001
+      pool: oku
+      score: 0.7416
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0009
+      pool: oku
+      score: 0.7053
+    - id: SET-16
+      pool: reports
+      score: 0.671
+    - id: SET-237
+      pool: reports
+      score: 0.6526
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/CKU-0003
+      pool: cku
+      score: 0.6364
+    - id: SET-233
+      pool: reports
+      score: 0.6349
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/CKU-0009
+      pool: cku
+      score: 0.5951
+    - id: Wang,_X,_Disney,_SM/CKU-0022
+      pool: cku
+      score: 0.5769
+    - id: Fleischmann,_B,_Meyr/ECKU-0057
+      pool: ecku
+      score: 0.5742
+    coherence: 0.6532
+    context_tokens: 184
+    answer: Order batching contributes to the bullwhip effect by consolidating multiple
+      orders into single batches to reduce transportation and transaction costs, which
+      distorts demand signals and amplifies variability as they move upstream. This
+      creates erratic patterns where accumulated demand leads to surges more pronounced
+      than actual consumption, a process further exacerbated by overlapping order
+      cycles and push ordering practices that result in larger, less frequent replenishments.
+    quality: 4.0
+    judge_note: Captures the core mechanism (consolidation creating surges vs. smooth
+      consumption) and mentions overlapping cycles and cost motivations, but omits
+      specifics like fixed setup costs, periodic review systems, end-of-period targets,
+      mitigation strategies, and the local-vs-system trade-off.
+  Q11:
+    text: Why does information sharing reduce the bullwhip effect?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0012
+      pool: oku
+      score: 0.6589
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0015
+      pool: oku
+      score: 0.632
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0020
+      pool: oku
+      score: 0.6183
+    - id: SET-11
+      pool: reports
+      score: 0.5874
+    - id: SET-83
+      pool: reports
+      score: 0.5843
+    - id: SET-1
+      pool: reports
+      score: 0.5779
+    - id: Wang,_X,_Disney,_SM/CKU-0025
+      pool: cku
+      score: 0.5602
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/CKU-0023
+      pool: cku
+      score: 0.542
+    - id: Fleischmann,_B,_Meyr/ECKU-0081
+      pool: ecku
+      score: 0.5383
+    - id: Bray,_RL,_Mendelson,_H/CKU-0014
+      pool: cku
+      score: 0.5366
+    coherence: 0.5836
+    context_tokens: 154
+    answer: Information sharing reduces the bullwhip effect by eliminating information
+      asymmetry and reducing uncertainty through the exchange of production capacity,
+      inventory levels, and demand data. This transparency allows supply chain members
+      to update forecasts using the same raw data instead of interpreting signals
+      independently, which prevents the amplification of demand variability and minimizes
+      forecast inaccuracies. As a result, upstream sites can align inventory and production
+      planning with actual downstream demand, improving coordination and reducing
+      order variability.
+    quality: 4.0
+    judge_note: Correctly identifies the core mechanism (eliminating information asymmetry,
+      sharing raw data to prevent independent signal interpretation) but omits important
+      nuances like specific mechanisms (CPFR, VMI), the distinction between information
+      availability and coordination, and the caveat that bullwhip can persist even
+      with full visibility due to batching, promotions, or behavioral biases.
+  Q12:
+    text: Why do rationing and shortage gaming distort demand signals in supply chains?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0028
+      pool: oku
+      score: 0.7777
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0005
+      pool: oku
+      score: 0.7249
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0026
+      pool: oku
+      score: 0.7234
+    - id: SET-58
+      pool: reports
+      score: 0.6656
+    - id: SET-233
+      pool: reports
+      score: 0.6477
+    - id: SET-165
+      pool: reports
+      score: 0.6278
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/ECKU-0001
+      pool: ecku
+      score: 0.6003
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/CKU-0005
+      pool: cku
+      score: 0.5989
+    - id: Fleischmann,_B,_Meyr/CKU-0075
+      pool: cku
+      score: 0.5821
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/ECKU-0007
+      pool: ecku
+      score: 0.5737
+    coherence: 0.6522
+    context_tokens: 155
+    answer: Rationing and shortage gaming distort demand signals because manufacturers
+      often allocate limited supplies proportional to order size rather than actual
+      need. This incentivizes customers and resellers to intentionally exaggerate
+      their orders to secure larger allocations, creating inflated orders that do
+      not reflect real market needs and causing dramatic fluctuations in order variability
+      that amplify the bullwhip effect.
+    quality: 4.0
+    judge_note: Correctly identifies the core mechanism (proportional allocation incentivizing
+      inflated orders creating phantom demand and bullwhip effect) but omits the downstream
+      consequences (capacity overexpansion, order cancellations after availability
+      improves) and mitigation strategies mentioned in the reference.
+  Q13:
+    text: Why do organizational barriers lead to poor supply chain inventory performance?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: Lee,_HL,_Billington,_C/OKU-0067
+      pool: oku
+      score: 0.7108
+    - id: Lee,_HL,_Billington,_C/OKU-0004
+      pool: oku
+      score: 0.678
+    - id: Lee,_HL,_Billington,_C/OKU-0033
+      pool: oku
+      score: 0.6759
+    - id: SET-170
+      pool: reports
+      score: 0.5982
+    - id: SET-199
+      pool: reports
+      score: 0.5966
+    - id: SET-142
+      pool: reports
+      score: 0.5921
+    - id: Lee,_HL,_Billington,_C/CKU-0028
+      pool: cku
+      score: 0.5415
+    - id: Lee,_HL,_Billington,_C/CKU-0029
+      pool: cku
+      score: 0.5355
+    - id: Lee,_HL,_Billington,_C/CKU-0044
+      pool: cku
+      score: 0.5332
+    - id: Cachon,_GP/ECKU-0015
+      pool: ecku
+      score: 0.5038
+    coherence: 0.5966
+    context_tokens: 164
+    answer: Organizational barriers—such as differences in objectives, performance
+      metrics, disagreements over inventory ownership, and an unwillingness to commit
+      resources—prevent coordinated inventory control. This creates a misalignment
+      of priorities where entities optimize their own performance evaluations rather
+      than the overall supply chain, inhibiting the optimal reallocation of inventory
+      investments. These inefficiencies result in excessive inventory, longer lead
+      times, and poor customer service.
+    quality: 3.0
+    judge_note: Captures the core idea of siloed optimization and misaligned incentives
+      but lacks the specific functional examples (purchasing, sales, production, logistics,
+      finance), the mechanisms like forecast bias, duplicated safety stocks, and fragmented
+      decision rights, and the remedies discussed in the reference.
+  Q14:
+    text: How do buyback contracts induce a retailer to order the supply-chain-optimal
+      quantity?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: Cachon,_GP/OKU-0004
+      pool: oku
+      score: 0.7881
+    - id: Cachon,_GP/OKU-0010
+      pool: oku
+      score: 0.7464
+    - id: Cachon,_GP/OKU-0003
+      pool: oku
+      score: 0.7232
+    - id: SET-103
+      pool: reports
+      score: 0.6555
+    - id: SET-27
+      pool: reports
+      score: 0.654
+    - id: SET-57
+      pool: reports
+      score: 0.6501
+    - id: Cachon,_GP/CKU-0009
+      pool: cku
+      score: 0.6319
+    - id: Cachon,_GP/ECKU-0007
+      pool: ecku
+      score: 0.5982
+    - id: Cachon,_GP/CKU-0002
+      pool: cku
+      score: 0.5786
+    - id: Cachon,_GP/ECKU-0001
+      pool: ecku
+      score: 0.5694
+    coherence: 0.6595
+    context_tokens: 178
+    answer: Buyback contracts induce a retailer to order the supply-chain-optimal
+      quantity by aligning the incentives of the supplier and retailer through the
+      redistribution of profit and risk. The supplier agrees to repurchase unsold
+      inventory at a predetermined rate, which partially offsets the cost of leftover
+      inventory and reduces the retailer's risk of overstocking. By adjusting the
+      buyback rate and wholesale price to align the retailer's profit function with
+      that of the supply chain, the supplier encourages the retailer to order quantities
+      closer to the optimal level.
+    quality: 3.0
+    judge_note: Captures the intuition of risk redistribution and incentive alignment
+      but lacks the critical fractile analysis, specific formulas, and the precise
+      mechanism showing how parameter choices equate the retailer's and system's optimal
+      quantities.
+  Q15:
+    text: Why do disruptions propagate through a supply chain as a ripple effect?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: Pournader,_M,_Kach,_A,_Talluri,_S/OKU-0013
+      pool: oku
+      score: 0.7266
+    - id: Pournader,_M,_Kach,_A,_Talluri,_S/OKU-0055
+      pool: oku
+      score: 0.6881
+    - id: Christopher,_M,_Peck,_H/OKU-0002
+      pool: oku
+      score: 0.6823
+    - id: SET-135
+      pool: reports
+      score: 0.6097
+    - id: SET-115
+      pool: reports
+      score: 0.6032
+    - id: SET-233
+      pool: reports
+      score: 0.5836
+    - id: Pournader,_M,_Kach,_A,_Talluri,_S/CKU-0021
+      pool: cku
+      score: 0.5582
+    - id: Pournader,_M,_Kach,_A,_Talluri,_S/ECKU-0014
+      pool: ecku
+      score: 0.5571
+    - id: Pournader,_M,_Kach,_A,_Talluri,_S/CKU-0015
+      pool: cku
+      score: 0.5563
+    - id: Pournader,_M,_Kach,_A,_Talluri,_S/ECKU-0009
+      pool: ecku
+      score: 0.5551
+    coherence: 0.612
+    context_tokens: 188
+    answer: Disruptions propagate as a ripple effect when sustainability-related risks
+      at the subtier levels and supply base translate into larger disruptions. This
+      process is amplified by the bullwhip effect—specifically "rationing games" and
+      order exaggeration during shortages that increase production volatility—and
+      is further exacerbated by poor visibility, supply chain complexity, and demand-stealing
+      effects that drive inventory overordering.
+    quality: 2.0
+    judge_note: The candidate partially touches on propagation mechanisms (poor visibility,
+      complexity, bullwhip effect) but incorrectly conflates the ripple effect with
+      the bullwhip effect, misses the core explanation of interconnected nodes/cascading
+      failures, and focuses narrowly on sustainability risks and rationing games rather
+      than the fundamental network interdependency that drives ripple propagation.
+  Q16:
+    text: How well-established is the claim that the bullwhip effect is present in
+      aggregate industry-level data?
+    type: HOW-SURE
+    profile_type: EPISTEMIC
+    retrieved:
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0015
+      pool: oku
+      score: 0.7327
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0012
+      pool: oku
+      score: 0.6807
+    - id: Bray,_RL,_Mendelson,_H/OKU-0003
+      pool: oku
+      score: 0.6774
+    - id: SET-1
+      pool: reports
+      score: 0.6492
+    - id: SET-220
+      pool: reports
+      score: 0.6212
+    - id: SET-144
+      pool: reports
+      score: 0.6112
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/ECKU-0001
+      pool: ecku
+      score: 0.5753
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/CKU-0020
+      pool: cku
+      score: 0.5702
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/CKU-0026
+      pool: cku
+      score: 0.5675
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/ECKU-0002
+      pool: ecku
+      score: 0.564
+    coherence: 0.6249
+    context_tokens: 1898
+    answer: "Based on the provided sources, here are the confidence qualifications\
+      \ regarding the presence and behavior of the Bullwhip Effect (BWE) in industry-level\
+      \ data:\n\n**Confidence Qualifications**\n\n*   **Relation:** BWE $\\rightarrow$\
+      \ Demand Volatility / Production Variance\n    *   **Epistemic Confidence:**\
+      \ Suggests\n    *   **Basis:** Measured by the amplification ratio ($V[\\text{Production}]/V[\\\
+      text{Demand}]$); noted that while present in some industries (particularly wholesalers),\
+      \ it is not universally observed across all sectors. [ECKU-0001]\n*   **Relation:**\
+      \ Low variance of demand in wholesale industries $\\rightarrow$ Prevents BWE\n\
+      \    *   **Epistemic Confidence:** Established\n    *   **Basis:** Study finds\
+      \ that most retailers and manufacturing industries smooth production; only wholesalers\
+      \ consistently amplify variability, but manufacturing demand is not more volatile\
+      \ than lower levels, contradicting the expected BWE pattern. [CKU-0020]\n* \
+      \  **Relation:** Improvements in SCM $\\rightarrow$ Prevents BWE\n    *   **Epistemic\
+      \ Confidence:** Speculative\n    *   **Basis:** Hypothesis that amplification\
+      \ ratios are decreasing over time; however, findings are based on industry-level\
+      \ data and may not capture firm/product level dynamics. [CKU-0020]\n*   **Relation:**\
+      \ Awareness of BWE/Mitigation $\\rightarrow$ Degrades U.S. economy volatility\n\
+      \    *   **Epistemic Confidence:** Suggests\n    *   **Basis:** Observation\
+      \ that the effect is not as widespread as previously thought and is mitigated\
+      \ by predictable seasonality and production smoothing. [ECKU-0002]\n\n**Overall\
+      \ Verdict: Weak/Contradictory Evidence**\n\nThe claim that the Bullwhip Effect\
+      \ is present in aggregate industry-level data is **poorly established** and\
+      \ highly qualified. While theoretical definitions [OKU-0015] and some reports\
+      \ [SET-1, SET-220] treat it as a known phenomenon, the specific evidence from\
+      \ industry-level data analysis indicates that:\n1.  It is **not universally\
+      \ present** across all industries or levels [OKU-0015, ECKU-0001].\n2.  In some\
+      \ cases, demand volatility actually **decreases** as one moves up the supply\
+      \ chain [OKU-0015].\n3.  Industry-level data specifically contradicts expected\
+      \ BWE patterns in manufacturing sectors [CKU-0020].\n4.  Results are subject\
+      \ to **Temporal Aggregation Bias**, meaning different grouping intervals (quarters\
+      \ vs. years) can distort variability patterns and lead to inconsistent results\
+      \ [REPORTS — SET-144]."
+    quality: 3.0
+    judge_note: The candidate correctly identifies that bullwhip is not universally
+      present and notes wholesalers vs. manufacturing/retail differences, temporal
+      aggregation issues, and measurement sensitivity—all consistent with the reference.
+      However, it overstates the negative case by calling evidence 'poorly established'
+      and 'weak/contradictory,' missing the reference's nuanced conclusion that bullwhip
+      IS well-established in wholesale and firm-level studies, and fails to mention
+      the key point about seasonal adjustment revealing more amplification or how
+      aggregation can mask firm/product-level effects.
+  Q17:
+    text: How strong is the evidence that information sharing mitigates the bullwhip
+      effect?
+    type: HOW-SURE
+    profile_type: EPISTEMIC
+    retrieved:
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0012
+      pool: oku
+      score: 0.6604
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0015
+      pool: oku
+      score: 0.6578
+    - id: Bray,_RL,_Mendelson,_H/OKU-0006
+      pool: oku
+      score: 0.6268
+    - id: SET-1
+      pool: reports
+      score: 0.601
+    - id: SET-11
+      pool: reports
+      score: 0.5867
+    - id: SET-220
+      pool: reports
+      score: 0.5848
+    - id: Bray,_RL,_Mendelson,_H/CKU-0006
+      pool: cku
+      score: 0.5413
+    - id: Wang,_X,_Disney,_SM/CKU-0025
+      pool: cku
+      score: 0.5399
+    - id: Bray,_RL,_Mendelson,_H/CKU-0014
+      pool: cku
+      score: 0.5386
+    - id: Bray,_RL,_Mendelson,_H/ECKU-0001
+      pool: ecku
+      score: 0.5382
+    coherence: 0.5876
+    context_tokens: 1756
+    answer: "Based on the provided sources, here are the confidence qualifications\
+      \ regarding the relationship between information sharing (and related transparency/IT\
+      \ improvements) and the mitigation of the Bullwhip Effect:\n\n**Confidence Qualifications**\n\
+      \n*   **Relation:** Information technology and supply chain management $\\rightarrow$\
+      \ prevents $\\rightarrow$ bullwhip effect\n    *   **Epistemic Confidence:**\
+      \ Established\n    *   **Basis:** Empirical data showing a one-third drop in\
+      \ mean bullwhip among U.S. companies between the periods 1974–1994 and 1995–2008\
+      \ [CKU-0006].\n*   **Relation:** Information transparency (e.g., demand information\
+      \ sharing) $\\rightarrow$ causes $\\rightarrow$ inventory response (which reduces\
+      \ bullwhip effect)\n    *   **Epistemic Confidence:** Established\n    *   **Basis:**\
+      \ Demonstrated effectiveness across various scenarios including base stock policy,\
+      \ batch ordering, correlated demand, price fluctuations, and reverse supply\
+      \ chains [CKU-0025].\n*   **Relation:** Capacity and inventory information sharing\
+      \ $\\rightarrow$ degrades $\\rightarrow$ total logistics costs (by reducing\
+      \ uncertainty)\n    *   **Epistemic Confidence:** Established\n    *   **Basis:**\
+      \ Not explicitly detailed beyond the \"established\" status in the report [REPORTS\
+      \ — SET-11].\n*   **Relation:** Data-driven decision-making $\\rightarrow$ prevents\
+      \ $\\rightarrow$ bullwhip effect\n    *   **Epistemic Confidence:** Established\n\
+      \    *   **Basis:** Mentioned as established in two separate reports [REPORTS\
+      \ — SET-1, REPORTS — SET-220].\n*   **Relation:** Reducing autocorrelation among\
+      \ signals (via improving demand forecasts) $\\rightarrow$ prevents $\\rightarrow$\
+      \ bullwhip effect\n    *   **Epistemic Confidence:** Suggests\n    *   **Basis:**\
+      \ Theoretical mechanism where decreasing the signal-exposure window reduces\
+      \ informational distortions [ECKU-0001].\n\n**Overall Verdict**\n\nThe evidence\
+      \ that information sharing mitigates the bullwhip effect is **strong**. Multiple\
+      \ sources categorize the relationship as \"established,\" supported by both\
+      \ empirical longitudinal data (the reduction of the effect in U.S. companies)\
+      \ and demonstrated effectiveness across a wide variety of supply chain scenarios.\
+      \ While some specific mechanisms (like reducing autocorrelation) are only \"\
+      suggested,\" the overarching conclusion that information transparency and data-driven\
+      \ decision-making prevent or reduce the bullwhip effect is consistently presented\
+      \ as an established fact across reports and knowledge units."
+    quality: 3.0
+    judge_note: 'The candidate correctly concludes that evidence is strong and mentions
+      empirical, theoretical, and scenario-based support, but misses the nuanced assessment
+      present in the reference: the distinction between analytical/simulation/experimental
+      vs. field evidence, the heterogeneity of field results, the persistence of behavioral
+      biases even under full information, and the important caveat that information
+      sharing doesn''t correct every cause (batching, promotions, gaming, incentive
+      misalignment). The candidate oversimplifies by labeling relationships as ''established''
+      without the reference''s careful qualification about context-dependence and
+      causal isolation difficulties.'
+  Q18:
+    text: How settled is the claim that sustainable supply chain practices improve
+      firm performance?
+    type: HOW-SURE
+    profile_type: EPISTEMIC
+    retrieved:
+    - id: SET-85
+      pool: reports
+      score: 0.8
+    - id: SET-78
+      pool: reports
+      score: 0.7787
+    - id: SET-156
+      pool: reports
+      score: 0.7767
+    - id: Carter,_CR,_Rogers,_DS/ECKU-0003
+      pool: ecku
+      score: 0.5823
+    - id: Seuring,_S,_&_Müller,_M/OKU-0026
+      pool: oku
+      score: 0.5532
+    - id: Seuring,_S,_&_Müller,_M/CKU-0014
+      pool: cku
+      score: 0.5506
+    - id: Sarkis,_J,_Santibanez_Gonzalez,_ED,_Koh,_SCL/ECKU-0005
+      pool: ecku
+      score: 0.5487
+    - id: Carter,_CR,_Rogers,_DS/ECKU-0001
+      pool: ecku
+      score: 0.543
+    - id: Seuring,_S,_&_Müller,_M/CKU-0016
+      pool: cku
+      score: 0.5422
+    - id: Carter,_CR,_Rogers,_DS/OKU-0020
+      pool: oku
+      score: 0.538
+    coherence: 0.6213
+    context_tokens: 1742
+    answer: "Based on the provided sources, here are the confidence qualifications\
+      \ for claims relating to the impact of sustainable supply chain practices on\
+      \ firm/economic performance:\n\n### Enumeration of Confidence Qualifications\n\
+      \n| Relation Type | Epistemic Confidence | Basis / Source |\n| :--- | :--- |\
+      \ :--- |\n| Integrating sustainability $\\rightarrow$ long-term economic performance/viability\
+      \ | **Established** | [REPORTS — SET-85] |\n| Sustainable SCM/env./social initiatives\
+      \ $\\rightarrow$ overall economic goals | **Supports** | [REPORTS — SET-85]\
+      \ |\n| SSCM $\\rightarrow$ firm's economic goals | **Strongly supports** | [REPORTS\
+      \ — SET-156] |\n| Engagement in sustainable SCM $\\rightarrow$ higher economic\
+      \ performance | **Supports** | [ECKU-0003] (Theoretical foundations: resource\
+      \ dependence, transaction cost economics, etc.) |\n| Supply chain integration\
+      \ $\\rightarrow$ sustainable performance | **Established** | [CKU-0014] (Mechanism:\
+      \ cooperation and implementation of standards) |\n| Non-economic sustainability\
+      \ performance $\\rightarrow$ firm performance | **Suggests** | [ECKU-0005] (Mediated\
+      \ by stakeholder engagement/governance; limited by \"weakest link\") |\n\n###\
+      \ Overall Verdict\nThe claim that sustainable supply chain practices improve\
+      \ firm performance is **strongly supported to established**, though the level\
+      \ of confidence varies slightly depending on whether the outcome is defined\
+      \ as \"long-term viability\" or general \"firm performance.\" \n\nThere is a\
+      \ high degree of consensus across multiple source types (Reports, ECKU, and\
+      \ CKU) that sustainability enables economic goals. The evidence ranges from\
+      \ \"suggests\" (for non-economic specific drivers in multi-tier chains) to \"\
+      strongly supports\" and \"established\" for the broader integration of sustainable\
+      \ SCM. The strength of this evidence is bolstered by identified mechanisms such\
+      \ as reduced costs, improved productivity, and strategic cooperation."
+    quality: 2.0
+    judge_note: 'The candidate answer overstates the certainty, concluding the claim
+      is ''strongly supported to established'' without adequately addressing the critical
+      caveats in the reference: heterogeneity of practices and outcomes, methodological
+      limitations (reverse causality, common-method bias, publication bias), moderating
+      factors, and the key distinction that no universal win-win guarantee exists
+      across all practices and financial outcomes.'
+  Q19:
+    text: How confident is the literature that vendor-managed inventory reduces demand
+      distortion?
+    type: HOW-SURE
+    profile_type: EPISTEMIC
+    retrieved:
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0022
+      pool: oku
+      score: 0.6776
+    - id: Lee,_HL,_Billington,_C/OKU-0006
+      pool: oku
+      score: 0.6233
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/OKU-0009
+      pool: oku
+      score: 0.6058
+    - id: SET-48
+      pool: reports
+      score: 0.5935
+    - id: SET-142
+      pool: reports
+      score: 0.5837
+    - id: SET-125
+      pool: reports
+      score: 0.5801
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/CKU-0024
+      pool: cku
+      score: 0.5192
+    - id: Lee,_HL,_Billington,_C/ECKU-0009
+      pool: ecku
+      score: 0.5063
+    - id: Bray,_RL,_Mendelson,_H/ECKU-0006
+      pool: ecku
+      score: 0.5047
+    - id: Wang,_X,_Disney,_SM/CKU-0025
+      pool: cku
+      score: 0.4995
+    coherence: 0.5694
+    context_tokens: 1676
+    answer: "Based on the provided sources, here are the enumerated confidence qualifications\
+      \ regarding Vendor-Managed Inventory (VMI) and related mechanisms of demand\
+      \ distortion:\n\n**Confidence Qualifications**\n\n*   **Relation:** [VMI] $\\\
+      rightarrow$ [inventory reductions]\n    *   **Epistemic Confidence:** Established\n\
+      \    *   **Basis:** Mechanism involving upstream control of resupply via access\
+      \ to downstream demand/inventory information (Continuous Replenishment Programs);\
+      \ cited implementation by companies such as Campbell Soup, Nestlé, and P&G.\n\
+      \    *   **Source:** [CKU — Lee,_HL,Padmanabhan,_V,_Whang,_S/CKU-0024]\n\n*\
+      \   **Relation:** [Information transparency (e.g., demand information sharing)]\
+      \ $\\rightarrow$ [reduces bullwhip effect / improves inventory response]\n \
+      \   *   **Epistemic Confidence:** Established\n    *   **Basis:** Use of accurate\
+      \ demand data in forecasts to reduce order variability; demonstrated across\
+      \ base stock policy, batch ordering, and price fluctuations.\n    *   **Source:**\
+      \ [CKU — Wang,_X,_Disney,_SM/CKU-0025]\n\n*   **Relation:** [Inter-company collaboration]\
+      \ $\\rightarrow$ [prevent the bullwhip effect]\n    *   **Epistemic Confidence:**\
+      \ Supports (Evidence supports the claim)\n    *   **Basis:** General operational\
+      \ coordination.\n    *   **Source:** [REPORTS — SET-48]\n\n*   **Relation:**\
+      \ [Intra-company collaboration] $\\rightarrow$ [more accurate forecasting]\n\
+      \    *   **Epistemic Confidence:** Suggests (Evidence further suggests)\n  \
+      \  *   **Basis:** General operational coordination.\n    *   **Source:** [REPORTS\
+      \ — SET-125]\n\n**Overall Verdict**\n\nThe evidence is **moderate to strong**,\
+      \ though it is indirect regarding the specific phrasing of \"demand distortion.\"\
+      \ \n\nWhile no single source explicitly uses the phrase \"VMI reduces demand\
+      \ distortion,\" there is an **established** link between VMI and inventory reductions\
+      \ [CKU-0024], and an **established** link between information transparency (a\
+      \ core component of VMI's definition in [OKU-0022]) and the reduction of the\
+      \ bullwhip effect (the primary form of demand distortion) [CKU-0025]. The literature\
+      \ consistently supports the premise that shifting from decentralized/isolated\
+      \ systems to collaborative, transparent information sharing reduces volatility\
+      \ and forecasting errors."
+    quality: 4.0
+    judge_note: The candidate correctly identifies moderate-to-strong confidence with
+      nuanced epistemic qualifiers, distinguishes between inventory reductions and
+      bullwhip/demand distortion, and notes the indirect nature of evidence—aligning
+      well with the reference's core conclusion about VMI being a credible conditional
+      intervention with stronger analytical than broad causal field evidence; minor
+      gaps include not addressing selection bias, risk of merely shifting inventory
+      upstream, or the distinction between decision transfer vs. data sharing alone.
+  Q20:
+    text: How confident is the literature that quantitative planning models can adequately
+      represent real-world supply chain uncertainty?
+    type: HOW-SURE
+    profile_type: EPISTEMIC
+    retrieved:
+    - id: SET-50
+      pool: reports
+      score: 0.8193
+    - id: SET-171
+      pool: reports
+      score: 0.8149
+    - id: SET-193
+      pool: reports
+      score: 0.8103
+    - id: Peidro,_D,_Mula,_J,_Raúl_Poler,_R,_Lario,_FC/ECKU-0001
+      pool: ecku
+      score: 0.6064
+    - id: Peidro,_D,_Mula,_J,_Raúl_Poler,_R,_Lario,_FC/OKU-0001
+      pool: oku
+      score: 0.5863
+    - id: Peidro,_D,_Mula,_J,_Raúl_Poler,_R,_Lario,_FC/ECKU-0016
+      pool: ecku
+      score: 0.5773
+    - id: Peidro,_D,_Mula,_J,_Raúl_Poler,_R,_Lario,_FC/CKU-0022
+      pool: cku
+      score: 0.5768
+    - id: Peidro,_D,_Mula,_J,_Raúl_Poler,_R,_Lario,_FC/OKU-0029
+      pool: oku
+      score: 0.5725
+    - id: Peidro,_D,_Mula,_J,_Raúl_Poler,_R,_Lario,_FC/CKU-0001
+      pool: cku
+      score: 0.5649
+    - id: Peidro,_D,_Mula,_J,_Raúl_Poler,_R,_Lario,_FC/CKU-0005
+      pool: cku
+      score: 0.5639
+    coherence: 0.6493
+    context_tokens: 1731
+    answer: "Based on the provided sources, here are the enumerated confidence qualifications\
+      \ regarding the representation of real-world supply chain uncertainty via planning\
+      \ models:\n\n**Confidence Qualifications**\n\n*   **Relation:** Uncertainty\
+      \ modelling $\\rightarrow$ improved supply chain planning results.\n    *  \
+      \ **Epistemic Confidence:** Supports.\n    *   **Basis:** Review of quantitative\
+      \ models demonstrating that methods explicitly accounting for uncertainty yield\
+      \ superior results compared to those that do not (ECKU-0001).\n*   **Relation:**\
+      \ Empirical studies comparing modeling approaches $\\rightarrow$ identification\
+      \ of advantages and limitations.\n    *   **Epistemic Confidence:** Supports.\n\
+      \    *   **Basis:** Systematic analysis of model distribution across dimensions\
+      \ such as source of uncertainty, problem type, and modeling approach (ECKU-0016).\n\
+      *   **Relation:** Integration of different uncertainty sources $\\rightarrow$\
+      \ more comprehensive models.\n    *   **Epistemic Confidence:** Proposed.\n\
+      \    *   **Basis:** Observation that current models often consider only a single\
+      \ source (e.g., demand) and less than 10% incorporate all identified sources;\
+      \ proposed as a future line of research to improve accuracy/applicability (CKU-0022).\n\
+      *   **Relation:** Exclusion of uncertainty in planning methods $\\rightarrow$\
+      \ degrades supply chain planning results.\n    *   **Epistemic Confidence:**\
+      \ Established.\n    *   **Basis:** Uncertainty is a main factor influencing\
+      \ configuration and coordination; failure to account for it leads to suboptimal\
+      \ outcomes (CKU-0001).\n*   **Relation:** Demand uncertainty $\\rightarrow$\
+      \ complexity in supply chain planning.\n    *   **Epistemic Confidence:** Established.\n\
+      \    *   **Basis:** Variability in customer demand makes accurate forecasting\
+      \ difficult and propagates through the supply chain (CKU-0005).\n*   **Relation:**\
+      \ Integrating diverse uncertainty sources $\\rightarrow$ creation of more robust\
+      \ causal models.\n    *   **Epistemic Confidence:** Established.\n    *   **Basis:**\
+      \ Not explicitly detailed beyond the statement in [REPORTS — SET-193].\n\n**Overall\
+      \ Verdict**\n\nThe evidence is **moderate to thin** regarding whether quantitative\
+      \ models can *adequately* represent real-world uncertainty. While there is \"\
+      established\" confidence that excluding uncertainty degrades results and \"\
+      supporting\" evidence that incorporating it improves outcomes, the literature\
+      \ explicitly acknowledges a gap in adequacy. Specifically, source CKU-0022 notes\
+      \ that less than 10% of analyzed models incorporate all identified sources of\
+      \ uncertainty, and the move toward integrating multiple sources is merely \"\
+      proposed\" as a future research direction to improve real-world applicability.\
+      \ Therefore, while quantitative models are seen as superior to non-uncertainty\
+      \ models, they are not yet characterized as fully adequate for representing\
+      \ the total complexity of real-world supply chain uncertainty."
+    quality: 3.0
+    judge_note: The candidate correctly identifies that models are imperfect and notes
+      the gap in adequacy (less than 10% incorporate all uncertainty sources), aligning
+      with the reference's cautious conclusion. However, it lacks the reference's
+      depth on specific methodologies (stochastic programming, robust optimization,
+      simulation, etc.), validation requirements (out-of-sample tests, sensitivity
+      analysis, stress scenarios), and the fundamental reasons why models fall short
+      (deep uncertainty, structural breaks, behavioral adaptation, rare events, data
+      limitations). The answer is partially correct but misses important aspects of
+      the comprehensive assessment the reference provides.
+  Q21:
+    text: Why does it make sense for a manufacturer to collaborate with its distributors,
+      and what aspects of its business could be improved through such collaboration?
+    type: EXPLORATORY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: SET-14
+      pool: reports
+      score: 0.7578
+    - id: SET-6
+      pool: reports
+      score: 0.731
+    - id: SET-164
+      pool: reports
+      score: 0.7247
+    - id: Sarkis,_J,_Santibanez_Gonzalez,_ED,_Koh,_SCL/CKU-0005
+      pool: cku
+      score: 0.535
+    - id: Gunasekaran,_A,_Patel,_C,_McGaughey,_RE/CKU-0008
+      pool: cku
+      score: 0.5349
+    - id: Gunasekaran,_A,_Patel,_C,_McGaughey,_RE/CKU-0007
+      pool: cku
+      score: 0.5292
+    - id: Gunasekaran,_A,_Patel,_C,_McGaughey,_RE/ECKU-0002
+      pool: ecku
+      score: 0.5259
+    - id: Fleischmann,_B,_Meyr/ECKU-0081
+      pool: ecku
+      score: 0.5256
+    - id: Fleischmann,_B,_Meyr/OKU-0135
+      pool: oku
+      score: 0.524
+    - id: Peidro,_D,_Mula,_J,_Raúl_Poler,_R,_Lario,_FC/ECKU-0021
+      pool: ecku
+      score: 0.5225
+    coherence: 0.5911
+    context_tokens: 217
+    answer: 'Collaboration between a manufacturer and its distributors is beneficial
+      because it allows for the sharing of capabilities, resources, and information,
+      which increases overall profitability and reduces transaction costs. This cooperation
+      utilizes joint planning and mutual problem-solving to create win-win partnerships
+      that increase control over distribution channels and reduce uncertainty. Additionally,
+      manufacturers can use buyback contracts and revenue-sharing to manage external
+      uncertainties, mitigate supply risks, and achieve supply chain integration.
+
+
+      Through this collaboration, a manufacturer can improve the following business
+      aspects:
+
+      * **Forecasting and Demand:** Enhanced demand estimation and forecasting accuracy
+      across markets.
+
+      * **Production:** Reduced production volatility and a reduction of the bullwhip
+      effect.
+
+      * **Supply Chain:** Increased overall robustness and efficiency of the supply
+      chain.'
+    quality: 3.0
+    judge_note: Covers some key concepts (bullwhip effect, forecasting, demand sharing,
+      contracts) but lacks depth on specific mechanisms like VMI, joint replenishment,
+      inventory visibility, logistics gains, and commercial improvements; the answer
+      is notably thinner than the reference.
+  Q22:
+    text: A firm is experiencing large swings in production volume that its actual
+      customer demand doesn't justify. What could be causing this, and what should
+      it do about it?
+    type: EXPLORATORY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: SET-33
+      pool: reports
+      score: 0.7296
+    - id: SET-229
+      pool: reports
+      score: 0.7278
+    - id: SET-24
+      pool: reports
+      score: 0.7274
+    - id: Bray,_RL,_Mendelson,_H/CKU-0013
+      pool: cku
+      score: 0.5326
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/CKU-0043
+      pool: cku
+      score: 0.5315
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0002
+      pool: oku
+      score: 0.5128
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/CKU-0002
+      pool: cku
+      score: 0.5086
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/ECKU-0034
+      pool: ecku
+      score: 0.5071
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/OKU-0006
+      pool: oku
+      score: 0.5028
+    - id: Fleischmann,_B,_Meyr/OKU-0009
+      pool: oku
+      score: 0.4979
+    coherence: 0.5778
+    context_tokens: 252
+    answer: 'The firm is likely experiencing the "bullwhip effect," where small variations
+      in customer demand are amplified as they move up the supply chain.
+
+
+      **Causes:**
+
+      *   **Causal Chains:** Demand variance, auto-correlated demand, demand shocks,
+      and order processing costs.
+
+      *   **Behavioral Factors:** Order batching, shortage gaming, and the "demand-stealing
+      effect" (which leads to overordering).
+
+      *   **Mechanisms:** Production smoothing used to manage capacity constraints
+      or minimize convex operational costs, and wholesaler operations that use sales
+      as a proxy for actual demand.
+
+
+      **Solutions:**
+
+      To mitigate these swings, the firm should:
+
+      *   Improve information technology.
+
+      *   Adopt specific warehouse structures.
+
+      *   Utilize strategic slack in inventory management.
+
+      *   Employ linear programming and ATP allocation for more precise order promising.'
+    quality: 3.0
+    judge_note: Correctly identifies bullwhip effect and several causes (batching,
+      shortage gaming, order processing), but misses key causes like promotions/forward
+      buying, lead time variability, and poor demand signal processing; solutions
+      are vague and incomplete compared to the reference's specific remedies like
+      POS visibility, unified demand signals, shorter lead times, and de-synchronized
+      ordering.
+  Q23:
+    text: What trade-offs should a company weigh when deciding how much inventory
+      to hold and where to hold it in its supply chain?
+    type: EXPLORATORY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: SET-238
+      pool: reports
+      score: 0.7522
+    - id: SET-114
+      pool: reports
+      score: 0.7439
+    - id: SET-2
+      pool: reports
+      score: 0.7405
+    - id: Lee,_HL,_Billington,_C/OKU-0026
+      pool: oku
+      score: 0.541
+    - id: Fleischmann,_B,_Meyr/OKU-0086
+      pool: oku
+      score: 0.5407
+    - id: Lee,_HL,_Billington,_C/OKU-0035
+      pool: oku
+      score: 0.5348
+    - id: Lee,_HL,_Billington,_C/CKU-0055
+      pool: cku
+      score: 0.534
+    - id: Lee,_HL,_Billington,_C/CKU-0029
+      pool: cku
+      score: 0.5317
+    - id: Christopher,_M,_Peck,_H/ECKU-0013
+      pool: ecku
+      score: 0.5165
+    - id: Lee,_HL,_Billington,_C/CKU-0028
+      pool: cku
+      score: 0.5135
+    coherence: 0.5949
+    context_tokens: 249
+    answer: 'When deciding how much and where to hold inventory, companies must weigh
+      the following trade-offs:
+
+
+      *   **Risk Mitigation vs. Holding Costs:** Companies must balance the need for
+      strategic stockpiles—which enhance robustness, mitigate high backorder penalty
+      costs, reduce production volatility, and increase customer service levels—against
+      the direct impact of inventory holding costs on safety stock and overall investment.
+
+      *   **Efficiency vs. Accumulation:** Firms must weigh the benefits of higher
+      stockpiles against the risk of poor inventory efficiency and obscured supply
+      chain visibility caused by order batching, demand-stealing effects, or simplistic
+      stocking policies.
+
+      *   **Optimization Strategies vs. Physical Constraints:** Companies must balance
+      the use of postponement strategies and advanced planning systems against constraints
+      such as limited stocking space, shelf life restrictions, and the risk of obsolescence.
+
+      *   **Organizational Coordination vs. Conflicting Metrics:** Firms must navigate
+      trade-offs regarding inventory ownership and conflicting performance metrics
+      between entities, which can lead to inefficient resource allocation and a heightened
+      bullwhip effect if coordinated control is not achieved.'
+    quality: 3.0
+    judge_note: 'The candidate covers some relevant trade-offs (holding costs vs.
+      service, postponement, coordination/bullwhip) but misses key concepts from the
+      reference: the distinction between inventory roles (cycle, safety, pipeline,
+      seasonal), the centralized vs. decentralized location trade-off and risk pooling,
+      echelon positioning, push-pull/order-penetration point, transport and production
+      effects, and resilience factors (time-to-survive/recover). The answer is partially
+      correct but lacks the depth and breadth of the reference.'
+  Q24:
+    text: How should a supply chain manager prepare for disruptions, and how does
+      that differ from managing ordinary demand variability?
+    type: EXPLORATORY
+    profile_type: COMPARATIVE
+    retrieved:
+    - id: SET-135
+      pool: reports
+      score: 0.8277
+    - id: SET-3
+      pool: reports
+      score: 0.7733
+    - id: SET-109
+      pool: reports
+      score: 0.7669
+    - id: Pournader,_M,_Kach,_A,_Talluri,_S/OKU-0055
+      pool: oku
+      score: 0.5844
+    - id: Pournader,_M,_Kach,_A,_Talluri,_S/OKU-0013
+      pool: oku
+      score: 0.5614
+    - id: Pournader,_M,_Kach,_A,_Talluri,_S/CKU-0012
+      pool: cku
+      score: 0.5567
+    - id: Pournader,_M,_Kach,_A,_Talluri,_S/ECKU-0014
+      pool: ecku
+      score: 0.5517
+    - id: Christopher,_M,_Peck,_H/OKU-0004
+      pool: oku
+      score: 0.5505
+    - id: Pournader,_M,_Kach,_A,_Talluri,_S/ECKU-0023
+      pool: ecku
+      score: 0.5501
+    - id: Pournader,_M,_Kach,_A,_Talluri,_S/CKU-0011
+      pool: cku
+      score: 0.5341
+    coherence: 0.6257
+    context_tokens: 254
+    answer: 'To prepare for disruptions, a supply chain manager should implement a
+      systematic risk management approach that involves identifying and assessing
+      infrastructural, governance, social, and environmental risks. Resilience is
+      developed through agility, stakeholder coordination, and recovery planning.
+      Additionally, managers should enhance mitigation capabilities by maintaining
+      supplier flexibility, excess capacity, and buffer inventories, while utilizing
+      horizontal and vertical coordination to increase transparency.
+
+
+      This differs from managing ordinary demand variability in the following ways:
+
+      *   **Focus:** Disruption management focuses on business continuity and adaptive,
+      multilevel responses to prolonged crises. Demand variability focuses on forecasting
+      consistency, top-down planning, and using supply chain intelligence to prevent
+      the bullwhip effect and forecast misspecification.
+
+      *   **Execution:** While demand variability is handled through routine operational
+      decisions and tighter inventory control to meet customer demands, disruption
+      management treats crises as dynamic processes rather than isolated events.'
+    quality: 3.0
+    judge_note: Captures some key concepts (supplier flexibility, buffer inventories,
+      agility, coordination) and correctly distinguishes disruptions from routine
+      variability, but lacks depth on critical elements like time-to-survive/recover
+      metrics, scenario prioritization, multi-tier visibility, preapproved playbooks,
+      cascading/correlated risks, and the structural-break nature of disruptions versus
+      distributional variability.
+  Q25:
+    text: If a company wants to make its supply chain more sustainable, what levers
+      does the literature suggest, and how well-supported are they?
+    type: EXPLORATORY
+    profile_type: EPISTEMIC
+    retrieved:
+    - id: SET-212
+      pool: reports
+      score: 0.7951
+    - id: SET-78
+      pool: reports
+      score: 0.7918
+    - id: SET-13
+      pool: reports
+      score: 0.7918
+    - id: Carter,_CR,_Rogers,_DS/ECKU-0003
+      pool: ecku
+      score: 0.5622
+    - id: Carter,_CR,_Rogers,_DS/OKU-0020
+      pool: oku
+      score: 0.5562
+    - id: Seuring,_S,_&_Müller,_M/ECKU-0011
+      pool: ecku
+      score: 0.5509
+    - id: Carter,_CR,_Rogers,_DS/CKU-0033
+      pool: cku
+      score: 0.5504
+    - id: Seuring,_S,_&_Müller,_M/ECKU-0008
+      pool: ecku
+      score: 0.548
+    - id: Seuring,_S,_&_Müller,_M/CKU-0011
+      pool: cku
+      score: 0.5428
+    - id: Seuring,_S,_&_Müller,_M/CKU-0008
+      pool: cku
+      score: 0.5427
+    coherence: 0.6232
+    context_tokens: 1668
+    answer: 'Based on the provided sources, the levers for making a supply chain more
+      sustainable and their corresponding levels of evidence are as follows:
+
+
+      ### Enumeration of Confidence Qualifications
+
+
+      **1. Established (High Confidence)**
+
+      *   **Information management strategies, operational efficiency, and coordinated
+      performance measurement schemes** $\rightarrow$ enable implementation of SSCM
+      ([REPORTS — SET-212]).
+
+      *   **Systematic literature searches** $\rightarrow$ enable cluster analysis
+      ([REPORTS — SET-212]).
+
+      *   **Supply chain partnerships** $\rightarrow$ drive economic performance,
+      efficiency, and reduction in bullwhip effect ([REPORTS — SET-78]).
+
+      *   **Customer service activities** $\rightarrow$ enable environmental and social
+      initiatives ([REPORTS — SET-78]).
+
+      *   **Sustainability Integration and the interrelation of environmental/social
+      issues** $\rightarrow$ enable long-term economic sustainability, corporate reputation,
+      and competitive advantage ([REPORTS — SET-13]).
+
+      *   **Integration of social and environmental resources and knowledge** $\rightarrow$
+      enables economic sustainability (Basis: strategic objectives incorporating triple
+      bottom line) ([CKU — Carter,_CR,_Rogers,_DS/CKU-0033]).
+
+      *   **Monitoring, evaluation, reporting, and sanctions** $\rightarrow$ enable
+      implementation of sustainable supply chains (Basis: ensuring suppliers meet
+      standards) ([CKU — Seuring,_S,_&_Müller,_M/CKU-0011]).
+
+      *   **Higher costs** $\rightarrow$ prevent implementation of sustainable supply
+      chains (Basis: financial burden of environmental/social standards) ([CKU — Seuring,_S,_&_Müller,_M/CKU-0008]).
+
+
+      **2. Supports (Moderate Confidence)**
+
+      *   **Resource dependence** $\rightarrow$ enables socially responsible undertakings
+      ([REPORTS — SET-212]).
+
+      *   **SSCM practices** $\rightarrow$ enable higher economic performance and
+      multi-tier supply chain management ([REPORTS — SET-212]).
+
+      *   **Supply chain partnerships** $\rightarrow$ enable broader supply chain
+      integration ([REPORTS — SET-78]).
+
+      *   **Organizational sustainability** $\rightarrow$ enables social and environmental
+      performance ([REPORTS — SET-13]).
+
+      *   **Engagement in SSCM** $\rightarrow$ enables higher economic performance
+      (Basis: integrating goals into strategic decision-making) ([ECKU — Carter,_CR,_Rogers,_DS/ECKU-0003]).
+
+      *   **SSCM practices** $\rightarrow$ enable competitive advantage (Basis: meeting
+      customer demands for responsible products) ([ECKU — Seuring,_S,_&_Müller,_M/ECKU-0011]).
+
+
+      **3. Suggests (Low Confidence)**
+
+      *   **AI** $\rightarrow$ leads to competitive advantage via SSCM practices ([REPORTS
+      — SET-212]).
+
+      *   **Cluster analysis** $\rightarrow$ can be leveraged to optimize the supply
+      chain ([REPORTS — SET-212]).
+
+      *   **Supply chain knowledge** $\rightarrow$ enhances overall robustness ([REPORTS
+      — SET-78]).
+
+      *   **Superior technological infrastructure** $\rightarrow$ driver in improving
+      service operations for environmental/social initiatives ([REPORTS — SET-78]).
+
+      *   **Supplier compliance with sustainability standards** $\rightarrow$ likely
+      influences total logistics costs ([REPORTS — SET-13]).
+
+      *   **"Low-hanging fruit"** $\rightarrow$ can facilitate initial initiatives
+      ([REPORTS — SET-13]).
+
+      *   **Effective adaptation to dwindling natural resources and social changes**
+      $\rightarrow$ enables increased economic sustainability (Basis: supplier management
+      for risks/performance) ([ECKU — Seuring,_S,_&_Müller,_M/ECKU-0008]).
+
+
+      ### Overall Verdict on Strength of Evidence
+
+      The evidence is **strong** regarding the operational and strategic levers required
+      to *implement* a sustainable supply chain (specifically monitoring, reporting,
+      sanctions, and information management) and the resulting economic benefits.
+      There is high confidence in the "Triple Bottom Line" approach—integrating social
+      and environmental resources to drive economic sustainability. However, the evidence
+      is **thin** regarding specific modern technological catalysts; for instance,
+      the role of AI and general technological infrastructure is only "suggested,"
+      indicating a lower level of empirical or theoretical certainty in the provided
+      literature.'
+    quality: 3.0
+    judge_note: 'The candidate identifies some relevant levers (monitoring/reporting,
+      supplier standards, partnerships, triple bottom line integration, information
+      management) and attempts to grade evidence strength, but misses major categories
+      well-covered in the reference: upstream sustainable purchasing/traceability,
+      internal operational efficiency/renewable energy, eco-design/LCA, logistics
+      optimization/modal shift, and circular economy/reverse logistics. The evidence
+      assessment is superficial and source-citation-heavy rather than methodologically
+      grounded (no mention of meta-analytic findings, observational bias, reverse
+      causality, or heterogeneous effects). The structure is unusual and the overall
+      verdict overstates confidence without acknowledging key limitations noted in
+      the reference.'
+  Q26:
+    text: What is the purpose of holding inventory in a supply chain?
+    type: WHAT
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: Lee,_HL,_Billington,_C/OKU-0006
+      pool: oku
+      score: 0.7195
+    - id: Lee,_H,_Whang,_S/OKU-0004
+      pool: oku
+      score: 0.7064
+    - id: Fleischmann,_B,_Meyr/OKU-0086
+      pool: oku
+      score: 0.7044
+    - id: SET-238
+      pool: reports
+      score: 0.614
+    - id: SET-54
+      pool: reports
+      score: 0.6088
+    - id: SET-114
+      pool: reports
+      score: 0.6085
+    - id: Cachon,_GP/CKU-0030
+      pool: cku
+      score: 0.5279
+    - id: Gunasekaran,_A,_Patel,_C,_McGaughey,_RE/CKU-0030
+      pool: cku
+      score: 0.5219
+    - id: Cachon,_GP/CKU-0031
+      pool: cku
+      score: 0.517
+    - id: Cachon,_GP/ECKU-0003
+      pool: ecku
+      score: 0.5051
+    coherence: 0.6034
+    context_tokens: 164
+    answer: The purpose of holding inventory in a supply chain is to meet customer
+      demand, enable higher customer service levels, and mitigate risks related to
+      high backorder penalty costs. Additionally, maintaining strategic stockpiles
+      enhances overall supply chain robustness and allows organizations to balance
+      inventory levels against uncertainties in supply and demand.
+    quality: 2.0
+    judge_note: 'The candidate touches on demand fulfillment and uncertainty buffering
+      but misses the key structural purposes identified in the reference: decoupling
+      successive stages, cycle stock from batch economies of scale, and production
+      smoothing/postponement; the mention of ''backorder penalty costs'' introduces
+      a cost-optimization framing not central to the reference.'
+  Q27:
+    text: What are the main functions of inventory in a supply chain, and what roles
+      do they play?
+    type: WHAT
+    profile_type: ENUMERATIVE
+    retrieved:
+    - id: Lee,_HL,_Billington,_C/OKU-0006
+      pool: oku
+      score: 0.7309
+    - id: Lee,_HL,_Billington,_C/OKU-0026
+      pool: oku
+      score: 0.7225
+    - id: Lee,_HL,_Billington,_C/OKU-0002
+      pool: oku
+      score: 0.7184
+    - id: SET-238
+      pool: reports
+      score: 0.6394
+    - id: SET-2
+      pool: reports
+      score: 0.63
+    - id: SET-191
+      pool: reports
+      score: 0.6233
+    - id: Gunasekaran,_A,_Patel,_C,_McGaughey,_RE/CKU-0025
+      pool: cku
+      score: 0.539
+    - id: Gunasekaran,_A,_Patel,_C,_McGaughey,_RE/CKU-0030
+      pool: cku
+      score: 0.5319
+    - id: Christopher,_M,_Peck,_H/CKU-0012
+      pool: cku
+      score: 0.5149
+    - id: Christopher,_M,_Peck,_H/ECKU-0004
+      pool: ecku
+      score: 0.5093
+    coherence: 0.616
+    context_tokens: 188
+    answer: "The main functions of inventory in a supply chain are to meet customer\
+      \ demand, support production and distribution processes, and manage uncertainties\
+      \ in supply and demand. \n\nInventory stockpiles (raw materials, work-in-progress,\
+      \ and finished goods) play the following roles:\n* **Risk Mitigation:** They\
+      \ mitigate risk from high backorder penalty costs.\n* **Stability:** They reduce\
+      \ production volatility.\n* **Resilience:** They provide strategic slack at\
+      \ pinch points to absorb disruptions and improve supply chain resilience.\n\
+      * **Optimization:** Effective management increases supply chain flexibility\
+      \ through optimized inventory turns, reduces total associated costs, and enables\
+      \ higher customer service levels."
+    quality: 2.0
+    judge_note: The candidate answer is vague and misses most of the specific inventory
+      types and their distinct roles identified in the reference (decoupling stock,
+      safety stock, cycle stock, pipeline stock, anticipation stock, postponement),
+      instead offering generic descriptions without the precise functional distinctions
+      required.
+  Q28:
+    text: Why is order batching considered a trade-off, and what exactly is being
+      traded off?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0001
+      pool: oku
+      score: 0.6876
+    - id: Wang,_X,_Disney,_SM/OKU-0010
+      pool: oku
+      score: 0.6643
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/OKU-0011
+      pool: oku
+      score: 0.6453
+    - id: SET-177
+      pool: reports
+      score: 0.5788
+    - id: SET-16
+      pool: reports
+      score: 0.5768
+    - id: SET-237
+      pool: reports
+      score: 0.576
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/CKU-0003
+      pool: cku
+      score: 0.5196
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/CKU-0005
+      pool: cku
+      score: 0.5149
+    - id: Wang,_X,_Disney,_SM/CKU-0007
+      pool: cku
+      score: 0.5083
+    - id: Wang,_X,_Disney,_SM/ECKU-0007
+      pool: ecku
+      score: 0.4962
+    coherence: 0.5768
+    context_tokens: 166
+    answer: Order batching is considered a trade-off because it balances cost efficiency
+      against supply chain stability. Specifically, the achievement of economies of
+      scale in ordering, setup, and transportation costs is traded off for increased
+      instability, as the process amplifies demand variability and distorts demand
+      signals, leading to production volatility and the bullwhip effect.
+    quality: 4.0
+    judge_note: Correctly identifies the core trade-off between economies of scale/ordering
+      costs and demand variability/bullwhip effect, but lacks the detail about how
+      batching accumulates demand into periodic lumps and how this propagates upstream
+      through successive echelons.
+  Q29:
+    text: Why does a supply chain need buffer inventory for raw materials versus for
+      finished goods, and what does each buffer do?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: SET-237
+      pool: reports
+      score: 0.7393
+    - id: SET-2
+      pool: reports
+      score: 0.7363
+    - id: SET-26
+      pool: reports
+      score: 0.7318
+    - id: Swaminathan,_JM,_Lee,_HL/OKU-0016
+      pool: oku
+      score: 0.5359
+    - id: Lee,_HL,_Billington,_C/OKU-0026
+      pool: oku
+      score: 0.5274
+    - id: Lee,_H,_Whang,_S/CKU-0004
+      pool: cku
+      score: 0.5238
+    - id: Pournader,_M,_Kach,_A,_Talluri,_S/CKU-0022
+      pool: cku
+      score: 0.5223
+    - id: Lee,_HL,_Billington,_C/CKU-0061
+      pool: cku
+      score: 0.5125
+    - id: Christopher,_M,_Peck,_H/OKU-0009
+      pool: oku
+      score: 0.5123
+    - id: Christopher,_M,_Peck,_H/ECKU-0004
+      pool: ecku
+      score: 0.491
+    coherence: 0.5833
+    context_tokens: 260
+    answer: 'A supply chain needs different types of buffer inventory to manage distinct
+      risks and operational requirements:
+
+
+      *   **Raw Materials/Intermediate Buffers:** These are used within discrete manufacturing
+      steps to create decoupling points and provide production flexibility. They allow
+      for the postponement of product differentiation, which supports assemble-to-order
+      systems by reducing the overall need for finished goods inventory.
+
+      *   **Finished Goods Buffers:** These act as a final safeguard against stockouts
+      caused by demand uncertainties, replenishment lead times, internal supply chain
+      delays, or high backorder penalty costs.'
+    quality: 2.0
+    judge_note: The candidate partially addresses finished goods buffers (demand uncertainty,
+      stockouts) but mischaracterizes raw material buffers as primarily about postponement/assemble-to-order
+      rather than their core role of decoupling production from supply-side variability
+      and procurement lead times; the key upstream vs. downstream decoupling logic
+      is largely missing.
+  Q30:
+    text: My customer demand is volatile. How can I be confident that the bullwhip
+      effect is the cause rather than genuine demand variability?
+    type: HOW-SURE
+    profile_type: EPISTEMIC
+    retrieved:
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0015
+      pool: oku
+      score: 0.7556
+    - id: Bray,_RL,_Mendelson,_H/OKU-0006
+      pool: oku
+      score: 0.7374
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/OKU-0028
+      pool: oku
+      score: 0.7182
+    - id: SET-24
+      pool: reports
+      score: 0.669
+    - id: SET-203
+      pool: reports
+      score: 0.6625
+    - id: SET-95
+      pool: reports
+      score: 0.659
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/ECKU-0001
+      pool: ecku
+      score: 0.6011
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/CKU-0016
+      pool: cku
+      score: 0.5895
+    - id: Bray,_RL,_Mendelson,_H/CKU-0012
+      pool: cku
+      score: 0.5829
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/CKU-0048
+      pool: cku
+      score: 0.574
+    coherence: 0.6549
+    context_tokens: 1725
+    answer: 'Based on the provided sources, here are the enumerated confidence qualifications
+      and the overall verdict regarding your question.
+
+
+      ### Enumeration of Confidence Qualifications
+
+
+      **1. Relation: Demand shocks $\rightarrow$ Production volatility**
+
+      *   **Epistemic Confidence:** Evidence supports (Established)
+
+      *   **Basis:** [REPORTS — SET-24]
+
+
+      **2. Relation: Autoregressive effect/Auto-correlated demand $\rightarrow$ Amplification
+      ratios and Bullwhip Effect**
+
+      *   **Epistemic Confidence:** Suggested
+
+      *   **Basis:** [REPORTS — SET-24]
+
+
+      **3. Relation: Industry size $\rightarrow$ Demand variance**
+
+      *   **Epistemic Confidence:** Data suggests
+
+      *   **Basis:** [REPORTS — SET-24]
+
+
+      **4. Relation: Uncertainty amplification, production smoothing, and Bullwhip
+      Effect $\rightarrow$ Production volatility**
+
+      *   **Epistemic Confidence:** Established
+
+      *   **Basis:** [REPORTS — SET-203]
+
+
+      **5. Relation: Demand variance $\rightarrow$ Production instability (catalyst)**
+
+      *   **Epistemic Confidence:** Established
+
+      *   **Basis:** [REPORTS — SET-203]
+
+
+      **6. Relation: Forecast misspecification $\rightarrow$ Degradation of uncertainty
+      bullwhip allocation accuracy**
+
+      *   **Epistemic Confidence:** Established
+
+      *   **Basis:** [REPORTS — SET-203]
+
+
+      **7. Relation: Measurement error robustness $\rightarrow$ Consistency of bullwhip
+      estimates**
+
+      *   **Epistemic Confidence:** Established
+
+      *   **Basis:** [REPORTS — SET-203]
+
+
+      **8. Relation: Autoregressive effects, order exaggeration (shortages), and cost
+      shocks $\rightarrow$ Production volatility**
+
+      *   **Epistemic Confidence:** Evidence suggests
+
+      *   **Basis:** [REPORTS — SET-203]
+
+
+      **9. Relation: Bullwhip effect $\rightarrow$ Demand volatility**
+
+      *   **Epistemic Confidence:** Suggests
+
+      *   **Basis/Mechanism:** Amplification ratio ($V[\text{Production}] / V[\text{Demand}]$)
+      where production variance exceeds demand variance [ECKU-0001].
+
+
+      **10. Relation: Bullwhip effect $\rightarrow$ Production volatility**
+
+      *   **Epistemic Confidence:** Established
+
+      *   **Basis/Mechanism:** Occurs when upstream entities experience greater variability
+      than downstream entities; confirmed when the amplification ratio exceeds one
+      [CKU-0016].
+
+
+      **11. Relation: Uncertainty amplification $\rightarrow$ Bullwhip effect**
+
+      *   **Epistemic Confidence:** Established
+
+      *   **Basis/Mechanism:** Increasing variability in demand signals as they propagate
+      through the supply chain, particularly with longer lead times [CKU-0012].
+
+
+      **12. Relation: Use of sales as proxy for demand $\rightarrow$ Overestimation
+      of bullwhip effect**
+
+      *   **Epistemic Confidence:** Established
+
+      *   **Basis/Mechanism:** Sales data may not capture actual demand volatility
+      (e.g., due to backlogging), leading to biased amplification ratios [CKU-0048].
+
+
+      ***
+
+
+      ### Overall Verdict on Strength of Evidence
+
+
+      The evidence is **strong regarding the identification and measurement** of the
+      Bullwhip Effect, but **thin regarding the diagnostic differentiation** between
+      "genuine demand variability" and the Bullwhip Effect for a single user.
+
+
+      **Strengths:**
+
+      *   There is "established" confidence that the Bullwhip Effect can be quantified
+      using the **amplification ratio** (comparing production variance to demand variance).
+      If this ratio exceeds one, it is a hallmark of the effect [CKU-0016].
+
+      *   The sources clearly establish that certain factors (order batching, forecast
+      updating, and uncertainty amplification) drive the effect [OKU-0015, CKU-0012].
+
+
+      **Weaknesses/Gaps:**
+
+      *   The sources do not provide a qualitative "checklist" to distinguish genuine
+      variability from the Bullwhip Effect; they only provide a quantitative method
+      (the ratio).
+
+      *   There is a critical warning that using **sales as a proxy for demand** can
+      lead to an overestimation of the effect [CKU-0048], meaning your confidence
+      in the "cause" depends entirely on the quality of your data.
+
+      *   The evidence notes that the effect is not universal and may be absent or
+      reversed in some industry-level data [OKU-0015].'
+    quality: 3.0
+    judge_note: The candidate identifies the amplification ratio and mentions data
+      quality concerns, but frames the answer as a structured evidence-rating exercise
+      rather than directly addressing the diagnostic question; it misses the key bullwhip
+      ratio formula Var(orders)/Var(demand) at the echelon level, Lee's four causes
+      as diagnostic checks, and the Bray-Mendelson aggregation sensitivity warning
+      that the reference emphasizes.
+  Q31:
+    text: I have heard conflicting claims about whether the bullwhip effect is real.
+      How can I tell whether my own organization is actually suffering from it?
+    type: HOW-SURE
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0015
+      pool: oku
+      score: 0.6819
+    - id: Bray,_RL,_Mendelson,_H/OKU-0006
+      pool: oku
+      score: 0.6532
+    - id: Wang,_X,_Disney,_SM/OKU-0005
+      pool: oku
+      score: 0.6435
+    - id: SET-1
+      pool: reports
+      score: 0.5979
+    - id: SET-188
+      pool: reports
+      score: 0.5922
+    - id: SET-203
+      pool: reports
+      score: 0.5821
+    - id: Wang,_X,_Disney,_SM/ECKU-0018
+      pool: ecku
+      score: 0.5424
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/CKU-0016
+      pool: cku
+      score: 0.5365
+    - id: Cachon,_GP,_Randall,_T,_Schmidt,_GM/CKU-0020
+      pool: cku
+      score: 0.5353
+    - id: Wang,_X,_Disney,_SM/CKU-0001
+      pool: cku
+      score: 0.5342
+    coherence: 0.5899
+    context_tokens: 200
+    answer: 'You can determine if your organization is experiencing the bullwhip effect
+      through the following methods:
+
+
+      *   **Calculate the amplification ratio:** Compare the variance of production
+      to the variance of demand; a ratio greater than one indicates that production
+      is more volatile than demand.
+
+      *   **Analyze variability trends:** Check if demand variability increases as
+      it moves upstream from retailers toward manufacturers (or, in service industries,
+      via amplified capacity and workload fluctuations).
+
+      *   **Conduct empirical analysis:** Review historical data on sales, shipments,
+      and production to detect the effect and identify causal mechanisms, such as
+      demand forecast updating or order batching.'
+    quality: 3.0
+    judge_note: The candidate gives practical diagnostic steps (amplification ratio,
+      variability trends, historical data analysis) that are directionally correct,
+      but misses the key scholarly context about why the aggregate vs. firm-level
+      distinction matters, doesn't mention the bullwhip ratio comparing order variability
+      to consumption variability specifically, and omits the important point about
+      data disaggregation being critical to reliable diagnosis.
+  Q32:
+    text: If my customer demand is volatile, should I have procurement minimize supply
+      cost, or coordinate with demand and production planning across the internal
+      supply chain?
+    type: EXPLORATORY
+    profile_type: COMPARATIVE
+    retrieved:
+    - id: SET-201
+      pool: reports
+      score: 0.7679
+    - id: SET-87
+      pool: reports
+      score: 0.7598
+    - id: SET-73
+      pool: reports
+      score: 0.7498
+    - id: Fleischmann,_B,_Meyr/OKU-0088
+      pool: oku
+      score: 0.5206
+    - id: Cachon,_GP/OKU-0001
+      pool: oku
+      score: 0.5136
+    - id: Cachon,_GP/CKU-0002
+      pool: cku
+      score: 0.5103
+    - id: Gunasekaran,_A,_Patel,_C,_McGaughey,_RE/ECKU-0007
+      pool: ecku
+      score: 0.5064
+    - id: Cachon,_GP/CKU-0037
+      pool: cku
+      score: 0.5062
+    - id: Cachon,_GP/ECKU-0015
+      pool: ecku
+      score: 0.5049
+    - id: Fleischmann,_B,_Meyr/OKU-0081
+      pool: oku
+      score: 0.4999
+    coherence: 0.5839
+    context_tokens: 366
+    answer: "If your customer demand is volatile, you should coordinate with demand\
+      \ and production planning across the internal supply chain rather than simply\
+      \ minimizing procurement costs. \n\nIsolated cost-minimization can lead to systemic\
+      \ inefficiencies and ignores risks such as production volatility and the bullwhip\
+      \ effect [Source 1, Source 2]. In contrast, coordinating the internal supply\
+      \ chain offers several advantages:\n\n*   **Profit Maximization:** Supply Chain\
+      \ Coordination aligns incentives across suppliers, manufacturers, and retailers\
+      \ to maximize total supply chain profit instead of individual firm profit [Source\
+      \ 5].\n*   **Risk Mitigation:** Coordinating production to match actual demand\
+      \ realizations eliminates the risks of underproduction or overproduction [Source\
+      \ 8], while integrating demand planning with production and distribution allows\
+      \ a firm to align schedules with customer requirements and distribution networks\
+      \ [Source 4].\n*   **Cost Optimization:** Simultaneous decision-making regarding\
+      \ flows between facilities and customers enables the optimization of both fixed\
+      \ facility costs and variable flow [Source 7].\n*   **Responsiveness:** Because\
+      \ poor forecasting and supplier performance hinder the ability to meet volatile\
+      \ demands, utilizing integrated planning and tools like Model Predictive Control\
+      \ or what-if analyses can enhance responsiveness to uncertainty [Source 3]."
+    quality: 5.0
+    judge_note: The candidate answer correctly identifies coordination as the preferred
+      approach over isolated cost-minimization, explicitly mentions the bullwhip effect,
+      addresses incentive alignment, risk mitigation, and responsiveness—all consistent
+      with the reference's key points about local optimization failures and the value
+      of coordinated planning under volatile demand.
+  Q33:
+    text: I manufacture semi-custom products for a niche market. Is sharing information
+      with my suppliers and customers actually a good idea, or is it as risky as it
+      feels?
+    type: EXPLORATORY
+    profile_type: EPISTEMIC
+    retrieved:
+    - id: SET-11
+      pool: reports
+      score: 0.6602
+    - id: SET-6
+      pool: reports
+      score: 0.6566
+    - id: SET-125
+      pool: reports
+      score: 0.644
+    - id: Peidro,_D,_Mula,_J,_Raúl_Poler,_R,_Lario,_FC/ECKU-0021
+      pool: ecku
+      score: 0.5261
+    - id: Cachon,_GP/CKU-0035
+      pool: cku
+      score: 0.5192
+    - id: Lee,_HL,_Billington,_C/CKU-0053
+      pool: cku
+      score: 0.5043
+    - id: Cachon,_GP/ECKU-0022
+      pool: ecku
+      score: 0.4971
+    - id: Christopher,_M,_Peck,_H/CKU-0017
+      pool: cku
+      score: 0.4954
+    - id: Lee,_H,_Whang,_S/ECKU-0009
+      pool: ecku
+      score: 0.4939
+    - id: Lee,_HL,Padmanabhan,_V,_Whang,_S/OKU-0020
+      pool: oku
+      score: 0.4801
+    coherence: 0.5477
+    context_tokens: 1591
+    answer: "Based on the provided sources, here is the evaluation of evidence regarding\
+      \ information sharing in supply chain management.\n\n### Enumeration of Confidence\
+      \ Qualifications\n\n**1. Established Evidence (High Confidence)**\n*   **Information\
+      \ Asymmetry $\\rightarrow$ Coordination Failures:** Established [SET-11].\n\
+      *   **Transparency $\\rightarrow$ Corporate Reputation & SC Visibility:** Established\
+      \ [SET-11].\n*   **Information Lead Times $\\rightarrow$ Bullwhip Effect:**\
+      \ Established [SET-11].\n*   **Capacity/Inventory Info Sharing $\\rightarrow$\
+      \ Reduced Total Logistics Costs:** Established [SET-11].\n*   **Contractual\
+      \ Arrangements (Buyback/Revenue-sharing) $\\rightarrow$ SC Coordination:** Established\
+      \ [SET-6].\n*   **SC Intelligence $\\rightarrow$ Identification of Uncertainty/Risk\
+      \ Detection:** Established [SET-6].\n*   **Information Sharing $\\rightarrow$\
+      \ Improved SC Performance:** Established (Condition: accurate forecast sharing)\
+      \ [CKU-0035].\n*   **Sharing Info with Dealers $\\rightarrow$ Improved Responsiveness\
+      \ to Market Changes:** Established [CKU-0053].\n*   **Exchange of Information\
+      \ $\\rightarrow$ Reduction of Uncertainty:** Established (Condition: within\
+      \ SC collaboration) [CKU-0017].\n*   **Effective Inventory Management $\\rightarrow$\
+      \ Reduced Costs/Meeting Service Constraints:** Established [SET-125].\n*   **Interorganizational\
+      \ Business Processes $\\rightarrow$ Economic Sustainability/Customer Value:**\
+      \ Established [SET-125].\n*   **Broad Product Range $\\rightarrow$ Degraded\
+      \ Supplier Delivery Performance:** Established [SET-125].\n*   **Decentralized\
+      \ Inventory Systems $\\rightarrow$ Inventory Buildup:** Established [SET-125].\n\
+      \n**2. Suggested/Proposed Evidence (Moderate to Low Confidence)**\n*   **Forecasting\
+      \ Improvements $\\rightarrow$ Mitigated Signal Lead Times / New Coordination\
+      \ Challenges:** Suggests [SET-11].\n*   **SC Partnerships $\\rightarrow$ Broader\
+      \ Integration:** Supports the notion [SET-6].\n*   **Expanded SC View $\\rightarrow$\
+      \ Management of External Uncertainty:** Supports the notion [SET-6].\n*   **Place\
+      \ Aggregation/Performance Measurement $\\rightarrow$ SC Optimization:** Suggests\
+      \ [SET-6].\n*   **Poor Visibility in Partnerships $\\rightarrow$ Increased SC\
+      \ Vulnerability:** Suggested [SET-6].\n*   **Dealer Inventory Control Systems\
+      \ $\\rightarrow$ Amplified Demand Shocks/Production Variance:** Suggests [SET-125].\n\
+      *   **Intra-company Collaboration $\\rightarrow$ Accurate Forecasting:** Suggests\
+      \ [SET-125].\n*   **Mass Customization $\\rightarrow$ Influence on High-Low\
+      \ Pricing Strategies:** Proposes [SET-125].\n*   **Information Sharing $\\rightarrow$\
+      \ Increased Value of Information for Manufacturer:** Suggests (Basis: better\
+      \ demand estimation/resource allocation) [ECKU-0021].\n*   **Information Sharing\
+      \ $\\rightarrow$ Opportunistic Behavior:** Suggests (Condition: non-verifiable\
+      \ or subjective information) [ECKU-0022].\n*   **Information Sharing $\\rightarrow$\
+      \ First-best Solution:** Suggests (Condition: incentive-compatible mechanisms/appropriate\
+      \ structures) [ECKU-0009].\n\n### Overall Verdict on Strength of Evidence\n\n\
+      The evidence is **strong and comprehensive** regarding the operational benefits\
+      \ of information sharing, but it is **conditional** regarding the risks. \n\n\
+      There is \"established\" evidence that sharing capacity, inventory, and accurate\
+      \ forecasts reduces costs, mitigates the bullwhip effect, and improves responsiveness\
+      \ to market changes. However, the sources explicitly validate your intuition\
+      \ that it can be risky: there is specific evidence (though qualified as \"suggests\"\
+      ) that information sharing can enable **opportunistic behavior** if the data\
+      \ is subjective or unverifiable [ECKU-0022], and that forecasting improvements\
+      \ may introduce new coordination challenges [SET-11]. \n\nIn summary, the literature\
+      \ indicates that while the baseline effect of information sharing is positive\
+      \ for performance and uncertainty reduction, its success depends heavily on\
+      \ **data accuracy**, **verifiability**, and the presence of **incentive-compatible\
+      \ mechanisms**."
+    quality: 4.0
+    judge_note: Correctly identifies the core tension—benefits are well-established
+      while opportunistic behavior risk is real but conditional—and matches the reference's
+      key points about bullwhip reduction, accurate forecasting, and the need for
+      safeguards; loses one point for not explicitly connecting to the semi-custom/configure-to-order
+      context and for presenting findings as a dense enumerated list rather than a
+      calibrated narrative recommendation.

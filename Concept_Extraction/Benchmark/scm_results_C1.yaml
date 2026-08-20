@@ -1,0 +1,430 @@
+queries:
+  Q01:
+    answer: The bullwhip effect, also known as "demand amplification", "variance amplification"
+      or the "Forrester effect", occurs when slow moving consumer demand creates large
+      swings in production for suppliers at the other end of the supply chain. It
+      is the phenomenon of increasing demand variability as one moves from the lowest
+      echelon (the retailer) to the highest echelon (manufacturer).
+    quality: 4.0
+    judge_note: Correctly captures the core concept of demand variability amplification
+      moving upstream, but lacks detail on causes, consequences, measurement (bullwhip
+      ratio), and the key distinction between ordinary demand variability and bullwhip-created
+      variability.
+    type: WHAT
+    gen_seconds: 36.18
+    gen_tokens_in: 1506
+  Q02:
+    answer: Lee, Padmanabhan, and Whang (1997) proposed four causes to the problem
+      where players behave completely rationally. These are demand signal processing,
+      batch ordering, price fluctuation, and shortage gaming.
+    quality: 4.0
+    judge_note: Correctly identifies the four classic causes with proper attribution,
+      but lacks detail on mechanisms, lead times, and additional contributors mentioned
+      in the reference.
+    type: WHAT
+    gen_seconds: 24.54
+    gen_tokens_in: 1475
+  Q03:
+    answer: Supply chain resilience is defined as the ability of a system to return
+      to its original state or move to a new, more desirable state after being disturbed.
+      Key elements for creating a resilient supply chain include agility, supply chain
+      collaboration, supply chain (re) engineering, and creating a supply chain risk
+      management culture.
+    quality: 3.0
+    judge_note: Captures the basic concept of resilience and mentions some valid elements
+      (agility, collaboration, risk management culture), but misses key temporal capabilities
+      (anticipation, resistance, recovery, adaptation), important enablers like visibility
+      and flexibility, and the nuanced distinction between robustness/recovery/adaptability;
+      the definition is also narrower than the reference.
+    type: WHAT
+    gen_seconds: 27.96
+    gen_tokens_in: 1624
+  Q04:
+    answer: Carter and Rogers define SSCM as the strategic, transparent integration
+      and achievement of an organization’s social, environmental, and economic goals
+      in the systemic coordination of key interorganizational business processes to
+      improve long-term economic performance for the company and its supply chains.
+      Seuring and Müller define it as the management of material, information, and
+      capital flows and cooperation among companies along the supply chain while accounting
+      for economic, environmental, and social goals derived from stakeholder and customer
+      requirements.
+    quality: 4.0
+    judge_note: Correctly captures the triple bottom line integration and supply chain
+      scope with authoritative definitions, but lacks detail on specific practices,
+      life-cycle perspective, Scope 3 emissions, traceability, and the distinction
+      from green supply chain management.
+    type: WHAT
+    gen_seconds: 39.3
+    gen_tokens_in: 2208
+  Q05:
+    answer: Contracts that can coordinate the supply chain and arbitrarily divide
+      its profit include buyback, revenue-sharing, quantity-flexibility, sales-rebate,
+      and quantity-discount contracts.
+    quality: 3.0
+    judge_note: Covers several key contract types but omits wholesale-price contracts,
+      two-part tariffs, option/capacity-reservation contracts, and the broader context
+      of risk allocation, double marginalization, and coordination conditions mentioned
+      in the reference.
+    type: WHAT
+    gen_seconds: 33.88
+    gen_tokens_in: 2420
+  Q06:
+    answer: Postponement in a marketing system is the postponement of differentiation,
+      specifically postponing changes in form, identity, and inventory location to
+      the latest possible point. It has become an attractive alternative as manufacturing
+      firms move away from traditional make-to-stock environments.
+    quality: 2.0
+    judge_note: 'Captures the basic concept of delaying differentiation but misses
+      key elements: risk pooling mechanism, when it''s used (uncertain demand, many
+      variants, common components), forms of postponement, benefits/costs, and the
+      decoupling point concept.'
+    type: WHAT
+    gen_seconds: 32.51
+    gen_tokens_in: 2135
+  Q07:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admitted ignorance and provided no information, while
+      the reference contains extensive detail on supply chain performance metrics.
+    type: WHAT
+    gen_seconds: 29.98
+    gen_tokens_in: 2399
+  Q08:
+    answer: Risk management refers to strategies, methods, and supporting tools used
+      to identify and control risk to an acceptable level or minimize risk for achieving
+      organizational goals. Supply chain resilience implies flexibility and agility,
+      requiring strategies that embody a higher degree of resilience beyond process
+      redesign to include fundamental decisions on sourcing and collaborative relationships
+      based on greater information transparency.
+    quality: 3.0
+    judge_note: Captures some key ideas (risk identification/control vs. resilience
+      as flexibility/agility) but misses important distinctions like resilience as
+      a system capability for absorbing/recovering from disruptions, the complementary
+      nature of the concepts, and specific enablers and methods for each.
+    type: WHAT
+    gen_seconds: 33.35
+    gen_tokens_in: 2025
+  Q09:
+    answer: Demand signal processing is a major contributor to the bullwhip effect
+      because upstream managers use signals from downstream orders to readjust their
+      own demand forecasts and orders. When using methods like exponential smoothing,
+      future demands and necessary safety stocks are continuously updated as new data
+      becomes available. Consequently, fluctuations in order quantities over time
+      can be much greater than those in the original demand data, with these swings
+      becoming even bigger at each subsequent site up the supply chain.
+    quality: 3.0
+    judge_note: 'Captures the basic mechanism of forecast updating amplifying variability
+      upstream but misses key details: the order-up-to logic formula, the role of
+      lead times in magnifying corrections, the inventory replenishment components
+      (cycle stock, safety stock, pipeline inventory), and the ''forecasting a forecast''
+      compounding effect at each echelon.'
+    type: WHY
+    gen_seconds: 56.31
+    gen_tokens_in: 3618
+  Q10:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information about
+      order batching and the bullwhip effect.
+    type: WHY
+    gen_seconds: 37.91
+    gen_tokens_in: 3039
+  Q11:
+    answer: Information sharing is advocated as a way to mitigate the bullwhip effect.
+      Specifically, demand information sharing acts as a countermeasure to the bullwhip
+      effect generated by demand signal processing. Additionally, vendor-managed inventory
+      (VMI) is believed to reduce the amplification effect and risk of information
+      distortion by removing decision echelons in the supply chain.
+    quality: 3.0
+    judge_note: Captures the basic idea and mentions VMI correctly, but misses key
+      mechanisms like CPFR, point-of-sale sharing, safety-stock reduction, and the
+      important nuances that information sharing mitigates rather than eliminates
+      bullwhip, and that data quality/coordination gaps still matter.
+    type: WHY
+    gen_seconds: 24.11
+    gen_tokens_in: 1300
+  Q12:
+    answer: Rationing and shortage gaming distort demand signals because customers
+      exaggerate their real needs when they anticipate that a manufacturer will ration
+      products during a short supply. This results in orders that provide the supplier
+      with little information on real product demand, as seen when resellers place
+      phantom orders to get better allocation or customers place duplicate orders
+      with multiple suppliers.
+    quality: 3.0
+    judge_note: Captures the core mechanism of inflated orders under rationing but
+      omits the upstream ripple effects (supplier misreading demand, over-expansion,
+      artificial collapse on cancellation), the collective damage vs. individual rationality
+      tension, and mitigation strategies mentioned in the reference.
+    type: WHY
+    gen_seconds: 23.38
+    gen_tokens_in: 1268
+  Q13:
+    answer: Organizational barriers inhibit coordinated inventory control due to differences
+      in objectives and performance metrics, disagreements on inventory ownership,
+      and an unwillingness to commit resources to help others. Additionally, when
+      sites are managed by autonomous teams with conflicting objectives that do not
+      align with overall supply chain performance, it can result in operational goals
+      that create inefficiencies for the overall chain.
+    quality: 3.0
+    judge_note: Captures the core idea of misaligned objectives and siloed decision-making
+      but lacks the specific detail about which functions optimize what, the mechanisms
+      (forecast bias, duplicated safety stocks, channel incentives), and remedies
+      mentioned in the reference.
+    type: WHY
+    gen_seconds: 42.28
+    gen_tokens_in: 2681
+  Q14:
+    answer: A buyback contract coordinates the supply chain by setting parameters
+      such that the retailer's profit function becomes a fraction of the supply chain's
+      profit. Specifically, when the buyback rate and wholesale price are set according
+      to certain equations, the retailer's optimal order quantity equals the supply-chain-optimal
+      quantity.
+    quality: 2.0
+    judge_note: 'The candidate answer is vague and lacks the key mechanism: how buyback
+      contracts lower the retailer''s effective overage cost, the critical fractile
+      analysis, and the specific parameter conditions that equate the retailer''s
+      and system''s fractiles.'
+    type: WHY
+    gen_seconds: 55.61
+    gen_tokens_in: 3763
+  Q15:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information about
+      supply chain ripple effects.
+    type: WHY
+    gen_seconds: 39.14
+    gen_tokens_in: 3183
+  Q16:
+    answer: Findings on the bullwhip effect in industry-level U.S. data are conflicting.
+      Cachon et al. found it among wholesalers, but concluded it is not widespread
+      in the U.S. economy and that demand volatility does not increase as one moves
+      up the supply chain. Conversely, Bray and Mendelson suggest that industry aggregation
+      may overweigh negative seasonal bullwhips, which can explain why such data might
+      show zero bullwhips.
+    quality: 4.0
+    judge_note: Correctly identifies Cachon et al.'s findings about wholesalers vs.
+      broader economy and mentions aggregation issues, but misses key details about
+      retail/manufacturing distinctions, seasonality sensitivity, and the broader
+      methodological caveats about why absence in aggregate data doesn't imply absence
+      in underlying supply chains.
+    type: HOW-SURE
+    gen_seconds: 50.24
+    gen_tokens_in: 3225
+  Q17:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information about
+      the evidence for information sharing mitigating the bullwhip effect.
+    type: HOW-SURE
+    gen_seconds: 6.89
+    gen_tokens_in: 431
+  Q18:
+    answer: The claim is not fully settled, as different sources provide varying perspectives.
+      Seuring & Müller report a positive correlation between environmental and economic
+      performance but state that the underlying question remains a major avenue for
+      future research. While Carter & Rogers propose that firms strategically undertaking
+      SSCM will achieve higher economic performance than those pursuing only one or
+      two triple bottom line components, Sarkis et al. note that Um and Kim (2019)
+      argue not all collaborations lead to good performance, especially regarding
+      sustainability.
+    quality: 3.0
+    judge_note: Correctly identifies the claim as not fully settled and mentions some
+      relevant nuances, but lacks the depth of the reference—missing discussion of
+      performance dimension heterogeneity, meta-analytic evidence, moderating factors,
+      methodological limitations (reverse causality, common-method bias), and the
+      distinction between environmental/operational vs. financial outcomes.
+    type: HOW-SURE
+    gen_seconds: 59.43
+    gen_tokens_in: 3902
+  Q19:
+    answer: It is believed that VMI reduces the risk of information distortion and
+      the amplification effect by removing decision echelons in the supply chain.
+      Additionally, an empirical study based on item-level data found that upstream
+      firms benefit from bullwhip reduction through VMI.
+    quality: 3.0
+    judge_note: Captures the basic mechanism (removing decision echelons) and mentions
+      some empirical support, but misses the nuanced assessment of moderate-to-strong
+      analytical vs. weaker field evidence, context-dependency, potential pitfalls
+      of VMI, and the distinction between inventory variability and order-variance
+      bullwhip measures.
+    type: HOW-SURE
+    gen_seconds: 33.76
+    gen_tokens_in: 2119
+  Q20:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no substantive answer, while
+      the reference offers a detailed, nuanced assessment of model adequacy and limitations.
+    type: HOW-SURE
+    gen_seconds: 28.7
+    gen_tokens_in: 2221
+  Q21:
+    answer: Manufacturers form alliances with their downstream customers (distributors)
+      to reduce uncertainty and enhance control of supply and distribution channels.
+      This collaboration aims to increase the financial and operational performance
+      of each channel member by increasing information sharing and reducing inventories
+      and total cost.
+    quality: 3.0
+    judge_note: Captures the basic rationale (reduce uncertainty, information sharing,
+      cost reduction) but misses most specific mechanisms and improvement areas mentioned
+      in the reference (bullwhip effect, forecast accuracy, production planning, stockouts,
+      promotions, logistics gains, etc.).
+    type: EXPLORATORY
+    gen_seconds: 55.69
+    gen_tokens_in: 3427
+  Q22:
+    answer: This may be caused by the "bullwhip" effect, where demand information
+      is distorted and amplified as it moves up the supply chain. Specific causes
+      include price fluctuations (trade promotions), rationing and shortage gaming,
+      and a lack of information on the manufacturer's supply situation. To counteract
+      this, companies can allocate products based on past sales records instead of
+      orders, share capacity and inventory information, work with customers to place
+      orders well in advance, and enforce more stringent cancellation policies.
+    quality: 3.0
+    judge_note: Correctly identifies the bullwhip effect and some causes (price fluctuations,
+      rationing/shortage gaming, information gaps), but misses key causes like order
+      batching, forecasting from orders, and long lead times; remedies are partially
+      correct but narrow and miss important solutions like POS data sharing, lead
+      time reduction, and better forecasting governance.
+    type: EXPLORATORY
+    gen_seconds: 38.46
+    gen_tokens_in: 2140
+  Q23:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information about
+      inventory trade-offs.
+    type: EXPLORATORY
+    gen_seconds: 22.45
+    gen_tokens_in: 1699
+  Q24:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information, completely
+      failing to address the question.
+    type: EXPLORATORY
+    gen_seconds: 45.89
+    gen_tokens_in: 3506
+  Q25:
+    answer: "The literature suggests several levers for improving supply chain sustainability:\n\
+      \n*   **Strategies:** Companies can employ \"supplier management for risks and\
+      \ performance,\" which uses environmental and social criteria to complement\
+      \ economic evaluation, or \"supply chain management for sustainable products,\"\
+      \ which implements life-cycle based standards throughout the chain.\n*   **Collaborative\
+      \ Actions:** Partnering, information exchange (specifically customer awareness),\
+      \ and coordination/communication are identified as necessary for multi-tier\
+      \ sustainability management and the adoption of social and environmental practices.\
+      \ \n*   **Governance and Standards:** Implementing ISO 14000 standards can reduce\
+      \ costs and lead times, while appropriate governance mechanisms can address\
+      \ distrust resulting from opportunistic behaviors in information sharing.\n\n\
+      Regarding support, most relationships regarding coordination and communication\
+      \ are supported, though a focal company must often \"get their house in-order\"\
+      \ internally before focusing on external environmental activities (a finding\
+      \ not necessarily true for social concerns). Additionally, the role of governance\
+      \ in moderating collaboration and firm performance was the only hypothesis not\
+      \ supported in one cited study."
+    quality: 3.0
+    judge_note: Captures some relevant levers (supplier management, collaboration,
+      governance, standards) but misses major categories like circular economy, logistics
+      optimization, eco-design, LCA, reverse logistics, and internal operational efficiency;
+      the evidence assessment is narrow and lacks the meta-analytic perspective on
+      heterogeneous effects, methodological limitations, and differential support
+      across environmental vs. financial outcomes.
+    type: EXPLORATORY
+    gen_seconds: 92.13
+    gen_tokens_in: 4807
+  Q26:
+    answer: Efficient and effective management of inventory throughout the supply
+      chain significantly improves the ultimate service provided to the customer.
+      Additionally, buffer inventories may be carried by managers to protect against
+      replenishment leadtimes and demand uncertainties.
+    quality: 2.0
+    judge_note: Candidate only mentions customer service and buffer stock against
+      lead times/demand uncertainty, missing the key purposes of decoupling stages,
+      cycle stock from batch economies, and production smoothing that the reference
+      identifies.
+    type: WHAT
+    gen_seconds: 39.35
+    gen_tokens_in: 2056
+  Q27:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no information, while the
+      reference contains detailed coverage of multiple inventory functions.
+    type: WHAT
+    gen_seconds: 26.34
+    gen_tokens_in: 2107
+  Q28:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no answer, completely failing
+      to address the trade-off concept.
+    type: WHY
+    gen_seconds: 32.48
+    gen_tokens_in: 2533
+  Q29:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no answer, completely failing
+      to address the question.
+    type: WHY
+    gen_seconds: 22.15
+    gen_tokens_in: 1693
+  Q30:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information, while
+      the reference contains a detailed diagnostic framework including the bullwhip
+      ratio and Lee's four causes.
+    type: HOW-SURE
+    gen_seconds: 46.89
+    gen_tokens_in: 3599
+  Q31:
+    answer: An organization can identify the bullwhip effect by using the amplification
+      ratio as an indicator. A ratio larger than one indicates that production variance
+      is greater than demand variance, signifying the presence of the bullwhip effect.
+    quality: 2.0
+    judge_note: The candidate correctly identifies the amplification/bullwhip ratio
+      concept but omits the critical context about the academic debate, the aggregation-level
+      distinction, and provides no guidance on how to properly compute or interpret
+      the ratio with disaggregated data.
+    type: HOW-SURE
+    gen_seconds: 25.34
+    gen_tokens_in: 1574
+  Q32:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no answer, completely failing
+      to address the question.
+    type: EXPLORATORY
+    gen_seconds: 30.93
+    gen_tokens_in: 2395
+  Q33:
+    answer: Sharing information can be beneficial as it reduces uncertainty and helps
+      mitigate risk by creating "supply chain intelligence" and visibility of upstream
+      and downstream risk profiles. It can also improve supply chain performance and
+      mitigate the bullwhip effect, particularly when demand is highly variable or
+      lead-times are long. However, there is a risk of opportunistic behavior, such
+      as a manufacturer providing false demand forecasts to influence a supplier's
+      capacity decisions.
+    quality: 4.0
+    judge_note: Covers the key points—bullwhip mitigation, performance improvement,
+      and opportunistic behavior risk—but lacks the conditional recommendation tailored
+      to the semi-custom/niche context and omits the nuance about accuracy and trust
+      as prerequisites for sharing.
+    type: EXPLORATORY
+    gen_seconds: 58.43
+    gen_tokens_in: 3423

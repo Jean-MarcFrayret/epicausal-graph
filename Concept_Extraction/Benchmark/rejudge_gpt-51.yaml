@@ -1,0 +1,513 @@
+model: gpt-5.1
+judge_system: "You are an impartial evaluator for an AI research benchmark on AI agent\
+  \ memory.\nScore the candidate answer against the reference on a scale of 1 to 5:\n\
+  \  5 — Matches or exceeds the reference: correct, complete, clearly stated\n  4\
+  \ — Mostly correct; minor gap or imprecision\n  3 — Partially correct; misses important\
+  \ aspects\n  2 — Weakly related; significant errors or omissions\n  1 — Incorrect,\
+  \ off-topic, contradicts the reference, or admits ignorance\nRespond with ONLY a\
+  \ JSON object: {\"score\": 4, \"reason\": \"one sentence\"}"
+conditions:
+  C1:
+    Q01:
+      quality: 4.0
+      reason: Accurately describes episodic memory for agents but omits the specific
+        risk and security concerns highlighted in the reference.
+    Q02:
+      quality: 4.0
+      reason: Accurately distinguishes semantic vs episodic memory and aligns with
+        the reference conceptually, but omits that both are components of declarative
+        memory and does not mention AI implementation details.
+    Q03:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information and does not define procedural
+        memory at all
+    Q04:
+      quality: 1.0
+      reason: The candidate incorrectly claims insufficient information and does not
+        describe working memory at all, contradicting the provided reference.
+    Q05:
+      quality: 5.0
+      reason: Accurately defines parametric memory, matches mechanisms, advantages,
+        and key limitations; adds minor extra nuance without contradicting the reference
+    Q06:
+      quality: 2.0
+      reason: Misdefines contextual memory as external to the model and omits its
+        core role as the in-context execution buffer, only partially aligning by discussing
+        external contextual information types.
+    Q07:
+      quality: 5.0
+      reason: Concise, accurate paraphrase that captures all four dimensions and their
+        meanings in line with the reference.
+    Q09:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information instead of defining memory
+        consolidation in AI agents
+    Q11:
+      quality: 1.0
+      reason: Candidate incorrectly claims insufficient information instead of listing
+        consolidation, indexing, retrieval, and updating.
+    Q13:
+      quality: 3.0
+      reason: Captures catastrophic forgetting and some methods but omits that parametric
+        memory is stored in weights, the retraining challenge, and the task/class/domain
+        incremental framing mentioned in the reference.
+    Q14:
+      quality: 3.0
+      reason: Defines multimodal sources but misses key challenges like temporal/stream
+        alignment, compactness vs. traceability, and multi-agent concurrency/provenance;
+        instead adds conflicts not in reference.
+    Q15:
+      quality: 1.0
+      reason: Candidate wrongly claims insufficient information and does not address
+        context window limits, retrieval bottlenecks, or memory-system conflicts described
+        in the reference.
+    Q16:
+      quality: 3.0
+      reason: Captures the idea of stabilizing transient info into enduring representations
+        but omits key mechanisms (e.g., procedural reuse, reduced relearning) and
+        the explicit connection to efficiency and long-horizon competence described
+        in the reference.
+    Q18:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information instead of explaining
+        that forgetting selectively removes low-value or unused data to keep storage
+        and retrieval efficient.
+    Q20:
+      quality: 3.0
+      reason: Captures the idea of missing consistency checks causing hallucinations
+        but omits key details about contradictory facts coexisting, naive combination
+        of siloed memories, and presenting inconsistencies as coherent knowledge
+    Q22:
+      quality: 3.0
+      reason: Captures continuity via preserved history and user profiles but omits
+        key ideas like temporal/cognitive consistency, persistent storage across sessions,
+        long-horizon behavior independent of single calls, and abstraction/persona
+        coherence.
+    Q23:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information and fails to address why
+        parametric memory yields more stable reasoning
+    Q24:
+      quality: 3.0
+      reason: Mentions information loss from higher compression, but answer is too
+        narrow (KV cache eviction only) and misses the general explanation about losing
+        relevant context/details and the speed–quality trade-off described in the
+        reference.
+    Q25:
+      quality: 3.0
+      reason: Captures only conflict resolution and contextual grounding, missing
+        key ideas like heterogeneous signals, early vs global fusion, structured knowledge,
+        and long-term reusable representations.
+    Q27:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information despite clear explanation
+        in reference; does not address question
+    Q28:
+      quality: 3.0
+      reason: captures noise from long context and retrieval but misses core points
+        about finite windows vs cumulative experience and retrieval relevance bottlenecks
+    Q30:
+      quality: 1.0
+      reason: Incorrect; the candidate says there is insufficient information instead
+        of reflecting the strong confidence described in the reference
+    Q31:
+      quality: 1.0
+      reason: Candidate incorrectly claims insufficient information despite clear
+        evidence in the reference, giving an incorrect answer.
+    Q33:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information despite the question being
+        fully answerable from the reference
+    Q35:
+      quality: 2.0
+      reason: Misses the core point about strength of evidence and specific findings;
+        gives only generic claims and omits nuance about variation by approach and
+        modest gains in some settings
+    Q39:
+      quality: 2.0
+      reason: Answer shifts to challenges and does not address moderate reliability
+        or incremental but real gains described in the reference
+  C2:
+    Q01:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information and does not define episodic
+        memory despite it being given in the reference
+    Q02:
+      quality: 1.0
+      reason: Claims insufficient information despite the reference clearly defining
+        semantic vs episodic memory; answer is incorrect and off-target
+    Q03:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information and does not describe procedural
+        memory at all
+    Q04:
+      quality: 1.0
+      reason: Candidate incorrectly claims insufficient information and does not define
+        working memory despite it being clearly described in the reference
+    Q05:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information and does not answer the
+        question about parametric memory at all
+    Q06:
+      quality: 1.0
+      reason: Candidate incorrectly claims insufficient information and does not define
+        contextual memory or its forms
+    Q07:
+      quality: 1.0
+      reason: Incorrectly claims lack of information and does not describe the 4W
+        Memory Taxonomy at all
+    Q09:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information instead of defining
+        memory consolidation in AI agents
+    Q11:
+      quality: 1.0
+      reason: The candidate incorrectly claims insufficient information instead of
+        identifying consolidation, indexing, retrieval, and updating as the main operations.
+    Q13:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information instead of defining continual
+        learning in parametric memory as in the reference
+    Q14:
+      quality: 1.0
+      reason: candidate incorrectly claims insufficient information instead of defining
+        multi-source memory and its challenges
+    Q15:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information instead of explaining that
+        finite context limits, inability to replace persistent storage, and bottlenecks
+        in external memory retrieval lead to degraded performance.
+    Q16:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information and does not address why
+        consolidation improves long-term performance
+    Q18:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information instead of explaining how
+        selective forgetting improves storage and retrieval efficiency
+    Q20:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information instead of explaining
+        that naive merging allows unresolved contradictions, leading to conflicting,
+        hallucinated outputs.
+    Q22:
+      quality: 1.0
+      reason: Answer incorrectly claims lack of information and does not address continuity,
+        personalisation, or long-term memory at all
+    Q23:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information instead of explaining
+        that parametric memory is embedded in model weights and does not rely on external
+        retrieval, which makes reasoning more stable.
+    Q24:
+      quality: 1.0
+      reason: Candidate claims insufficient information instead of giving the clear
+        explanation about information loss and context reduction causing degradation
+    Q25:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information instead of explaining
+        how integrating heterogeneous multi-source memories into unified representations
+        supports deeper reasoning
+    Q27:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information instead of explaining
+        LLM statelessness and need for memory, contradicting the reference.
+    Q28:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information instead of explaining the
+        signal-to-noise degradation from overfilled context and noisy retrieval.
+    Q30:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information instead of stating that
+        the literature is strongly confident about the four-chunk capacity
+    Q31:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information despite clear evidence in
+        the reference, failing to answer the question at all
+    Q33:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information despite the reference giving
+        a clear, specific answer about mixed and limited performance and benchmark
+        issues
+    Q35:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information instead of summarizing the
+        moderate-to-strong but approach-dependent evidence described in the reference
+    Q39:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information and fails to engage with
+        the referenced evidence or reliability assessment
+  C3:
+    Q01:
+      quality: 4.0
+      reason: Gives a rich and accurate description of episodic memory for AI agents
+        but omits the specific security/risks and 2025 IEEE SaTML emphasis mentioned
+        in the reference.
+    Q02:
+      quality: 5.0
+      reason: Accurately explains semantic vs episodic memory, emphasizes general
+        facts vs specific events, and correctly relates them to AI agent structures;
+        adds detail without contradicting the reference.
+    Q03:
+      quality: 4.0
+      reason: Captures executable knowledge, action sequences, and examples but adds
+        extra details and slightly overstates generalization/flexibility compared
+        with the reference’s emphasis on overspecialization limits.
+    Q04:
+      quality: 4.0
+      reason: Captures the idea of temporary storage and processing inspired by cognitive
+        working memory, but adds extraneous details (e.g., fast vs. slow memory) and
+        doesn’t explicitly mention the Atkinson–Shiffrin Tri-Store connection emphasized
+        in the reference.
+    Q05:
+      quality: 5.0
+      reason: Accurately defines parametric memory, how it’s acquired, its fast retrieval
+        nature, and key limitations like costly updates and catastrophic forgetting,
+        with only minor extra detail beyond the reference.
+    Q06:
+      quality: 2.0
+      reason: Mischaracterizes contextual memory as external storage, omits its role
+        as the in-context execution buffer vs parametric memory, and adds unrelated
+        long-term/agent-level structures not in the reference.
+    Q07:
+      quality: 5.0
+      reason: Accurately describes the taxonomy’s purpose and all four dimensions
+        in line with the reference, with no substantive errors or omissions.
+    Q09:
+      quality: 3.0
+      reason: captures general idea and benefits but misses key notions of episodic-to-abstract
+        transformation, offline phases, and volatile vs. stable stores emphasized
+        in the reference
+    Q11:
+      quality: 3.0
+      reason: mentions consolidation, indexing, retrieval, and updating but dilutes
+        the answer with many other operations and does not clearly identify these
+        four as the main ones
+    Q13:
+      quality: 4.0
+      reason: Captures core idea of continual learning and catastrophic forgetting
+        in parametric memory and mentions methods, but omits emphasis on expensive
+        gradient-based retraining and the standard task/class/domain-incremental framing
+        given in the reference.
+    Q14:
+      quality: 3.0
+      reason: Captures multimodal integration and heterogeneity but misses key challenges
+        like temporal alignment, short/long-term tradeoffs, and multi-agent concurrency/provenance
+        concerns
+    Q15:
+      quality: 3.0
+      reason: Explains context-length-related degradation and long-term limitations,
+        but misses the core point about finite context saturating with accumulated
+        experiences and the resulting reliance on (and bottlenecks in) external memory
+        systems.
+    Q16:
+      quality: 4.0
+      reason: Captures the main idea that consolidation turns transient experience
+        into durable, structured knowledge that extends temporal coherence and efficiency,
+        but omits explicit mention of procedural memory and action-sequence reuse
+        emphasized in the reference.
+    Q18:
+      quality: 4.0
+      reason: Accurately explains that forgetting prevents overload and improves retrieval,
+        but misses specific mechanisms like frequency-, heat-, and importance-based
+        strategies mentioned in the reference.
+    Q20:
+      quality: 4.0
+      reason: Captures the core idea that contradictions from multiple sources without
+        checks lead to hallucinations, but misses the specific siloed/naive merge
+        aspect and equal treatment of inconsistent facts emphasized in the reference.
+    Q22:
+      quality: 4.0
+      reason: Captures continuity, persistence, user profiles, and adaptation, but
+        misses explicit mention of abstraction mechanisms and persona coherence emphasized
+        in the reference.
+    Q23:
+      quality: 5.0
+      reason: Accurately explains that parametric memory is embedded in weights, always
+        available without explicit retrieval, and contrasts this with contextual memory’s
+        dependence on retrieval quality and aggregation, matching the reference’s
+        core reasoning.
+    Q24:
+      quality: 3.0
+      reason: Explains that compression hurts accuracy and mentions an efficiency–effectiveness
+        trade-off, but is verbose, adds irrelevant overhead/throughput points, and
+        never clearly states the core reason that compression removes or condenses
+        information and thus loses necessary context.
+    Q25:
+      quality: 3.0
+      reason: Captures that integration enables synthesized understanding and conflict
+        resolution, but omits key ideas about fusing heterogeneous (non-text) signals,
+        early vs global fusion, grounding, and structured knowledge continuity that
+        support deeper, cross-task reasoning.
+    Q27:
+      quality: 4.0
+      reason: Covers the key motivation—LLMs’ limited, static memory and need for
+        agentic, long-term memory in dynamic tasks—but is more elaborate than necessary
+        and only indirectly emphasizes the stateless, per-interaction limitation highlighted
+        in the reference.
+    Q28:
+      quality: 3.0
+      reason: captures noise/retrieval issues but misses the core point about expanding
+        context diluting relevance and bottlenecks in identifying truly relevant information
+    Q30:
+      quality: 3.0
+      reason: mentions the magical number 4 but does not clearly state the level of
+        confidence or note the normal-conditions caveat or the Atkinson–Shiffrin model
+    Q31:
+      quality: 4.0
+      reason: Correctly concludes evidence is strong and gives supporting arguments,
+        but omits the concrete example of ChatGPT’s 2024 Memory feature and the specific
+        point about finite context windows requiring external long-term storage.
+    Q33:
+      quality: 2.0
+      reason: Does not state that performance is mixed/limited or mention specific
+        systems like Mem-0g, ENGRAM, or SELF-PARAM; focuses on metrics and challenges
+        rather than how well models perform.
+    Q35:
+      quality: 3.0
+      reason: Partially addresses performance preservation but does not clearly state
+        the overall strength of evidence (moderate to strong) or distinguish between
+        methods like latent compression vs graph-based memory as in the reference.
+    Q39:
+      quality: 2.0
+      reason: Overstates the strength of evidence and ignores that gains are modest
+        and only moderately reliable, conflicting with the reference’s nuanced assessment.
+  C8d:
+    Q01:
+      quality: 4.0
+      reason: Accurately describes episodic memory as storing specific past experiences/events
+        but omits the risk/mitigation aspect and 2025 conference context from the
+        reference.
+    Q02:
+      quality: 5.0
+      reason: Accurately characterizes semantic memory as general, decontextualized
+        knowledge and contrasts it with temporally grounded, autobiographical episodic
+        memory, matching the reference in content and nuance.
+    Q03:
+      quality: 2.0
+      reason: Mischaracterizes procedural memory as passive, static, and immutable,
+        missing its adaptive, executable, and efficiency-improving nature described
+        in the reference.
+    Q04:
+      quality: 4.0
+      reason: Captures working memory as a temporary scratchpad for active information
+        and reasoning, but misses explicit mention of separate storage/processing
+        modules and the cognitive/tri-store theoretical grounding emphasized in the
+        reference.
+    Q05:
+      quality: 4.0
+      reason: Captures the core idea of knowledge stored in weights for fast retrieval
+        without external sources, but omits key drawbacks like costly updates and
+        catastrophic forgetting mentioned in the reference.
+    Q06:
+      quality: 2.0
+      reason: Defines contextual memory incorrectly as external and conflates it with
+        broader memory types; only the context-resident part aligns with the reference’s
+        notion of an ephemeral, in-window execution buffer, omitting key contrasts
+        with parametric and persistent memory.
+    Q07:
+      quality: 5.0
+      reason: Accurately captures all four W dimensions and their meanings and reflects
+        the taxonomy’s purpose; omissions are minor and not substantive.
+    Q09:
+      quality: 4.0
+      reason: Accurately captures transformation of fragmented experiences into stable,
+        abstracted knowledge and improved retrieval, but omits explicit mention of
+        periodic/offline phases and the volatile vs. stable memory separation emphasized
+        in the reference.
+    Q11:
+      quality: 2.0
+      reason: Introduces several extra categories and terms and does not clearly present
+        the four main operations (consolidation, indexing, retrieval, updating) as
+        such, making it significantly misaligned with the reference.
+    Q13:
+      quality: 3.0
+      reason: Captures catastrophic forgetting and some methods but misses key points
+        about parametric memory (weights, retraining costs, incremental learning types)
+        and adds vague, non-specific concepts
+    Q14:
+      quality: 3.0
+      reason: Captures multimodal integration but misses key challenges like alignment
+        of heterogeneous data streams, short/long-term tradeoffs, and multi-agent
+        issues such as concurrency and provenance.
+    Q15:
+      quality: 3.0
+      reason: Captures a real effect of long contexts on performance but misses the
+        core issue of finite context vs. long-term experience and external memory
+        bottlenecks emphasized in the reference.
+    Q16:
+      quality: 4.0
+      reason: Captures the idea of transforming raw interactions into stable, generalized
+        knowledge that improves future performance, but misses explicit mention of
+        procedural memory and reduced relearning emphasized in the reference.
+    Q18:
+      quality: 4.0
+      reason: Covers the core idea and key mechanisms (time, frequency, importance)
+        but omits specific mention of heat-based migration/eviction and storage–retrieval
+        equilibrium detail from the reference.
+    Q20:
+      quality: 4.0
+      reason: Captures the key idea that unverified, conflicting information causes
+        hallucinations, but misses the specific point about redundant siloed memories
+        being naively merged and treated as equally valid.
+    Q22:
+      quality: 4.0
+      reason: Captures persistence, user profiles, history, and tailored responses,
+        but omits explicit mention of temporal continuity, cognitive consistency,
+        and abstraction mechanisms for persona coherence present in the reference.
+    Q23:
+      quality: 2.0
+      reason: Misses the key explanation that stability comes from being stored in
+        parameters and not relying on external retrieval, and instead incorrectly
+        emphasizes easy adaptation and editing, which contradicts the reference’s
+        mention of catastrophic forgetting and expensive updates.
+    Q24:
+      quality: 4.0
+      reason: Captures the core idea that compression discards important details and
+        harms accuracy, but adds speculative points (unsafe behaviors, self-reinforcing
+        errors) and doesn’t explicitly mention the speed/quality trade-off described
+        in the reference.
+    Q25:
+      quality: 4.0
+      reason: Captures unified structured representations and support for complex
+        reasoning, but misses key points about early fusion of heterogeneous signals,
+        grounding, and long-term continuity emphasized in the reference.
+    Q27:
+      quality: 5.0
+      reason: Captures the shift from stateless to stateful agents, need for structured
+        memory, and long-term coherence; adds detail while staying aligned with the
+        reference.
+    Q28:
+      quality: 4.0
+      reason: Captures the core idea of more context leading to more noise and attentional
+        dilution, but omits the finite context window limit and decreasing retrieval
+        precision emphasized in the reference.
+    Q30:
+      quality: 1.0
+      reason: Directly contradicts the reference by claiming no evidence where the
+        reference states strong confidence around four chunks
+    Q31:
+      quality: 3.0
+      reason: Correctly states that evidence for long-term memory’s necessity is strong
+        but incorrectly downplays evidence that it will be a core capability of foundation
+        models, missing the reference’s emphasis on current industry deployment (ChatGPT
+        Memory) and the argument that external memory is a necessary architectural
+        complement, not speculative.
+    Q33:
+      quality: 2.0
+      reason: Discusses mechanisms and evidence strength instead of directly answering
+        how well SOTA models perform on memory retrieval benchmarks; omits key points
+        about mixed/limited performance and specific systems like Mem-0g, ENGRAM,
+        and SELF-PARAM.
+    Q35:
+      quality: 2.0
+      reason: Contradicts the reference by claiming evidence is thin and mostly shows
+        degradation, whereas the reference describes moderate-to-strong evidence that
+        many KV cache optimizations preserve competitive performance, missing key
+        nuance about variation by approach and context.
+    Q39:
+      quality: 3.0
+      reason: Captures that evidence is limited and confidence is not high, but overstates
+        weakness compared to the reference, omits mention of modest but real gains
+        like those from Mem-0g, and thus understates the moderate reliability described
+        in the reference.

@@ -1,0 +1,302 @@
+queries:
+  Q01:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no information about the
+      bullwhip effect, completely failing to address the question.
+    type: WHAT
+    gen_seconds: 3.88
+    gen_tokens_in: 160
+  Q02:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no information about the
+      bullwhip effect causes.
+    type: WHAT
+    gen_seconds: 3.96
+    gen_tokens_in: 161
+  Q03:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no information, completely
+      failing to address the question.
+    type: WHAT
+    gen_seconds: 3.9
+    gen_tokens_in: 161
+  Q04:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no information, while
+      the reference contains a detailed explanation of sustainable supply chain management.
+    type: WHAT
+    gen_seconds: 3.78
+    gen_tokens_in: 156
+  Q05:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no information, while
+      the reference contains detailed coverage of supply chain contract types.
+    type: WHAT
+    gen_seconds: 3.91
+    gen_tokens_in: 160
+  Q06:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no information about postponement
+      in supply chain design.
+    type: WHAT
+    gen_seconds: 3.95
+    gen_tokens_in: 162
+  Q07:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no information, while the
+      reference contains extensive detail on supply chain performance metrics.
+    type: WHAT
+    gen_seconds: 3.93
+    gen_tokens_in: 159
+  Q08:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no information, completely
+      failing to address the question.
+    type: WHAT
+    gen_seconds: 3.79
+    gen_tokens_in: 163
+  Q09:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance instead of providing any answer about demand
+      forecast updating and bullwhip effect amplification.
+    type: WHY
+    gen_seconds: 3.78
+    gen_tokens_in: 163
+  Q10:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no information about order
+      batching or the bullwhip effect.
+    type: WHY
+    gen_seconds: 3.87
+    gen_tokens_in: 162
+  Q11:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information about
+      why information sharing reduces the bullwhip effect.
+    type: WHY
+    gen_seconds: 3.92
+    gen_tokens_in: 160
+  Q12:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information about
+      rationing, shortage gaming, or demand signal distortion in supply chains.
+    type: WHY
+    gen_seconds: 4.1
+    gen_tokens_in: 162
+  Q13:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information about
+      organizational barriers and supply chain inventory performance.
+    type: WHY
+    gen_seconds: 3.82
+    gen_tokens_in: 161
+  Q14:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance instead of providing any answer about buyback
+      contracts.
+    type: WHY
+    gen_seconds: 3.98
+    gen_tokens_in: 167
+  Q15:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information about
+      supply chain ripple effects.
+    type: WHY
+    gen_seconds: 3.68
+    gen_tokens_in: 162
+  Q16:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no information about the bullwhip
+      effect's presence in aggregate industry-level data.
+    type: HOW-SURE
+    gen_seconds: 4.0
+    gen_tokens_in: 171
+  Q17:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information, completely
+      failing to address the question.
+    type: HOW-SURE
+    gen_seconds: 3.96
+    gen_tokens_in: 165
+  Q18:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no substantive answer, while
+      the reference contains detailed analysis of the evidence base.
+    type: HOW-SURE
+    gen_seconds: 3.65
+    gen_tokens_in: 163
+  Q19:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information about
+      VMI and demand distortion.
+    type: HOW-SURE
+    gen_seconds: 3.69
+    gen_tokens_in: 163
+  Q20:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no substantive answer,
+      while the reference offers a detailed, nuanced assessment of model adequacy
+      and limitations.
+    type: HOW-SURE
+    gen_seconds: 4.01
+    gen_tokens_in: 168
+  Q21:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no answer, while the reference
+      contains a detailed explanation of manufacturer-distributor collaboration benefits.
+    type: EXPLORATORY
+    gen_seconds: 4.7
+    gen_tokens_in: 176
+  Q22:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admitted ignorance instead of providing any relevant
+      answer about demand amplification, bullwhip effect, or production variability
+      causes and remedies.
+    type: EXPLORATORY
+    gen_seconds: 4.0
+    gen_tokens_in: 182
+  Q23:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information about
+      inventory trade-offs.
+    type: EXPLORATORY
+    gen_seconds: 3.96
+    gen_tokens_in: 174
+  Q24:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information, completely
+      failing to address the question.
+    type: EXPLORATORY
+    gen_seconds: 3.86
+    gen_tokens_in: 170
+  Q25:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admitted ignorance and provided no relevant information,
+      while the reference contains a comprehensive answer covering multiple levers
+      and evidence quality.
+    type: EXPLORATORY
+    gen_seconds: 3.73
+    gen_tokens_in: 176
+  Q26:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no answer, completely failing
+      to address the question.
+    type: WHAT
+    gen_seconds: 4.72
+    gen_tokens_in: 161
+  Q27:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no information, completely
+      failing to address the question.
+    type: WHAT
+    gen_seconds: 4.23
+    gen_tokens_in: 168
+  Q28:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no answer, completely failing
+      to address the trade-off concept.
+    type: WHY
+    gen_seconds: 4.03
+    gen_tokens_in: 168
+  Q29:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no answer, completely failing
+      to address the question.
+    type: WHY
+    gen_seconds: 3.93
+    gen_tokens_in: 172
+  Q30:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information, completely
+      failing to address the diagnostic methods for distinguishing bullwhip effect
+      from genuine demand variability.
+    type: HOW-SURE
+    gen_seconds: 3.67
+    gen_tokens_in: 175
+  Q31:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no useful information,
+      completely failing to address the question.
+    type: HOW-SURE
+    gen_seconds: 3.26
+    gen_tokens_in: 178
+  Q32:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no answer, while the reference
+      gives a detailed, substantive response about coordination vs. cost minimization.
+    type: EXPLORATORY
+    gen_seconds: 3.24
+    gen_tokens_in: 177
+  Q33:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no answer, while the reference
+      gives a detailed, nuanced assessment of information sharing benefits and risks.
+    type: EXPLORATORY
+    gen_seconds: 3.43
+    gen_tokens_in: 182

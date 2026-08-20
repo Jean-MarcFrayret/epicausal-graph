@@ -1,0 +1,510 @@
+queries:
+  Q01:
+    answer: The bullwhip effect is a supply chain management phenomenon characterized
+      by the amplification of demand variability as it moves up the supply chain from
+      retailers to manufacturers or suppliers. This results in increased volatility
+      in production, inventory levels, and orders, often leading to inefficiencies
+      such as higher operational costs, stockouts, and excess inventory. It is frequently
+      measured using metrics like the percentage of demand variance or the amplification
+      ratio.
+    quality: 4.0
+    judge_note: Correctly captures the core concept of demand variability amplification
+      moving upstream, key consequences, and measurement, but lacks detail on causes,
+      the specific bullwhip ratio formula, the distinction between market variability
+      and supply-chain-created variability, and a concrete numerical example.
+    type: WHAT
+    answer_seconds: 133.2
+    ts_start: 1786029207.999
+    ts_end: 1786029341.201
+  Q02:
+    answer: The bullwhip effect is influenced by factors such as forecasting inaccuracies,
+      order batching, lead time variability, information asymmetry, price fluctuations,
+      and shortage gaming. Additionally, it can be caused by a lack of information
+      sharing and behavioral factors, including psychological decision-making and
+      strategic behavior by supply chain partners.
+    quality: 4.0
+    judge_note: Covers most classic causes (order batching, price fluctuations, shortage
+      gaming, lead times, information asymmetry, behavioral factors) but lacks depth
+      on demand-signal processing/forecast updating mechanics and the interaction
+      effects between causes.
+    type: WHAT
+    answer_seconds: 127.55
+    ts_start: 1786029345.341
+    ts_end: 1786029472.894
+  Q03:
+    answer: Supply Chain Resilience is the ability of a supply chain to anticipate,
+      prepare for, respond to, and adapt to disruptions to ensure continued operations
+      and minimize negative impacts. It is achieved through strategies such as redundancy,
+      flexibility, diversification, and robustness in supply chain design and operations.
+      Additionally, it is influenced by factors including risk management, inventory
+      optimization, coordination with partners, supply chain visibility, and the use
+      of data analytics and predictive technologies.
+    quality: 3.0
+    judge_note: Covers the core definition and several key enablers (redundancy, flexibility,
+      visibility, risk management, collaboration) but omits the temporal phases (resistance/absorption,
+      recovery, adaptation), the distinction between robustness/recovery/adaptability,
+      performance metrics like time-to-recover, and the cost/efficiency trade-offs
+      of resilience strategies.
+    type: WHAT
+    answer_seconds: 134.77
+    ts_start: 1786029475.437
+    ts_end: 1786029610.211
+  Q04:
+    answer: Sustainable Supply Chain Management (SSCM) is the integration of environmental,
+      social, and economic considerations into all aspects of supply chain operations
+      to achieve long-term sustainability. It involves managing supply chains in an
+      environmentally responsible, socially equitable, and economically viable manner
+      through collaboration among suppliers, manufacturers, distributors, and customers.
+      This approach incorporates these goals into strategic vision and long-term objectives
+      using practices such as reducing waste, improving resource efficiency, and ensuring
+      ethical labor conditions.
+    quality: 4.0
+    judge_note: Covers the triple bottom line and multi-stakeholder scope correctly,
+      but lacks detail on life-cycle perspective, Scope 3 emissions, reverse logistics,
+      traceability/audits, and the distinction from green supply chain management.
+    type: WHAT
+    answer_seconds: 142.68
+    ts_start: 1786029613.226
+    ts_end: 1786029755.901
+  Q05:
+    answer: Contracts used to coordinate supply chains include buyback, revenue-sharing,
+      price-discount, quantity-flexibility, and sales-rebate contracts. Additionally,
+      coordination can be achieved through transfer price mechanisms, resale price
+      maintenance, cost-sharing contracts for advertising, and wholesale-price contracts.
+    quality: 3.0
+    judge_note: Covers several key contract types (buyback, revenue-sharing, quantity-flexibility,
+      sales-rebate, wholesale-price) but lacks explanation of how they coordinate
+      the chain, misses important concepts like double marginalization, profit allocation,
+      two-part tariffs, and the conditions affecting coordination effectiveness.
+    type: WHAT
+    answer_seconds: 143.08
+    ts_start: 1786029758.216
+    ts_end: 1786029901.298
+  Q06:
+    answer: Postponement is a strategic approach in supply chain management and manufacturing
+      that delays the final customization, configuration, or assembly of a product
+      until customer demand is known. It is used to increase operational flexibility,
+      lower inventory costs, and reduce the impact of demand uncertainty. This strategy
+      is particularly beneficial in industries where demand is difficult to predict
+      or customer preferences vary significantly, such as fashion, electronics, and
+      consumer goods.
+    quality: 4.0
+    judge_note: Captures the core concept correctly (delaying differentiation until
+      demand is known, reducing inventory and uncertainty) but misses key details
+      like risk pooling mechanism, specific forms of postponement, the decoupling
+      point concept, and trade-offs/costs.
+    type: WHAT
+    answer_seconds: 156.82
+    ts_start: 1786029904.25
+    ts_end: 1786030061.067
+  Q07:
+    answer: Supply chain performance is measured using metrics such as lead time,
+      inventory turnover, customer satisfaction, order fulfillment rate, service level,
+      response time, cost efficiency, and the quality of delivered goods. Production-specific
+      metrics include percentage of defects, capacity utilization, and cost per operation
+      hour. Additionally, delivery performance is assessed via on-time delivery and
+      flexibility of service systems, while supplier metrics include supplier delivery
+      performance and pricing against market.
+    quality: 3.0
+    judge_note: Covers several relevant metrics (lead time, inventory turnover, on-time
+      delivery, defects, capacity utilization, order fulfillment) but misses important
+      ones like cash-to-cash cycle, perfect-order rate, forecast accuracy, sustainability
+      indicators, and lacks the structured multidimensional framework (SCOR) and formulas
+      mentioned in the reference.
+    type: WHAT
+    answer_seconds: 169.17
+    ts_start: 1786030064.921
+    ts_end: 1786030234.092
+  Q08:
+    answer: Supply Chain Risk Management consists of systematic processes and strategies
+      used to identify, assess, and mitigate risks to reduce their likelihood or impact
+      on operations. In contrast, Supply Chain Resilience is the ability of a supply
+      chain to anticipate, prepare for, respond to, and adapt to disruptions to ensure
+      continued operations and minimize negative impacts.
+    quality: 3.0
+    judge_note: Captures the basic distinction between risk management as a process
+      and resilience as a capability, but lacks depth on enablers, complementary nature,
+      overlap, and the key insight that resilience addresses disruptions that occur
+      despite risk management efforts.
+    type: WHAT
+    answer_seconds: 118.44
+    ts_start: 1786030237.005
+    ts_end: 1786030355.444
+  Q09:
+    answer: Demand forecast updating amplifies order variability because upstream
+      managers treat orders from downstream players as signals of future demand and
+      readjust their forecasts accordingly. When these adjustments are based on incomplete
+      or distorted signals, it leads to amplified order fluctuations. Additionally,
+      using techniques like exponential smoothing to update both forecasts and safety
+      stocks can result in order quantity fluctuations that are much greater than
+      the original demand data.
+    quality: 3.0
+    judge_note: 'Captures the basic idea of treating downstream orders as demand signals
+      and forecast updating causing amplification, but misses key mechanisms: the
+      order-up-to logic formula, how inventory corrections (cycle stock, safety stock,
+      pipeline) compound the effect, the role of lead times, and the cascading ''forecasting
+      a forecast'' phenomenon across echelons.'
+    type: WHY
+    answer_seconds: 169.49
+    ts_start: 1786030357.794
+    ts_end: 1786030527.285
+  Q10:
+    answer: Order batching contributes to the bullwhip effect by increasing variability
+      in order quantities and timing, which makes it more difficult for suppliers
+      to accurately forecast demand. This process creates larger and more infrequent
+      order fluctuations that propagate upstream in the supply chain. Consequently,
+      this can lead to increased production volatility and disrupt the smooth flow
+      of goods.
+    quality: 3.0
+    judge_note: Captures the basic mechanism of batching creating larger, infrequent
+      orders that increase upstream variability, but misses key details like the causes
+      of batching (fixed costs, MOQs, periodic review), synchronized ordering cycles
+      amplifying peaks, and mitigation strategies.
+    type: WHY
+    answer_seconds: 128.08
+    ts_start: 1786030530.299
+    ts_end: 1786030658.384
+  Q11:
+    answer: Information sharing reduces the bullwhip effect by improving coordination
+      and reducing uncertainty. Additionally, it mitigates the effect by reducing
+      forecast inaccuracies and decreasing information asymmetry.
+    quality: 2.0
+    judge_note: The candidate answer is vague and superficial, mentioning correct
+      high-level concepts (uncertainty, forecast inaccuracies, information asymmetry)
+      but lacking any explanation of the mechanisms, specific examples like POS data
+      sharing, CPFR, or VMI, or why distorted orders cause upstream amplification
+      in the first place.
+    type: WHY
+    answer_seconds: 130.43
+    ts_start: 1786030663.648
+    ts_end: 1786030794.074
+  Q12:
+    answer: Rationing and shortage gaming distort demand signals because rationing
+      encourages customers to engage in strategic behaviors, such as overordering
+      or hoarding, to secure more products than they actually need during shortages.
+      This manipulation occurs when customers exaggerate their order quantities, a
+      behavior often driven by a lack of information regarding the manufacturer's
+      supply situation or generous return policies that allow retailers to cancel
+      orders without penalty.
+    quality: 3.0
+    judge_note: Captures the core mechanism of overordering but misses the supplier's
+      misinterpretation leading to capacity expansion, the artificial collapse when
+      availability improves, and mitigation strategies like allocation based on historical
+      sales.
+    type: WHY
+    answer_seconds: 169.97
+    ts_start: 1786030797.0
+    ts_end: 1786030966.973
+  Q13:
+    answer: Organizational barriers are internal obstacles—such as lack of communication,
+      conflicting priorities, or structural issues—that prevent effective coordination
+      and inventory control across different divisions. These barriers inhibit coordinated
+      inventory control through differences in objectives and performance metrics,
+      disagreements on inventory ownership, and an unwillingness to commit resources.
+      This results in inefficiencies, duplication of efforts, and misalignment of
+      goals, which ultimately impact overall operational effectiveness and performance.
+    quality: 3.0
+    judge_note: The candidate identifies key concepts like conflicting priorities,
+      lack of communication, and misaligned metrics, but lacks the specific detail
+      about functional silos (purchasing, sales, production, logistics, finance) optimizing
+      local metrics, the mechanisms creating excess stocks or shortages, and remedies
+      like S&OP/IBP that the reference covers.
+    type: WHY
+    answer_seconds: 205.2
+    ts_start: 1786030972.087
+    ts_end: 1786031177.287
+  Q14:
+    answer: Buyback contracts induce a retailer to order the supply-chain-optimal
+      quantity by reducing the retailer's risk of overstocking and the financial burden
+      of unsold inventory. The supplier agrees to repurchase unsold units at a predetermined
+      buyback price, which partially transfers the risk of holding excess inventory
+      from the retailer to the manufacturer. This incentive encourages the retailer
+      to increase their order quantity to align with the optimal outcomes for the
+      overall supply chain.
+    quality: 3.0
+    judge_note: Captures the basic intuition (risk transfer, higher orders) but lacks
+      the critical fractile analysis, the specific coordination mechanism showing
+      how w and b are chosen to equate retailer and system fractiles, and any discussion
+      of profit division or practical complications.
+    type: WHY
+    answer_seconds: 167.93
+    ts_start: 1786031180.201
+    ts_end: 1786031348.13
+  Q15:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information about
+      ripple effects in supply chains.
+    type: WHY
+    answer_seconds: 155.42
+    ts_start: 1786031352.607
+    ts_end: 1786031508.025
+  Q16:
+    answer: The claim is not well-established for aggregate industry-level data; Cachon
+      et al. (2007) found that retail and most manufacturing industries generally
+      do not exhibit the effect in such data. This may be because industry aggregation
+      attenuates uncertainty bullwhips more than seasonal ones, which can lead to
+      results of zero bullwhip.
+    quality: 4.0
+    judge_note: Correctly identifies Cachon et al. (2007) and the finding that retail
+      and most manufacturing don't show bullwhip, and mentions aggregation masking
+      effects, but misses the nuance about wholesale industries where bullwhip was
+      found, seasonality sensitivity, and the broader methodological caveats.
+    type: HOW-SURE
+    answer_seconds: 171.38
+    ts_start: 1786031509.673
+    ts_end: 1786031681.056
+  Q17:
+    answer: Evidence that information sharing mitigates the bullwhip effect is strong,
+      as it is widely recognized as a key strategy and critical practice for improving
+      coordination and reducing uncertainty. Studies have shown that it can significantly
+      influence the bullwhip effect by reducing forecast inaccuracies. Additionally,
+      effective information sharing mechanisms are described as a strong relationship
+      in mitigating this phenomenon.
+    quality: 2.0
+    judge_note: The candidate answer makes vague, unsupported claims without addressing
+      the nuanced evidence base (analytical models, simulations, controlled experiments,
+      field studies), fails to mention limitations or conditions under which information
+      sharing works, and provides no substantive detail about what the evidence actually
+      shows.
+    type: HOW-SURE
+    answer_seconds: 155.21
+    ts_start: 1786031683.847
+    ts_end: 1786031839.061
+  Q18:
+    answer: The claim is not entirely settled. While environmentally sustainable supply
+      chain management practices can contribute to improved firm performance by reducing
+      costs and enhancing efficiency, the "Supply Chain Position Paradox" indicates
+      that these initiatives may not always result in better outcomes due to high
+      costs and trade-offs. Additionally, research by Um and Kim (2019) suggests that
+      not all collaborations lead to good performance, particularly in the context
+      of sustainability.
+    quality: 3.0
+    judge_note: The candidate correctly identifies that the claim is not settled and
+      mentions cost trade-offs and collaboration limitations, but misses the nuanced
+      breakdown of performance dimensions, meta-analytic evidence, methodological
+      concerns (reverse causality, common-method bias), moderating factors, and the
+      distinction between environmental/operational vs. financial outcomes that the
+      reference emphasizes.
+    type: HOW-SURE
+    answer_seconds: 167.05
+    ts_start: 1786031841.798
+    ts_end: 1786032008.851
+  Q19:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information about
+      VMI and demand distortion.
+    type: HOW-SURE
+    answer_seconds: 280.65
+    ts_start: 1786032013.168
+    ts_end: 1786032293.818
+  Q20:
+    answer: Quantitative models and approaches are used to improve the accuracy and
+      effectiveness of supply chain planning under uncertainty. However, there is
+      a recognized "Risk of Model Inapplicability" when these models do not accurately
+      represent real-world conditions. Furthermore, analytical models can be limited
+      by restrictive assumptions that hinder their ability to model highly complex
+      or dynamic scenarios.
+    quality: 3.0
+    judge_note: The candidate correctly identifies model limitations and the risk
+      of inapplicability, but lacks the depth of the reference—missing discussion
+      of specific methods (stochastic programming, simulation, etc.), validation approaches,
+      the trade-off between realism and solvability, and the nuanced conclusion about
+      purpose-specific adequacy.
+    type: HOW-SURE
+    answer_seconds: 205.4
+    ts_start: 1786032297.116
+    ts_end: 1786032502.516
+  Q21:
+    answer: It makes sense for a manufacturer to collaborate with distributors to
+      enhance efficiency, reduce costs, mitigate risks, and improve overall resilience.
+      Such collaboration can help reduce uncertainty and the bullwhip effect, which
+      otherwise creates challenges in managing inventory and production planning.
+      Additionally, these efforts foster improved performance, trust, sustainability,
+      and better coordination through the sharing of resources and knowledge.
+    quality: 3.0
+    judge_note: Mentions bullwhip effect, inventory, production planning, and coordination,
+      but lacks the specific mechanisms (VMI, joint forecasting, shared POS data)
+      and detailed improvement areas (forecast accuracy, logistics, promotions, launches)
+      that make the reference answer complete.
+    type: EXPLORATORY
+    answer_seconds: 174.14
+    ts_start: 1786032505.371
+    ts_end: 1786032679.507
+  Q22:
+    answer: These swings may be caused by the bullwhip effect, which creates production
+      fluctuations, or factors such as demand patterns, cost structures, operational
+      policies, capacity constraints, and inventory management practices. To address
+      this, the firm can implement production smoothing strategies, such as level
+      production or just-in-time manufacturing, to maintain stable output levels.
+      Additionally, effective inventory management can help mitigate these fluctuations
+      by maintaining adequate stock levels to buffer against demand changes.
+    quality: 2.0
+    judge_note: Mentions bullwhip effect but lacks depth on diagnosis, specific causes,
+      or actionable remedies; recommendations are vague and miss key solutions like
+      demand visibility, order batching reduction, lead time compression, and coordinated
+      forecasting.
+    type: EXPLORATORY
+    answer_seconds: 172.2
+    ts_start: 1786032682.258
+    ts_end: 1786032854.453
+  Q23:
+    answer: A company should balance the cost of holding inventory against the cost
+      of fluctuating production levels to achieve optimal performance. Additionally,
+      firms must weigh the financial burden of holding costs associated with overstocking
+      against the risks of understocking, such as stockouts, disrupted operations,
+      and poor customer service.
+    quality: 2.0
+    judge_note: 'The candidate touches on holding costs vs. stockout risks but misses
+      nearly all key trade-offs: inventory roles, centralized vs. decentralized positioning,
+      postponement/push-pull, transport effects, risk/resilience factors, and total-system
+      optimization.'
+    type: EXPLORATORY
+    answer_seconds: 161.92
+    ts_start: 1786032859.384
+    ts_end: 1786033021.303
+  Q24:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no answer, completely failing
+      to address the question.
+    type: EXPLORATORY
+    answer_seconds: 182.76
+    ts_start: 1786033023.719
+    ts_end: 1786033206.481
+  Q25:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admitted ignorance and provided no relevant information,
+      while the reference contains a comprehensive, detailed answer.
+    type: EXPLORATORY
+    answer_seconds: 278.66
+    ts_start: 1786033208.233
+    ts_end: 1786033486.891
+  Q26:
+    answer: Inventory is held to meet anticipated future demand, fulfill customer
+      orders promptly, and support ongoing production processes and operations. It
+      serves as a buffer against fluctuations in supply and demand to prevent stockouts,
+      manage supply chain disruptions, and ensure continuous operations. Additionally,
+      inventory may be maintained for strategic purposes, such as hedging against
+      future price increases, mitigating risks associated with market volatility,
+      or taking advantage of bulk purchasing opportunities.
+    quality: 3.0
+    judge_note: Covers buffering and cycle stock (bulk purchasing) but misses the
+      key concept of decoupling successive supply chain stages, omits smoothing/postponement,
+      and lacks the structural explanation of why inventory reconciles supply-demand
+      mismatches across echelons.
+    type: WHAT
+    answer_seconds: 169.27
+    ts_start: 1786033489.628
+    ts_end: 1786033658.895
+  Q27:
+    answer: Inventory is held for the purpose of resale, production, or use in operations.
+      Its roles include meeting customer demand, supporting ongoing production processes,
+      and maintaining operational efficiency. Additionally, it serves as a buffer
+      against supply and demand fluctuations, helps balance holding costs against
+      stockout risks, and enables companies to take advantage of bulk purchasing opportunities.
+    quality: 2.0
+    judge_note: The candidate touches on a few concepts (buffer stock, cycle stock
+      via bulk purchasing) but misses most key inventory types—decoupling stock, pipeline/in-transit
+      stock, anticipation stock, and postponement—and lacks the structured, function-by-function
+      analysis with specific roles that the reference requires.
+    type: WHAT
+    answer_seconds: 191.15
+    ts_start: 1786033661.63
+    ts_end: 1786033852.783
+  Q28:
+    answer: Order batching is used to achieve economies of scale and minimize costs
+      associated with frequent ordering, setups, and transportation. The trade-off
+      involves balancing these cost savings against higher inventory holding costs
+      caused by the need to maintain larger quantities of stock between orders. Additionally,
+      this practice can increase demand variability and contribute to the bullwhip
+      effect.
+    quality: 4.0
+    judge_note: Correctly identifies the core trade-off including economies of scale
+      vs. inventory holding costs and mentions bullwhip effect/demand variability,
+      but doesn't fully articulate that the primary trade-off mechanism is ordering/handling
+      economies versus induced order variability propagating upstream.
+    type: WHY
+    answer_seconds: 154.86
+    ts_start: 1786033855.696
+    ts_end: 1786034010.554
+  Q29:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no answer, completely failing
+      to address the question.
+    type: WHY
+    answer_seconds: 164.63
+    ts_start: 1786034013.776
+    ts_end: 1786034178.41
+  Q30:
+    answer: To determine if the bullwhip effect is the cause rather than genuine demand
+      variability, you can perform a demand volatility comparison. This involves analyzing
+      demand variability at different levels of the supply chain to identify the presence
+      and intensity of the effect. The bullwhip effect is specifically characterized
+      by the amplification of demand variability as it moves up the supply chain from
+      retailers to manufacturers or suppliers.
+    quality: 3.0
+    judge_note: Captures the core idea of comparing variability across echelons but
+      omits the key diagnostic metric (bullwhip ratio Var(orders)/Var(demand)), Lee's
+      four causes, and the important caveat about data aggregation sensitivity.
+    type: HOW-SURE
+    answer_seconds: 125.84
+    ts_start: 1786034180.01
+    ts_end: 1786034305.85
+  Q31:
+    answer: You can determine if your organization is suffering from the bullwhip
+      effect by using metrics such as the amplification ratio, which compares the
+      coefficient of variation of production plans to that of consumer demand. It
+      can also be measured as a percentage of demand variance or via the bullwhip
+      ratio. Additionally, quantification can be achieved through bullwhip estimates
+      derived as linear combinations of forecast-error variance estimates.
+    quality: 2.0
+    judge_note: The candidate mentions the bullwhip ratio concept but misses the key
+      insight about the aggregation-level debate, provides no context on the scholarly
+      controversy, and gives only generic metric descriptions without actionable diagnostic
+      guidance for the organization's specific situation.
+    type: HOW-SURE
+    answer_seconds: 170.45
+    ts_start: 1786034308.667
+    ts_end: 1786034479.119
+  Q32:
+    answer: You should coordinate with demand and production planning across the internal
+      supply chain. Demand volatility is a critical factor in the bullwhip effect,
+      and matching demand with supply through supply chain planning is essential to
+      avoid shortages or excess inventory. Furthermore, effective supply chain coordination
+      is particularly important for managing challenges like the bullwhip effect.
+    quality: 3.0
+    judge_note: Correctly recommends coordination and mentions the bullwhip effect,
+      but lacks the nuance about why pure cost minimization is problematic (local
+      optimization, partial information), doesn't explain that cost discipline still
+      matters within a coordinated plan, and omits the mechanisms (forecast updating,
+      batching) that coordination addresses.
+    type: EXPLORATORY
+    answer_seconds: 169.9
+    ts_start: 1786034481.998
+    ts_end: 1786034651.894
+  Q33:
+    answer: Information sharing is generally beneficial as it improves coordination,
+      reduces uncertainty, enhances decision-making, and helps mitigate the bullwhip
+      effect. However, it carries a confidentiality risk where sharing demand forecasts
+      may expose sensitive information to competitors. Conversely, failing to share
+      information can lead to "Information Sharing Risk," resulting in inefficiencies,
+      miscommunication, and potential disruptions.
+    quality: 3.0
+    judge_note: Captures the core benefit (bullwhip reduction, coordination) and acknowledges
+      confidentiality risk, but misses the key nuance about opportunistic behavior
+      (partners sending biased forecasts), doesn't address the semi-custom/niche context,
+      and lacks the conditional recommendation framework that makes the reference
+      answer actionable.
+    type: EXPLORATORY
+    answer_seconds: 185.99
+    ts_start: 1786034654.945
+    ts_end: 1786034840.931

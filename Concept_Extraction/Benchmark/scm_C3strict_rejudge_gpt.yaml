@@ -1,0 +1,164 @@
+model: gpt-5.1
+condition: C3_strict
+queries:
+  Q01:
+    quality: 4.0
+    reason: Accurate definition and consequences; misses nuance about reacting to
+      orders vs. consumption and the precise variance-based measure description
+  Q02:
+    quality: 4.0
+    reason: Covers all main classic causes and adds informational/behavioral factors,
+      but is less specific and misses some nuance from the reference.
+  Q03:
+    quality: 4.0
+    reason: Captures the core definition and several key elements (anticipation, response,
+      adaptation, redundancy, flexibility, visibility, collaboration) but misses important
+      temporal phases, distinctions among robustness/recovery/adaptability, and example
+      metrics mentioned in the reference.
+  Q04:
+    quality: 4.0
+    reason: Accurately defines SSCM and covers triple bottom line and key practices,
+      but omits important scope aspects like life-cycle perspective, reverse logistics,
+      and distinction from purely green SCM.
+  Q05:
+    quality: 4.0
+    reason: Lists most key contract types (buyback, revenue-sharing, quantity-flexibility,
+      sales-rebate, wholesale/price-based) but omits several important forms from
+      the reference (e.g., capacity-reservation/option, service-level/performance-based,
+      markdown money, relational contracts) and doesn’t distinguish coordination quality
+      or risk allocation.
+  Q06:
+    quality: 3.0
+    reason: Captures the basic idea and when it’s used under demand uncertainty, but
+      omits key details like generic/semi-finished inventory, risk pooling, multiple
+      forms of postponement, and the distinction from simply delaying work.
+  Q07:
+    quality: 3.0
+    reason: Covers some key metrics (lead time, inventory turnover, service and quality
+      measures) but misses several important categories and examples from the reference,
+      including detailed financial, resilience, sustainability, and balanced scorecard
+      dimensions.
+  Q08:
+    quality: 4.0
+    reason: Captures the core conceptual difference accurately but omits tools, enablers,
+      and the complementary relationship emphasized in the reference.
+  Q09:
+    quality: 3.0
+    reason: Captures signal processing and forecast updating idea but omits key mechanics
+      (order-up-to / inventory position effects, lead times, multi-period stock adjustments,
+      and propagation across echelons).
+  Q10:
+    quality: 4.0
+    reason: Explains that batching creates larger, less frequent, more variable orders
+      upstream, but omits detailed drivers (costs, MOQs, synchronized cycles) and
+      mitigation levers given in the reference.
+  Q11:
+    quality: 3.0
+    reason: Captures the high-level idea of reducing uncertainty and improving coordination,
+      but misses key mechanisms (direct access to downstream data, reduced repeated
+      forecast updating, synchronization of decisions, and limits of information sharing).
+  Q12:
+    quality: 4.0
+    reason: Explains overordering and strategic behavior correctly but omits the downstream
+      effects on supplier decisions and the boom-bust demand pattern described in
+      the reference.
+  Q13:
+    quality: 3.0
+    reason: Captures misalignment and poor coordination but misses key supply-chain-specific
+      details like siloed functional objectives, impact on total inventory/stockouts,
+      data/system issues, and incentive misalignment described in the reference.
+  Q14:
+    quality: 3.0
+    reason: Captures the basic risk-sharing intuition but omits the critical-fractile
+      mechanics and how specific w and b choices align the retailer’s decision with
+      the system optimum.
+  Q15:
+    quality: 1.0
+    reason: Candidate wrongly claims lack of information and does not address why
+      disruptions propagate, contradicting the complete reference answer.
+  Q16:
+    quality: 4.0
+    reason: Captures the main conclusion and cites Cachon et al. correctly, but omits
+      key nuances about wholesale industries, sensitivity to deseasonalizing, and
+      conditional/partial nature of the evidence.
+  Q17:
+    quality: 3.0
+    reason: Captures that evidence is strong but omits key nuances about conditions,
+      limitations, differing types of evidence, and non-automatic causality highlighted
+      in the reference.
+  Q18:
+    quality: 2.0
+    reason: Touches the uncertainty of the claim but omits key nuances about different
+      performance dimensions, heterogeneous practices, meta-analytic evidence, methodological
+      limitations, and conditions under which benefits emerge.
+  Q19:
+    quality: 1.0
+    reason: Incorrectly claims insufficient information despite the reference giving
+      a clear, nuanced assessment of confidence in VMI’s effects on demand distortion
+  Q20:
+    quality: 3.0
+    reason: Captures that models are useful but limited and may not match real-world
+      conditions, but omits key points about conditional confidence, validation, model
+      risk, and the breadth of methods and uncertainties discussed in the reference.
+  Q21:
+    quality: 3.0
+    reason: Captures some benefits like bullwhip reduction, efficiency, and coordination
+      but misses key specifics (data/visibility, joint forecasting, promotions, logistics,
+      inventory positioning) and concrete business areas improved.
+  Q22:
+    quality: 2.0
+    reason: Mentions bullwhip but misses key diagnostic steps, specific causes (order
+      batching, promotions, rationing, etc.), and emphasizes production smoothing
+      rather than stabilizing replenishment and information/coordination fixes
+  Q23:
+    quality: 2.0
+    reason: Touches only the generic cost vs. stockout trade-off and misses key elements
+      like location decisions, risk pooling, echelon positioning, postponement, transport/production
+      effects, and system-wide optimization.
+  Q24:
+    quality: 1.0
+    reason: Answer incorrectly claims lack of information and provides no response
+      to the question, contradicting the detailed reference
+  Q25:
+    quality: 1.0
+    reason: Answer incorrectly claims lack of information and does not address any
+      of the levers or evidence discussed in the reference.
+  Q26:
+    quality: 4.0
+    reason: Captures buffering and bulk/scale economies and mentions supporting operations,
+      but misses explicit decoupling, cycle stock, and smoothing/postponement terminology
+      emphasized in the reference.
+  Q27:
+    quality: 2.0
+    reason: Mentions buffer and economies of scale but misses key distinct inventory
+      functions like decoupling, pipeline, anticipation, and postponement
+  Q28:
+    quality: 4.0
+    reason: Captures economies-of-scale vs. increased inventory and variability/bullwhip,
+      but emphasizes holding cost rather than explicitly framing the main trade-off
+      as cost vs. order variability as in the reference.
+  Q29:
+    quality: 1.0
+    reason: Answer incorrectly claims lack of information and does not address buffers
+      for raw materials vs finished goods at all
+  Q30:
+    quality: 3.0
+    reason: Captures the idea of amplification upstream but omits key diagnostics
+      like the variance ratio, use of POS vs orders, conditions on data quality, and
+      Lee’s four causes, so the answer is only partially complete.
+  Q31:
+    quality: 3.0
+    reason: Captures that you should quantify amplification via a bullwhip/variance
+      ratio, but omits the crucial points about comparing orders to actual consumption
+      at each echelon, looking for amplification upstream, and the aggregation-level
+      issue that explains the conflicting claims.
+  Q32:
+    quality: 5.0
+    reason: Correctly identifies coordination as the preferred approach and ties it
+      to demand volatility and the bullwhip effect, matching the key point of the
+      reference despite being briefer.
+  Q33:
+    quality: 3.0
+    reason: Captures general benefits and some risks of information sharing but misses
+      key nuances like opportunistic behavior, conditional safeguards, and the specific
+      relevance to a semi-custom niche/assemble-to-order context.

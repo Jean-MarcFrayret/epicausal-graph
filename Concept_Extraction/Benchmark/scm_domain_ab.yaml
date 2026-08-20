@@ -1,0 +1,504 @@
+C1:
+  Q01:
+    cl_buggy: 4.0
+    cl_correct: 3.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q02:
+    cl_buggy: 4.0
+    cl_correct: 3.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q03:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q04:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q05:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q06:
+    cl_buggy: 2.0
+    cl_correct: 2.0
+    gpt_buggy: 3.0
+    gpt_correct: 2.0
+  Q07:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q08:
+    cl_buggy: 3.0
+    cl_correct: 2.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q09:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 4.0
+    gpt_correct: 3.0
+  Q10:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q11:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q12:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q13:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q14:
+    cl_buggy: 2.0
+    cl_correct: 2.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q15:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q16:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q17:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q18:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q19:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 2.0
+    gpt_correct: 2.0
+  Q20:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q21:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q22:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 4.0
+  Q23:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q24:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q25:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+C2:
+  Q01:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q02:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q03:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q04:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q05:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q06:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q07:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q08:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q09:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q10:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q11:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q12:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q13:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q14:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q15:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q16:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q17:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q18:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q19:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q20:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q21:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q22:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q23:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q24:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+  Q25:
+    cl_buggy: 1.0
+    cl_correct: 1.0
+    gpt_buggy: 1.0
+    gpt_correct: 1.0
+C3:
+  Q01:
+    cl_buggy: 5.0
+    cl_correct: 5.0
+    gpt_buggy: 4.0
+    gpt_correct: 5.0
+  Q02:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q03:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q04:
+    cl_buggy: 5.0
+    cl_correct: 4.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q05:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q06:
+    cl_buggy: 5.0
+    cl_correct: 5.0
+    gpt_buggy: 4.0
+    gpt_correct: 5.0
+  Q07:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q08:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 5.0
+    gpt_correct: 5.0
+  Q09:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q10:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q11:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q12:
+    cl_buggy: 5.0
+    cl_correct: 5.0
+    gpt_buggy: 5.0
+    gpt_correct: 5.0
+  Q13:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 4.0
+    gpt_correct: 3.0
+  Q14:
+    cl_buggy: 4.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 4.0
+  Q15:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q16:
+    cl_buggy: 5.0
+    cl_correct: 4.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q17:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q18:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q19:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q20:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q21:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q22:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 2.0
+  Q23:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q24:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q25:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+C8d:
+  Q01:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q02:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q03:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 2.0
+    gpt_correct: 3.0
+  Q04:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q05:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 2.0
+  Q06:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q07:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q08:
+    cl_buggy: 3.0
+    cl_correct: 4.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q09:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 4.0
+  Q10:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q11:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q12:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q13:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q14:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q15:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q16:
+    cl_buggy: 4.0
+    cl_correct: 4.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q17:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q18:
+    cl_buggy: 4.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 2.0
+  Q19:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 2.0
+  Q20:
+    cl_buggy: 4.0
+    cl_correct: 3.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q21:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 4.0
+    gpt_correct: 4.0
+  Q22:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q23:
+    cl_buggy: 2.0
+    cl_correct: 2.0
+    gpt_buggy: 3.0
+    gpt_correct: 2.0
+  Q24:
+    cl_buggy: 3.0
+    cl_correct: 3.0
+    gpt_buggy: 3.0
+    gpt_correct: 3.0
+  Q25:
+    cl_buggy: 2.0
+    cl_correct: 2.0
+    gpt_buggy: 2.0
+    gpt_correct: 2.0

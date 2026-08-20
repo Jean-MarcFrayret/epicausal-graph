@@ -1,0 +1,2946 @@
+generated_at: '2026-06-06T11:04:03'
+model: claude-opus-4-5
+runs_searched:
+- Run_004
+- Run_007
+- Run_008
+- Run_009
+- Run_010
+summary:
+  total_ku_validated: 146
+  flagged_count: 138
+  flagged:
+  - query: Q01
+    ku_id: OKU-0024
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about episodic memory in AI agents, but
+      the KU defines Complementary Learning Systems Theory, which is a broader neuroscience
+      framework about brain memory architecture involving hippocampus-neocortex interaction.
+      While CLS theory relates to how episodic memories are processed, it is not itself
+      a definition of episodic memory.
+    ku_label: Complementary Learning Systems Theory
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 6
+  - query: Q01
+    ku_id: OKU-0158
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about episodic memory in AI agents, but the KU defines
+      'Token Overhead' which is a system efficiency metric for evaluating memory modules.
+      These are completely different concepts - one is a type of memory, the other
+      is a performance measurement.
+    ku_label: Token Overhead
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 29
+  - query: Q01
+    ku_id: OKU-0170
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about episodic memory in AI agents, but the KU defines
+      'Static Memory Evaluation' which is a benchmark category for testing long-term
+      retention. While the source text mentions 'EpisodicGen' as one benchmark within
+      this category, the KU itself does not define or explain what episodic memory
+      is - it describes a different concept entirely (a benchmark classification scheme).
+    ku_label: Static Memory Evaluation
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 31
+  - query: Q01
+    ku_id: OKU-0178
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about episodic memory in AI agents, but the KU defines
+      LongBench v2, which is a benchmark for evaluating long-context reasoning. While
+      the source text is from a survey on AI memory and mentions episodic-related
+      benchmarks like EpisodicGen, the specific KU about LongBench v2 does not define
+      or explain what episodic memory is.
+    ku_label: LongBench v2
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 31
+  - query: Q01
+    ku_id: OKU-0255
+    verdict: invalid
+    confidence: medium
+    reasoning: The KU describes 'Episodic Buffer' as a component of working memory,
+      which is a different concept from 'episodic memory.' The query asks about episodic
+      memory (long-term memory for personal experiences), not the episodic buffer
+      (a working memory component). Additionally, without source text available, the
+      KU's validity cannot be verified against the original paper.
+    ku_label: Episodic Buffer
+    source_used: Survey_of_Memory_SSR仁, Introduction, page 42
+  - query: Q02
+    ku_id: OKU-0017
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about semantic memory and its distinction from episodic
+      memory (types of long-term memory in cognitive psychology), but the KU discusses
+      'Separation of Index from Content' which is an architectural pattern for AI
+      systems. The source text mentions this as one of three architectural patterns
+      derived from cognitive models, but does not define or discuss semantic or episodic
+      memory.
+    ku_label: Separation of Index from Content
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 4
+  - query: Q02
+    ku_id: OKU-0018
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about semantic memory and its difference from episodic
+      memory, which are specific memory types. The KU discusses 'phasic consolidation,'
+      an architectural pattern derived from cognitive models, which is unrelated to
+      the semantic vs. episodic memory distinction. The source text confirms phasic
+      consolidation is about memory stabilization processes, not memory type classification.
+    ku_label: Phasic Consolidation
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 4
+  - query: Q02
+    ku_id: OKU-0024
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about semantic memory and its difference
+      from episodic memory, but the KU is about Complementary Learning Systems Theory,
+      which describes hippocampus-neocortex interactions. While the source text mentions
+      'episodes' and 'general knowledge' in passing, it does not define semantic memory
+      or explicitly contrast it with episodic memory as the query requests.
+    ku_label: Complementary Learning Systems Theory
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 6
+  - query: Q02
+    ku_id: OKU-0107
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about semantic memory and episodic memory (types of
+      human/cognitive memory systems), but the KU describes 'Latent Representation'
+      which is a communication paradigm for multi-agent AI systems. These are completely
+      different concepts with no relationship to the query.
+    ku_label: Latent Representation
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 23
+  - query: Q02
+    ku_id: OKU-0146
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about semantic memory and its distinction from episodic
+      memory, which are specific memory system types. The KU describes 'Advanced Cognitive
+      Capability' which is an evaluation framework for AI agents covering generalization,
+      temporal perception, and personalization - completely unrelated concepts that
+      do not address the semantic vs. episodic memory distinction.
+    ku_label: Advanced Cognitive Capability
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 28
+  - query: Q02
+    ku_id: OKU-0158
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about semantic memory vs episodic memory (types of memory
+      in cognitive/AI systems), but the KU defines 'Token Overhead' which is a system
+      efficiency metric for evaluating memory modules. These are completely different
+      concepts - one is about memory types, the other is about computational cost
+      measurement.
+    ku_label: Token Overhead
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 29
+  - query: Q02
+    ku_id: OKU-0171
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about semantic memory and episodic memory as cognitive/psychological
+      concepts and their differences. The KU defines 'Dynamic Memory Evaluation' which
+      is a benchmark category for testing LLM memory systems - this is an entirely
+      different domain and does not address the query about human/cognitive memory
+      types at all.
+    ku_label: Dynamic Memory Evaluation
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 31
+  - query: Q02
+    ku_id: OKU-0178
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about semantic memory and episodic memory (cognitive/psychological
+      concepts), while the KU describes LongBench v2, which is a benchmark for evaluating
+      LLM reasoning on long-context data. These are entirely different topics with
+      no conceptual overlap.
+    ku_label: LongBench v2
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 31
+  - query: Q02
+    ku_id: OKU-0260
+    verdict: invalid
+    confidence: high
+    reasoning: The source text is merely a bibliography reference list, not actual
+      content defining episodic memory or comparing it to semantic memory. The KU's
+      definition ('poses risks requiring study and mitigation') comes from a paper
+      title in the references, not substantive content explaining what episodic memory
+      is or how it differs from semantic memory.
+    ku_label: Episodic Memory in AI Agents
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 43
+  - query: Q03
+    ku_id: OKU-0019
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about procedural memory in LLM-based agents,
+      but the KU defines 'Structured Workspace Coordination' which is an architectural
+      pattern derived from cognitive models. The source text mentions this as one
+      of three architectural patterns but provides no information about procedural
+      memory, which is a distinct concept relating to how agents store and execute
+      learned skills or procedures.
+    ku_label: Structured Workspace Coordination
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 4
+  - query: Q03
+    ku_id: OKU-0025
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about procedural memory in LLM-based agents,
+      but the source text discusses Complementary Learning Systems Theory from neuroscience
+      (hippocampus and neocortex interaction for episodic memory), with no mention
+      of procedural memory or LLM-based agents.
+    ku_label: Index and content separation pattern
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 6
+  - query: Q03
+    ku_id: OKU-0039
+    verdict: invalid
+    confidence: high
+    reasoning: The source text discusses the distinction between memory and context,
+      and memory and experience in LLM-based agents, but does not mention procedural
+      memory or the 4W Memory Taxonomy at all. The KU's definition about the 'What'
+      dimension and procedural skills is not supported by this source text.
+    ku_label: What (Type Dimension)
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 8
+  - query: Q03
+    ku_id: OKU-0051
+    verdict: invalid
+    confidence: high
+    reasoning: The source text discusses session memory, working memory, and persistent
+      memory concepts, but does not contain any mention of procedural memory or its
+      definition involving executable knowledge, skills, action workflows, or tool
+      utilization. The KU's definition is not supported by this source text.
+    ku_label: Procedural Memory
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 11
+  - query: Q03
+    ku_id: OKU-0081
+    verdict: invalid
+    confidence: high
+    reasoning: The source text discusses various memory architectures (OS-inspired,
+      cognitive evolution, graph-based) but contains no mention of procedural memory,
+      action plans, learned behaviors, or tool-calling sequences. The KU's definition
+      is not supported by this source text.
+    ku_label: Procedural Memory
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 17
+  - query: Q03
+    ku_id: OKU-0155
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about procedural memory in LLM-based agents, but the
+      KU defines 'Personalization' as an evaluation methodology. The source text discusses
+      personalization assessment methods, not procedural memory, which is a completely
+      different concept referring to how agents store and execute learned procedures
+      or skills.
+    ku_label: Personalization
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 29
+  - query: Q03
+    ku_id: OKU-0182
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about 'procedural memory in LLM-based agents,' which
+      is a specific type of memory (knowledge of how to do things). The KU describes
+      HaluMem, which is a benchmark for evaluating hallucinations during memory operations,
+      not a definition or explanation of procedural memory.
+    ku_label: HaluMem
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 31
+  - query: Q03
+    ku_id: OKU-0220
+    verdict: invalid
+    confidence: '?'
+    reasoning: The query asks specifically about 'procedural memory' in LLM-based
+      agents, but the KU defines 'Open-world Simulation' as a type of application
+      that uses event-log and episodic memory. The source text describes Open-world
+      Simulation's memory requirements but does not define or explain what procedural
+      memory is.
+    ku_label: Open-world Simulation
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 34
+  - query: Q03
+    ku_id: OKU-0384
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about procedural memory in LLM-based agents,
+      but the KU defines 'Task Settings' (a column header in a table about continual
+      learning methods). The source text is a table cataloging parametric memory modification
+      methods and does not define or explain procedural memory. The KU addresses a
+      classification scheme for continual learning, not procedural memory.
+    ku_label: Task Settings (TS)
+    source_used: 2505.00675v3.pdf, SELF-PARAM, page 59
+  - query: Q04
+    ku_id: OKU-0016
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about 'working memory' in AI agent architectures,
+      but the KU defines 'Abstracted Experience' which is a different concept. While
+      the source text mentions the Working Memory Model as an inspiration for AI memory
+      design, the KU itself addresses the distinction between Memory and Experience,
+      not working memory.
+    ku_label: Abstracted Experience
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 4
+  - query: Q04
+    ku_id: OKU-0041
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about 'working memory' in AI agent architectures, but
+      the source text does not mention working memory at all. The KU describes a 'Which
+      (Modality Dimension)' classification taxonomy, which is completely unrelated
+      to the concept of working memory. The source text discusses memory vs. context
+      and memory vs. experience distinctions, not modality dimensions or working memory.
+    ku_label: Which (Modality Dimension)
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 8
+  - query: Q04
+    ku_id: OKU-0157
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about working memory in AI agent architectures, but
+      the KU defines 'Latency' which is a system efficiency metric for evaluating
+      memory modules. These are completely different concepts - one is a type of memory
+      architecture, the other is a performance measurement.
+    ku_label: Latency
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 29
+  - query: Q04
+    ku_id: OKU-0179
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about 'working memory in AI agent architectures,' but
+      the KU defines RULER, which is a benchmark for testing context limits. RULER
+      is an evaluation tool, not a definition or explanation of working memory itself.
+    ku_label: RULER
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 31
+  - query: Q04
+    ku_id: OKU-0181
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks for the definition of 'working memory' in AI agent architectures,
+      but the KU describes MemoryAgentBench, which is a benchmark for testing memory
+      systems, not a definition of working memory itself. The source text is a taxonomy
+      of benchmarks and does not define working memory.
+    ku_label: MemoryAgentBench
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 31
+  - query: Q04
+    ku_id: OKU-0214
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about 'working memory' in AI agent architectures, but
+      the KU defines 'Dialogue Assistants' which describes a type of application/system,
+      not the concept of working memory. The source text is a table of applications
+      and does not define or explain what working memory is in AI agent contexts.
+    ku_label: Dialogue Assistants
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 34
+  - query: Q04
+    ku_id: OKU-0215
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about 'working memory' in AI agent architectures, but
+      the KU describes 'Embodied Robotics' as an application category with its memory
+      requirements. The source text is a table of applications and their memory descriptions,
+      not a definition of working memory as a cognitive/architectural concept in AI
+      agents.
+    ku_label: Embodied Robotics
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 34
+  - query: Q04
+    ku_id: OKU-0232
+    verdict: invalid
+    confidence: high
+    reasoning: The source text discusses multi-agent memory systems for collaborative
+      workflows and open-world simulations, but contains no mention of 'Scientific
+      Discovery Memory' or scientific multi-agent systems storing hypotheses and tool
+      outputs. The KU's definition is not supported by this source text, and neither
+      the source text nor the KU addresses 'working memory' in AI agent architectures.
+    ku_label: Scientific Discovery Memory
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 37
+  - query: Q04
+    ku_id: OKU-0235
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about working memory in AI agent architectures, but
+      the KU describes an Experience Sharing Platform for cross-agent collaboration
+      and collective intelligence. The source text discusses experience sharing and
+      group-level memory, not working memory, which is a distinct concept referring
+      to temporary, active information storage during task execution.
+    ku_label: Experience Sharing Platform
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 38
+  - query: Q05
+    ku_id: OKU-0030
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about parametric memory, which the source
+      text defines as 'embedded within pre-trained model weights' under LLM memory.
+      The KU instead describes Agent memory, which is a different concept focused
+      on autonomous behavior workflows, not parametric memory.
+    ku_label: Agent Memory
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+  - query: Q05
+    ku_id: OKU-0054
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about parametric memory in LLMs, but the KU defines
+      'Social Memory' as modeling other agents for personalized interaction. The source
+      text actually defines parametric persistent memory as 'embedded within model
+      weights through pre-training or fine-tuning' for domain-specific tasks, which
+      is completely different from the social memory concept in the KU.
+    ku_label: Social Memory
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 11
+  - query: Q05
+    ku_id: OKU-0076
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about parametric memory in LLMs, but the source text
+      discusses multimodal memory representations (raw modality and Socratic paradigm)
+      for video understanding and embodied AI systems. There is no mention of parametric
+      memory or its definition in this passage.
+    ku_label: Paradigm Limitations
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 15
+  - query: Q05
+    ku_id: OKU-0123
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about parametric memory in LLMs, which refers to knowledge
+      encoded in model weights. The KU defines 'Retrieval Performance' as an evaluation
+      metric for memory retrieval systems, which is an entirely different concept
+      unrelated to parametric memory.
+    ku_label: Retrieval Performance
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 26
+  - query: Q06
+    ku_id: OKU-0003
+    verdict: questionable
+    confidence: high
+    reasoning: The query asks specifically about 'contextual memory' and its forms,
+      but the KU defines 'AI memory' in general terms. While the source text discusses
+      AI memory's role in enabling agents to retain historical information, it does
+      not specifically define 'contextual memory' as a distinct concept or enumerate
+      its forms.
+    ku_label: AI memory
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 2
+  - query: Q06
+    ku_id: OKU-0032
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about 'contextual memory' and its forms, but the KU
+      defines 'Knowledge' as static sedimentation. The source text does not discuss
+      'contextual memory' as a concept, nor does it define 'Knowledge' in the way
+      the KU states. The source text discusses AI memory, Agent memory, and LLM memory
+      distinctions, not contextual memory or the KU's definition of Knowledge.
+    ku_label: Knowledge
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+  - query: Q06
+    ku_id: OKU-0033
+    verdict: questionable
+    confidence: medium
+    reasoning: The query asks about 'contextual memory' and its forms, but the KU
+      defines 'Context' as an execution environment/buffer. While the source text
+      mentions 'context window' and 'runtime memory managed via the context window,'
+      it doesn't explicitly define 'contextual memory' as a distinct concept or enumerate
+      its forms. The KU addresses context but not specifically 'contextual memory'
+      as the query frames it.
+    ku_label: Context
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+  - query: Q07
+    ku_id: OKU-0008
+    verdict: invalid
+    confidence: high
+    reasoning: The source text provided does not contain any mention of the '4W Memory
+      Taxonomy' or its definition as a classification framework based on 'When, What,
+      How, and Which' dimensions. The excerpt discusses the core value of AI memory
+      and agentification but does not define or describe this specific taxonomy.
+    ku_label: 4W Memory Taxonomy
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 3
+  - query: Q07
+    ku_id: OKU-0250
+    verdict: invalid
+    confidence: high
+    reasoning: The source text does not mention the '4W Memory Taxonomy' or its definition
+      as 'When-What-How-Which' dimensions anywhere. The text discusses episodic memory,
+      collective memory, access control, and self-organization, but contains no reference
+      to this specific framework or its four dimensions.
+    ku_label: 4W Memory Taxonomy
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 41
+  - query: Q08
+    ku_id: OKU-0340
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about 'Anchor Node in a triple-layer knowledge architecture,'
+      but the source text is a bibliography/references section that contains no information
+      about anchor nodes or any knowledge architecture. The KU definition about 'AgentCF++'
+      as a memory-enhanced LLM agent is completely unrelated to the query and unsupported
+      by this source text.
+    ku_label: Agentcf++
+    source_used: 2602.05665v1.pdf, 1 Day Ago, page 24
+  - query: Q08
+    ku_id: OKU-0348
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about 'Anchor Node in a triple-layer knowledge
+      architecture,' but the source text discusses general graph foundations, knowledge
+      graphs, and graph definitions without any mention of 'Anchor Nodes' or a 'triple-layer
+      knowledge architecture.' The KU about graph embeddings is not present in the
+      provided source text and does not answer the query.
+    ku_label: Graph Embeddings
+    source_used: 2602.05665v1.pdf, PRELIMINARIES, page 26
+  - query: Q09
+    ku_id: OKU-0018
+    verdict: questionable
+    confidence: medium
+    reasoning: The source text mentions 'phasic consolidation' as one of three 'essential
+      architectural patterns' derived from cognitive models, but it does not define
+      what phasic consolidation actually is or explain memory consolidation in AI
+      agents. The query asks what memory consolidation is, but the source only lists
+      phasic consolidation as a concept without explaining it.
+    ku_label: Phasic Consolidation
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 4
+  - query: Q09
+    ku_id: OKU-0026
+    verdict: questionable
+    confidence: medium
+    reasoning: The source text describes biological memory consolidation (hippocampus-neocortex
+      interactions, sleep-based replay, gradual refinement) but does not explicitly
+      define 'multiphase consolidation pattern' as an AI architectural pattern. The
+      KU's definition appears to be an interpretation/extension of the biological
+      theory for AI contexts, but the source text does not directly support the specific
+      terminology or framing as an AI design pattern.
+    ku_label: Multiphase consolidation pattern
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 6
+  - query: Q09
+    ku_id: OKU-0047
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about 'memory consolidation' in AI agents, which is
+      a specific process of transferring or stabilizing memories. The KU defines 'Session
+      Memory' as a storage component, which is a type of memory structure, not the
+      consolidation process itself. The source text discusses session memory storage
+      but does not address memory consolidation.
+    ku_label: Session Memory
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 11
+  - query: Q09
+    ku_id: OKU-0050
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about 'memory consolidation' in AI agents, but the KU
+      defines 'Non-Parametric Persistent Memory' which is a type of storage mechanism,
+      not a consolidation process. The source text discusses persistent memory types
+      but does not address memory consolidation at all.
+    ku_label: Non-Parametric Persistent Memory
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 11
+  - query: Q09
+    ku_id: OKU-0084
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about memory consolidation, but the KU defines memory
+      storage formats (explicit vs implicit). The source text discusses storage types,
+      not consolidation processes. Memory consolidation is a distinct concept involving
+      how memories are processed, strengthened, or organized over time, which this
+      KU does not address.
+    ku_label: Memory Storage
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 18
+  - query: Q09
+    ku_id: OKU-0085
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about 'memory consolidation' but the KU defines 'Memory
+      Retrieval' - these are distinct memory operations. The source text discusses
+      retrieval mechanisms (vector-based, graph-based, hierarchical, multimodal) but
+      does not address memory consolidation, which typically refers to the process
+      of strengthening and stabilizing memories over time.
+    ku_label: Memory Retrieval
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 18
+  - query: Q09
+    ku_id: OKU-0092
+    verdict: questionable
+    confidence: high
+    reasoning: The KU describes a specific implementation (LightMem's consolidation
+      mechanism) rather than defining what memory consolidation is as a general concept
+      in AI agents. The query asks for a conceptual definition, but the KU provides
+      details of one particular system's approach to consolidation.
+    ku_label: Cognition-Inspired Sleep-Time Consolidation Mechanism
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 19
+  - query: Q09
+    ku_id: OKU-0213
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about 'memory consolidation' in AI agents, which is
+      a specific process of transforming or stabilizing memories. The KU defines 'Multi-agent'
+      as a paradigm for collaborative systems, which does not address what memory
+      consolidation is at all - these are entirely different concepts.
+    ku_label: Multi-agent
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 34
+  - query: Q09
+    ku_id: OKU-0270
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about 'memory consolidation in AI agents,' but the KU
+      defines Memorybank as a method for enhancing LLMs with long-term memory. The
+      source text only provides a bibliographic reference to Memorybank without any
+      discussion of memory consolidation specifically. Memory consolidation is a distinct
+      concept from simply having long-term memory.
+    ku_label: Memorybank
+    source_used: 2602.05665v1.pdf, 1 Day Ago, page 23
+  - query: Q09
+    ku_id: OKU-0276
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about 'memory consolidation in AI agents,' but the KU
+      defines 'proactive memory extraction,' which is a different concept. The source
+      text only shows a bibliography entry citing a paper about proactive memory extraction
+      - it provides no definition or explanation of memory consolidation.
+    ku_label: Proactive memory extraction
+    source_used: 2602.05665v1.pdf, 1 Day Ago, page 23
+  - query: Q10
+    ku_id: OKU-0030
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about retrieval-augmented generation (RAG)
+      and its limitations for agent memory, but the source text does not mention RAG
+      at all. The KU defines Agent Memory, which is only tangentially related to the
+      query's actual focus on RAG limitations.
+    ku_label: Agent Memory
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+  - query: Q10
+    ku_id: OKU-0031
+    verdict: invalid
+    confidence: high
+    reasoning: The query specifically asks about RAG (retrieval-augmented generation)
+      and its limitations for agent memory, but the source text does not mention RAG
+      at all. The KU defines 'Memory' in general terms but does not address RAG or
+      its limitations, making it irrelevant to the query.
+    ku_label: Memory
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+  - query: Q10
+    ku_id: OKU-0066
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about RAG and its limitations for agent
+      memory, but the source text discusses vector storage as a memory system without
+      mentioning RAG at all. The KU describes vector storage capabilities but does
+      not address what RAG is or its limitations.
+    ku_label: Vector Storage
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 14
+  - query: Q10
+    ku_id: OKU-0067
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about RAG (retrieval-augmented generation) and its limitations
+      for agent memory, but the source text discusses Graph Memory as a storage type
+      - it does not mention RAG at all, nor does it discuss RAG's limitations. The
+      KU about Graph Memory does not answer the query about RAG.
+    ku_label: Graph Memory
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 14
+  - query: Q10
+    ku_id: OKU-0070
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about RAG and its limitations for agent
+      memory, but the source text discusses vector memory, graph memory, and introduces
+      multimodal memory classification - it does not mention RAG at all, nor does
+      it discuss any limitations of RAG for agent memory.
+    ku_label: Multimodal Memory
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 14
+  - query: Q10
+    ku_id: OKU-0149
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about RAG and its limitations for agent memory, but
+      the source text discusses evaluation metrics for memory operations and introduces
+      'Personalization' as one aspect of cognitive capability - it contains no information
+      about RAG or its limitations.
+    ku_label: Personalization
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 28
+  - query: Q11
+    ku_id: OKU-0004
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about specific main memory operations identified in
+      the literature, but this KU defines what memory mechanisms are at a high conceptual
+      level rather than identifying specific operations. The source text discusses
+      memory as a general concept enabling 'historical memory accumulation and reuse'
+      but does not enumerate or identify specific memory operations.
+    ku_label: Memory mechanism
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 2
+  - query: Q11
+    ku_id: OKU-0139
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about 'main memory operations' in the literature, but
+      Memory Recall is an evaluation metric for assessing memory writing quality,
+      not a memory operation itself. The source text identifies operations like Memory
+      Modification, Memory Writing, and Memory Forgetting, while Memory Recall is
+      listed as a metric to evaluate Memory Writing.
+    ku_label: Memory Recall
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 27
+  - query: Q11
+    ku_id: OKU-0141
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about 'main memory operations' in the literature, but
+      F1-score is an evaluation metric for assessing memory writing quality, not a
+      memory operation itself. The source text identifies Memory Modification, Memory
+      Writing, and Memory Forgetting as memory operations, while F1-score is merely
+      one of several metrics used to evaluate these operations.
+    ku_label: F1-score
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 27
+  - query: Q12
+    ku_id: OKU-0078
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about KV cache and its use as a memory
+      mechanism, but the source text does not mention KV cache at all. The text discusses
+      agent memory architectures, storage/retrieval functions, and hierarchical structures,
+      but contains no information about KV cache, which is a specific transformer
+      attention mechanism component.
+    ku_label: OS-like Memory Architectures
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 16
+  - query: Q12
+    ku_id: OKU-0086
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about KV cache as a memory mechanism, but
+      the source text discusses memory retrieval architectures (vector-based, graph-based,
+      hierarchical, multimodal) and memory types in LLM agents - it makes no mention
+      of KV cache at all. The KU about 'Memory Updating' is also unrelated to KV cache.
+    ku_label: Memory Updating
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 18
+  - query: Q12
+    ku_id: OKU-0089
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about KV cache as a memory mechanism, but the KU describes
+      'Consolidation Memory Updates' which is about semantic abstraction and summarization
+      of memories. The source text discusses memory consolidation concepts (like MemoryOS
+      and LightMem) but contains no mention of KV cache whatsoever.
+    ku_label: Consolidation Memory Updates
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 19
+  - query: Q13
+    ku_id: OKU-0030
+    verdict: invalid
+    confidence: high
+    reasoning: 'The query asks about continual learning in the context of parametric
+      memory, but the KU defines Agent Memory, which is a separate concept from parametric
+      memory. The source text explicitly distinguishes these: parametric memory is
+      described as ''embedded within pre-trained model weights'' under LLM memory,
+      while Agent Memory is about functional workflows for autonomous behavior. The
+      KU does not address continual learning or parametric memory.'
+    ku_label: Agent Memory
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+  - query: Q13
+    ku_id: OKU-0049
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about 'continual learning' in the context
+      of parametric memory, but the source text does not mention continual learning
+      at all. The KU defines parametric persistent memory generally but does not address
+      how it relates to continual learning, which is a distinct concept involving
+      incremental learning over time.
+    ku_label: Parametric Persistent Memory
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 11
+  - query: Q13
+    ku_id: OKU-0054
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about continual learning in the context of parametric
+      memory, but the KU defines 'Social Memory' which is about modeling other agents
+      for personalized interaction. The source text discusses parametric persistent
+      memory embedded in model weights but does not mention continual learning or
+      social memory concepts.
+    ku_label: Social Memory
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 11
+  - query: Q13
+    ku_id: OKU-0157
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about continual learning in parametric memory, but the
+      KU defines 'Latency' as a system efficiency metric for memory modules. The source
+      text discusses latency evaluation for memory-augmented agents, which is completely
+      unrelated to continual learning concepts.
+    ku_label: Latency
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 29
+  - query: Q13
+    ku_id: OKU-0239
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about continual learning in parametric
+      memory, but this KU is about theoretical gaps in methodology and evaluation
+      of memory systems generally. While the source text mentions catastrophic forgetting
+      (related to continual learning), the KU itself does not define or explain continual
+      learning - it defines a category of challenges, not the concept being queried.
+    ku_label: Theoretical gaps in methodology and evaluation
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 39
+  - query: Q13
+    ku_id: OKU-0283
+    verdict: invalid
+    confidence: high
+    reasoning: The KU defines 'Interpersonal memory' as a proactive dialogue task,
+      which does not answer the query about continual learning in parametric memory.
+      The source text mentions 'Non-parametric continual learning for large language
+      models' in reference [91], but this is the opposite concept (non-parametric,
+      not parametric), and the KU's definition is unrelated to continual learning
+      entirely.
+    ku_label: Interpersonal memory
+    source_used: 2602.05665v1.pdf, 1 Day Ago, page 23
+  - query: Q13
+    ku_id: OKU-0356
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about continual learning in parametric memory, but the
+      KU defines shortest-path traversal in graphs, which is an entirely unrelated
+      concept. The source text discusses graph traversal methods and contains no mention
+      of continual learning or parametric memory.
+    ku_label: Shortest-path traversal
+    source_used: 2602.05665v1.pdf, PRELIMINARIES, page 27
+  - query: Q14
+    ku_id: OKU-0108
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about 'multi-source memory' and its challenges, but
+      the source text does not mention 'multi-source memory' or 'compressed knowledge'
+      at all. The source text discusses Dynamic Allocation and Implicit Communication
+      paradigms in multi-agent systems, with no reference to compression mechanisms
+      or the specific concept defined in the KU.
+    ku_label: Compressed Knowledge
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 23
+  - query: Q14
+    ku_id: OKU-0110
+    verdict: invalid
+    confidence: high
+    reasoning: The source text discusses dynamic allocation and implicit communication
+      in multi-agent systems, but does not mention 'multi-source memory' or 'task-level
+      memory sharing' as defined in the KU. The KU's definition about retaining and
+      transferring knowledge across execution lifecycles is not supported by this
+      source text, which focuses on inter-agent communication paradigms.
+    ku_label: Task-level Memory Sharing
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 23
+  - query: Q14
+    ku_id: OKU-0158
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about multi-source memory and its challenges, but the
+      KU defines 'Token Overhead' which is a system efficiency metric for evaluating
+      memory modules. The source text discusses evaluation methodologies and system
+      efficiency metrics, not multi-source memory concepts or challenges.
+    ku_label: Token Overhead
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 29
+  - query: Q14
+    ku_id: OKU-0291
+    verdict: invalid
+    confidence: high
+    reasoning: The source text is a references section containing only bibliographic
+      citations. It does not contain any definition of 'Perltqa' as a dataset, nor
+      does it discuss 'multi-source memory' or its challenges. The KU cannot be validated
+      as an answer to this query from this source text.
+    ku_label: Perltqa
+    source_used: 2602.05665v1.pdf, 1 Day Ago, page 23
+  - query: Q15
+    ku_id: CKU-0007
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about context window saturation causing
+      performance degradation in LLM agents, but the source text does not discuss
+      performance degradation from context window saturation at all. The KU about
+      'validated memories causing knowledge through consolidation' is unrelated to
+      the query topic, and the source text only provides general definitions distinguishing
+      AI/Agent/LLM memory concepts.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+  - query: Q15
+    ku_id: CKU-0008
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks why context window saturation causes performance degradation,
+      but the KU and source text describe the normal operational loop between context
+      windows and memory integration - they do not address saturation, its causes,
+      or why it leads to performance degradation.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 8
+  - query: Q15
+    ku_id: CKU-0013
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about why context window saturation causes performance
+      degradation in LLM agents, but the KU and source text discuss parametric memory
+      enabling rapid inference - a completely different topic. The source text does
+      not address context window saturation or its effects on performance at all.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 13
+  - query: Q15
+    ku_id: CKU-0023
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks why context window saturation causes performance degradation
+      in LLM agents, but the source text discusses Dynamic Allocation as a memory-routing
+      mechanism for multi-agent collaboration. The source text does not address context
+      window saturation or its effects on performance at all.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 23
+  - query: Q15
+    ku_id: CKU-0034
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks WHY context window saturation causes performance degradation,
+      seeking a causal mechanism explanation. The KU describes that persistent memory
+      OVERCOMES context window limitations but does not explain the underlying reason
+      why saturation degrades performance (e.g., attention dilution, lost information,
+      computational constraints). The source text is a table of applications and does
+      not discuss degradation mechanisms at all.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 34
+  - query: Q15
+    ku_id: CKU-0037
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about why context window saturation causes performance
+      degradation in LLM agents, but the source text and KU discuss how memory enables
+      coherent long-term social behavior in open-world simulations. The KU addresses
+      a different topic entirely (benefits of memory systems) rather than the mechanism
+      of performance degradation from context window saturation.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 37
+  - query: Q16
+    ku_id: CKU-0008
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks WHY memory consolidation improves long-term performance,
+      but the KU describes HOW context windows process and integrate memory (a different
+      mechanism). The source text does mention consolidation briefly at the end as
+      a process that transforms memory into experience, but the KU itself describes
+      context-memory interaction, not the causal mechanism explaining why consolidation
+      improves performance.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 8
+  - query: Q16
+    ku_id: CKU-0013
+    verdict: questionable
+    confidence: medium
+    reasoning: The KU correctly describes parametric memory enabling rapid inference,
+      but this addresses inference speed, not 'memory consolidation' or 'long-term
+      agent performance improvement.' The query asks about consolidation benefits
+      for long-term performance, while the source text discusses parametric memory's
+      inference efficiency without explicitly connecting it to consolidation or long-term
+      agent outcomes.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 13
+  - query: Q16
+    ku_id: CKU-0023
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about memory consolidation and long-term agent performance,
+      but the KU and source text discuss Dynamic Allocation in multi-agent systems
+      for flexible collaboration. The source text makes no mention of memory consolidation
+      or long-term performance improvement.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 23
+  - query: Q16
+    ku_id: CKU-0043
+    verdict: invalid
+    confidence: high
+    reasoning: 'The source text is a references/bibliography section containing citation
+      [61] about ''Emotional RAG: Enhancing role-playing agents through emotional
+      retrieval.'' This is merely a citation entry, not substantive content explaining
+      why memory consolidation improves long-term agent performance. The KU does not
+      answer the query about memory consolidation.'
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 44
+  - query: Q16
+    ku_id: CKU-0052
+    verdict: questionable
+    confidence: medium
+    reasoning: The source text confirms that consolidation 'synthesizes insights by
+      processing raw materials,' which supports the KU's mechanism. However, the query
+      asks WHY this improves long-term performance, while the KU only describes WHAT
+      consolidation does, not the causal reasoning for performance improvement.
+    ku_label: ''
+    source_used: 2512.13564v2.pdf, D-SMART, page 56
+  - query: Q17
+    ku_id: CKU-0020
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks why parametric memory modification risks degrading general
+      reasoning ability, but the KU discusses early fusion stabilizing low-level cues
+      in multimodal processing, which is unrelated to the question about parametric
+      memory risks. The source text does mention implicit memory involving parameter
+      updates with 'prohibitive computational overhead,' but the KU does not address
+      this or explain reasoning degradation risks.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 20
+  - query: Q17
+    ku_id: CKU-0024
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically why parametric memory modification risks
+      degrading general reasoning ability, but the source text discusses memory abstraction
+      for experience accumulation and knowledge transfer - it does not mention parametric
+      memory modification or any risks of degrading reasoning ability.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 24
+  - query: Q17
+    ku_id: CKU-0051
+    verdict: questionable
+    confidence: medium
+    reasoning: The source text discusses limitations of parameterized internalization
+      (difficulty modifying/removing without side effects, limiting flexibility),
+      but does not explicitly connect this to 'degrading general reasoning ability'
+      as the query asks. The text focuses on adaptability limitations rather than
+      reasoning degradation specifically.
+    ku_label: ''
+    source_used: 2512.13564v2.pdf, 3. Memory Retrieval, page 55
+  - query: Q18
+    ku_id: CKU-0001
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about why forgetting improves memory efficiency,
+      but the KU describes how memory enables cognitive capabilities in AI systems.
+      The source text does not mention forgetting at all, and the KU addresses a completely
+      different topic than what the query is asking about.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 1
+  - query: Q18
+    ku_id: CKU-0007
+    verdict: invalid
+    confidence: high
+    reasoning: The source text discusses boundaries and definitions of AI memory types
+      (LLM memory, Agent memory, AI memory) but does not address forgetting or how
+      forgetting improves memory efficiency. The KU about 'validated memories causing
+      knowledge through consolidation' is not supported by this passage, which focuses
+      on distinguishing memory concepts rather than forgetting mechanisms.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+  - query: Q18
+    ku_id: CKU-0019
+    verdict: questionable
+    confidence: high
+    reasoning: The source text confirms the KU's mechanism (H-MEM combining forgetting
+      curves with dynamic weight regulation), but the query asks WHY forgetting improves
+      memory efficiency, whereas the KU describes HOW one system implements adaptive
+      updating. The source mentions memory forgetting 'maintains memory system efficiency
+      by actively deleting or inhibiting redundant, sensitive, or low-value information'
+      which better addresses the 'why,' but this isn't what the KU captures.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 19
+  - query: Q19
+    ku_id: CKU-0014
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks why KV cache eviction causes performance drops, but
+      the source text discusses vector storage for semantic similarity retrieval in
+      agent memory systems. There is no mention of KV cache, eviction, or performance
+      degradation in the source text.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 14
+  - query: Q19
+    ku_id: CKU-0027
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about KV cache eviction causing performance
+      drops, which is a technical mechanism related to attention/transformer architectures.
+      The source text discusses dynamic memory updating for long-term interaction
+      in AI memory systems, which is an entirely different concept unrelated to KV
+      cache eviction.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 27
+  - query: Q19
+    ku_id: CKU-0045
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks why KV cache eviction causes performance drops, but
+      the KU describes how Layer-Condensed KV Cache enables efficient inference. The
+      source text is merely a reference citation for the Layer-Condensed KV Cache
+      paper and provides no explanation of eviction-related performance drops or the
+      mechanism described in the KU.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 48
+  - query: Q20
+    ku_id: CKU-0003
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about why merging multi-source memory without
+      conflict checks causes hallucinations, but the KU and source text discuss the
+      general value of AI memory for enabling agent transformation and continuity—they
+      do not address multi-source memory merging, conflict checking, or hallucination
+      mechanisms at all.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 3
+  - query: Q20
+    ku_id: CKU-0007
+    verdict: invalid
+    confidence: high
+    reasoning: The source text discusses boundaries and definitions of AI memory types
+      (LLM memory, Agent memory, AI memory) but contains no information about merging
+      multi-source memory, conflict checks, or hallucinations. The KU about 'validated
+      memories causing knowledge through consolidation' is unrelated to the query
+      about why lacking conflict checks causes hallucinations.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+  - query: Q20
+    ku_id: CKU-0019
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks why merging multi-source memory without conflict checks
+      causes hallucinations, but the KU describes a mechanism for real-time correction
+      using forgetting curves and dynamic weight regulation. The source text discusses
+      H-MEM's correction capabilities but does not address multi-source memory merging,
+      conflict checks, or hallucinations at all.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 19
+  - query: Q20
+    ku_id: CKU-0030
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about why merging multi-source memory without
+      conflict checks causes hallucinations, but the KU discusses storage inflation
+      from caching full abstractive summaries - a completely different topic. The
+      source text confirms the KU's content about storage requirements but contains
+      no information about multi-source memory merging, conflict checks, or hallucinations.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 30
+  - query: Q21
+    ku_id: CKU-0006
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically about training on execution data enabling
+      consistent tool use in agents, which relates to AI agent training methodology.
+      The KU discusses neuroscience theory about hippocampus-neocortex memory systems,
+      which is completely unrelated to the query's topic of execution data and tool
+      use.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 6
+  - query: Q22
+    ku_id: CKU-0005
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically why long-term memory enables continuity
+      and personalisation in AI agents, but the KU describes selective attention's
+      role in transferring information to short-term memory, which is a different
+      cognitive process entirely and does not address long-term memory's role in continuity
+      or personalisation.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 5
+  - query: Q22
+    ku_id: CKU-0027
+    verdict: questionable
+    confidence: medium
+    reasoning: The source text explains that dynamic updating capability is crucial
+      FOR long-term interaction, establishing a relationship between the two concepts.
+      However, the query asks why long-term memory enables continuity and personalisation,
+      while the KU inverts this to say long-term interaction requires dynamic updating.
+      The source text supports the mechanism but doesn't directly address how long-term
+      memory enables continuity/personalisation as the query asks.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 27
+  - query: Q22
+    ku_id: CKU-0077
+    verdict: questionable
+    confidence: medium
+    reasoning: The source text only contains a citation reference to a paper titled
+      'Enabling personalized long-term interactions in llm-based agents through persistent
+      memory and user profiles' - it does not actually explain WHY or HOW persistent
+      memory enables continuity and personalization. The KU's mechanistic explanation
+      appears to be inferred rather than directly supported by this source text.
+    ku_label: ''
+    source_used: 2512.13564v2.pdf, MIRIX, page 100
+  - query: Q23
+    ku_id: CKU-0013
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks why parametric memory provides 'more stable reasoning'
+      than contextual memory, but the source text does not discuss stability or compare
+      parametric memory to contextual memory in terms of reasoning stability. The
+      KU describes rapid inference capability, which is unrelated to the stability
+      comparison the query asks about.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 13
+  - query: Q23
+    ku_id: CKU-0020
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks why parametric memory provides more stable reasoning
+      than contextual memory, but the source text discusses early fusion stabilizing
+      low-level cues in multimodal video processing (face tracks, speaker diarization)
+      - this is about multimodal fusion techniques, not about parametric vs contextual
+      memory comparison.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 20
+  - query: Q23
+    ku_id: CKU-0024
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks specifically why parametric memory provides more stable
+      reasoning than contextual memory, but the source text discusses memory abstraction
+      and experience accumulation in agent systems without any comparison between
+      parametric and contextual memory types or any mention of reasoning stability.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 24
+  - query: Q24
+    ku_id: CKU-0013
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks why memory compression leads to performance degradation,
+      but the KU describes parametric memory enabling rapid inference - a completely
+      different topic. The source text discusses parametric memory's advantages and
+      limitations (catastrophic forgetting, expensive updates) but says nothing about
+      memory compression or its effects on performance.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 13
+  - query: Q25
+    ku_id: CKU-0017
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about why cross-textual integration of multi-source
+      memory enables deeper reasoning, but the KU discusses heat-based segmented paging
+      for dynamic migration/eviction of dialogue context, which is an unrelated memory
+      management mechanism that does not address cross-textual integration or reasoning
+      capabilities.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 17
+  - query: Q27
+    ku_id: CKU-0032
+    verdict: invalid
+    confidence: high
+    reasoning: The source text discusses various memory evaluation benchmarks and
+      their characteristics, but contains no information about privacy risks, data
+      collection costs, or why LLM advancement leads to memory-related publications.
+      The KU's claims are not supported by this source text at all.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 32
+  - query: Q27
+    ku_id: CKU-0046
+    verdict: invalid
+    confidence: high
+    reasoning: The source text is a bibliography/references section containing only
+      citations to other papers. It does not contain any discussion of why LLM advancement
+      leads to increased memory-related publications, nor does it support the causal
+      relationship stated in the KU.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 49
+  - query: Q28
+    ku_id: CKU-0013
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about why RAG and long context windows create diminishing
+      signal-to-noise ratio, but the KU discusses parametric memory enabling rapid
+      inference - a completely different topic. The source text does not address signal-to-noise
+      ratio or the limitations of RAG/long context windows at all.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 13
+  - query: Q28
+    ku_id: CKU-0023
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about why RAG and long context windows create diminishing
+      signal-to-noise ratio, but the source text discusses Dynamic Allocation in multi-agent
+      systems for flexible collaboration - it does not mention RAG, context windows,
+      or signal-to-noise ratio at all.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 23
+  - query: Q28
+    ku_id: CKU-0037
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about why RAG and long context windows create diminishing
+      signal-to-noise ratio, but the source text discusses memory in open-world simulations
+      for coherent social behavior among agents. The KU does not address RAG, context
+      windows, or signal-to-noise ratio at all.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 37
+  - query: Q29
+    ku_id: PKU-0031
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about how well-established the claim is that RAG reduces
+      hallucination in LLM agents, but the KU is about comparing graph memory tools
+      (OpenMemory and Mem0). The source text discusses memory management and learning
+      mechanisms in agents, with no mention of RAG, hallucination reduction, or the
+      tools cited in the KU.
+    ku_label: ''
+    source_used: 2602.05665v1.pdf, 1 Day Ago, page 15
+  - query: Q30
+    ku_id: PKU-0004
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about human short-term memory capacity (approximately
+      four chunks), which is a cognitive psychology finding. The KU discusses LLM
+      memory characteristics and computational priorities, which is entirely unrelated
+      to human memory capacity research.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+  - query: Q31
+    ku_id: PKU-0001
+    verdict: invalid
+    confidence: high
+    reasoning: The source text does not mention OpenAI's ChatGPT, a Memory feature,
+      or the year 2024. The KU's specific claim about ChatGPT's Memory feature is
+      not supported by this source text, which discusses LLM agents and memory architectures
+      in general terms.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 2
+  - query: Q31
+    ku_id: PKU-0005
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about evidence for long-term memory remaining a core
+      capability of foundation models, but the KU discusses transient memory (the
+      opposite of long-term memory) as temporary buffers for perceptual inputs. The
+      KU does not address long-term memory or its importance to foundation models
+      at all.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 9
+  - query: Q32
+    ku_id: PKU-0003
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about the reliability of log-log regression models for
+      predicting citation impact in memory literature, which is a bibliometric/statistical
+      methodology question. The KU addresses cognitive psychology (short-term memory
+      capacity) and has no connection to regression models, citation prediction, or
+      bibliometric analysis.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 5
+  - query: Q33
+    ku_id: PKU-0004
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about performance metrics/results on memory retrieval
+      benchmarks, but the KU describes a conceptual characteristic of LLM memory architecture.
+      The source text defines what LLM memory prioritizes, not how well models perform
+      on any benchmarks.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+  - query: Q33
+    ku_id: PKU-0008
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about model performance on memory retrieval benchmarks
+      (i.e., quantitative results or evaluation metrics), but the KU describes a general
+      characteristic of vector storage as a technique. The source text does not discuss
+      any benchmark performance or evaluation results.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 14
+  - query: Q33
+    ku_id: PKU-0018
+    verdict: questionable
+    confidence: high
+    reasoning: The query asks about how well models perform on memory retrieval benchmarks
+      (i.e., performance results/scores), but the KU addresses the lack of unified
+      evaluation criteria, which is about evaluation methodology gaps rather than
+      actual performance metrics or results.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 25
+  - query: Q34
+    ku_id: PKU-0001
+    verdict: invalid
+    confidence: high
+    reasoning: The source text provided does not mention ChatGPT's Memory feature
+      or the year 2024 at all. The text discusses LLM agents and memory architectures
+      in general terms but contains no information about OpenAI's specific product
+      feature that the KU claims.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 2
+  - query: Q34
+    ku_id: PKU-0002
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about claims regarding the insufficiency of existing
+      taxonomies of agent memory, but this KU addresses a completely different topic
+      - the capability of AI memory to form user profiles. The source text discusses
+      memory's value and functions, not any critique of existing taxonomies.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 3
+  - query: Q34
+    ku_id: PKU-0003
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about claims regarding the insufficiency of existing
+      taxonomies of agent memory, but the KU describes a well-established fact about
+      human short-term memory capacity. The source text discusses foundational cognitive
+      psychology models, not critiques of existing AI agent memory taxonomies.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 5
+  - query: Q35
+    ku_id: PKU-0012
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about evidence that KV cache storage optimisation methods
+      preserve performance, but the KU is about Zep's graph-based retrieval implementation.
+      Additionally, the source text does not mention Zep, Graphiti, or KV cache optimisation
+      at all - it discusses memory retrieval architectures in general terms.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 18
+  - query: Q35
+    ku_id: PKU-0034
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about KV cache storage optimization methods preserving
+      performance, which is a specific technical approach related to transformer memory/attention
+      mechanisms. The source text discusses dialogue agent memory systems (episodic,
+      semantic, procedural memory types) in the ENGRAM project, which is an entirely
+      different domain and has nothing to do with KV cache optimization.
+    ku_label: ''
+    source_used: 2602.05665v1.pdf, 1 Day Ago, page 18
+  - query: Q36
+    ku_id: PKU-0004
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about the literature's confidence in prompt-based methods
+      versus meta-learning for parametric editing. The KU discusses LLM memory characteristics
+      (accuracy vs. coherent behavior), which is completely unrelated to parametric
+      editing methods or their comparative performance.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+  - query: Q36
+    ku_id: PKU-0013
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about confidence in literature regarding prompt-based
+      methods vs meta-learning for parametric editing. The KU describes Heat score
+      calculation factors for memory consolidation, which is an entirely unrelated
+      topic that does not address the comparison between prompt-based and meta-learning
+      approaches.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 19
+  - query: Q37
+    ku_id: PKU-0020
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about the claim that AI memory differs fundamentally
+      from biological memory. The KU defines a technical metric (Update Accuracy)
+      for evaluating AI memory systems, which does not address any comparison between
+      AI and biological memory mechanisms.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 27
+  - query: Q37
+    ku_id: PKU-0043
+    verdict: invalid
+    confidence: high
+    reasoning: The KU is about 2WikiMultiHopQA benchmarking multi-hop QA, but the
+      query asks about whether memory mechanisms in AI agents differ fundamentally
+      from biological memory. The source text is a table of memory-related benchmarks
+      and datasets, and does not discuss biological memory or comparisons between
+      AI and biological memory systems at all.
+    ku_label: ''
+    source_used: 2505.00675v3.pdf, DISTINCT, page 50
+  - query: Q38
+    ku_id: PKU-0001
+    verdict: invalid
+    confidence: high
+    reasoning: The source text provided does not mention OpenAI's ChatGPT Memory feature
+      or the year 2024 at all. The KU claims specific information about ChatGPT's
+      Memory feature that is not present in this source passage, so the source text
+      cannot validate this KU as an answer to the query about fragmented understanding
+      of agent memory.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 2
+  - query: Q38
+    ku_id: PKU-0002
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about evidence for fragmented understanding of agent
+      memory in the community, which is a meta-question about the state of research.
+      The KU discusses a technical capability of AI memory (forming user profiles),
+      which does not address whether the community's understanding is fragmented.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 3
+  - query: Q38
+    ku_id: PKU-0003
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about evidence for fragmented understanding of agent
+      memory in the research community. The KU describes a fact about human short-term
+      memory capacity, which is foundational background information, not evidence
+      about the state of community understanding or fragmentation in the field.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 5
+  - query: Q39
+    ku_id: PKU-0016
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about fusion methods in multi-modal memory coordination
+      and cross-modal integration, but the KU discusses latent representation compression
+      in multi-agent systems for agent collaboration and inference. The source text
+      covers agent communication paradigms (dynamic allocation, implicit communication,
+      latent representations) with no mention of multi-modal fusion or cross-modal
+      integration.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 23
+  - query: Q40
+    ku_id: PKU-0002
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about how well-established the claim is regarding AI
+      memory volume being far greater than in humans. The KU addresses user profile
+      formation, which is unrelated to comparative memory volume between AI and humans.
+      The source text does not discuss memory volume comparisons at all.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 3
+  - query: Q40
+    ku_id: PKU-0021
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about the establishment of a claim regarding memory
+      volume differences between AI agents and humans, but the KU discusses TOFU's
+      Truth Ratio metric for verifying memory erasure - a completely unrelated technical
+      methodology that does not address comparative memory volumes at all.
+    ku_label: ''
+    source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 28
+  - query: Q40
+    ku_id: PKU-0043
+    verdict: invalid
+    confidence: high
+    reasoning: The query asks about the claim that memory volume in AI agents is far
+      greater than in humans, but the KU discusses 2WikiMultiHopQA benchmarking multi-hop
+      QA - a completely unrelated topic. The source text contains a table of memory
+      benchmarks for AI agents but makes no comparison to human memory volume whatsoever.
+    ku_label: ''
+    source_used: 2505.00675v3.pdf, DISTINCT, page 50
+results:
+  Q01:
+    OKU-0024:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about episodic memory in AI agents, but
+        the KU defines Complementary Learning Systems Theory, which is a broader neuroscience
+        framework about brain memory architecture involving hippocampus-neocortex
+        interaction. While CLS theory relates to how episodic memories are processed,
+        it is not itself a definition of episodic memory.
+      ku_label: Complementary Learning Systems Theory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 6
+    OKU-0158:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about episodic memory in AI agents, but the KU defines
+        'Token Overhead' which is a system efficiency metric for evaluating memory
+        modules. These are completely different concepts - one is a type of memory,
+        the other is a performance measurement.
+      ku_label: Token Overhead
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 29
+    OKU-0170:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about episodic memory in AI agents, but the KU defines
+        'Static Memory Evaluation' which is a benchmark category for testing long-term
+        retention. While the source text mentions 'EpisodicGen' as one benchmark within
+        this category, the KU itself does not define or explain what episodic memory
+        is - it describes a different concept entirely (a benchmark classification
+        scheme).
+      ku_label: Static Memory Evaluation
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 31
+    OKU-0178:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about episodic memory in AI agents, but the KU defines
+        LongBench v2, which is a benchmark for evaluating long-context reasoning.
+        While the source text is from a survey on AI memory and mentions episodic-related
+        benchmarks like EpisodicGen, the specific KU about LongBench v2 does not define
+        or explain what episodic memory is.
+      ku_label: LongBench v2
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 31
+    OKU-0255:
+      verdict: invalid
+      confidence: medium
+      reasoning: The KU describes 'Episodic Buffer' as a component of working memory,
+        which is a different concept from 'episodic memory.' The query asks about
+        episodic memory (long-term memory for personal experiences), not the episodic
+        buffer (a working memory component). Additionally, without source text available,
+        the KU's validity cannot be verified against the original paper.
+      ku_label: Episodic Buffer
+      source_used: Survey_of_Memory_SSR仁, Introduction, page 42
+  Q02:
+    OKU-0017:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about semantic memory and its distinction from episodic
+        memory (types of long-term memory in cognitive psychology), but the KU discusses
+        'Separation of Index from Content' which is an architectural pattern for AI
+        systems. The source text mentions this as one of three architectural patterns
+        derived from cognitive models, but does not define or discuss semantic or
+        episodic memory.
+      ku_label: Separation of Index from Content
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 4
+    OKU-0018:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about semantic memory and its difference from episodic
+        memory, which are specific memory types. The KU discusses 'phasic consolidation,'
+        an architectural pattern derived from cognitive models, which is unrelated
+        to the semantic vs. episodic memory distinction. The source text confirms
+        phasic consolidation is about memory stabilization processes, not memory type
+        classification.
+      ku_label: Phasic Consolidation
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 4
+    OKU-0024:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about semantic memory and its difference
+        from episodic memory, but the KU is about Complementary Learning Systems Theory,
+        which describes hippocampus-neocortex interactions. While the source text
+        mentions 'episodes' and 'general knowledge' in passing, it does not define
+        semantic memory or explicitly contrast it with episodic memory as the query
+        requests.
+      ku_label: Complementary Learning Systems Theory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 6
+    OKU-0107:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about semantic memory and episodic memory (types of
+        human/cognitive memory systems), but the KU describes 'Latent Representation'
+        which is a communication paradigm for multi-agent AI systems. These are completely
+        different concepts with no relationship to the query.
+      ku_label: Latent Representation
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 23
+    OKU-0146:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about semantic memory and its distinction from episodic
+        memory, which are specific memory system types. The KU describes 'Advanced
+        Cognitive Capability' which is an evaluation framework for AI agents covering
+        generalization, temporal perception, and personalization - completely unrelated
+        concepts that do not address the semantic vs. episodic memory distinction.
+      ku_label: Advanced Cognitive Capability
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 28
+    OKU-0158:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about semantic memory vs episodic memory (types of
+        memory in cognitive/AI systems), but the KU defines 'Token Overhead' which
+        is a system efficiency metric for evaluating memory modules. These are completely
+        different concepts - one is about memory types, the other is about computational
+        cost measurement.
+      ku_label: Token Overhead
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 29
+    OKU-0171:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about semantic memory and episodic memory as cognitive/psychological
+        concepts and their differences. The KU defines 'Dynamic Memory Evaluation'
+        which is a benchmark category for testing LLM memory systems - this is an
+        entirely different domain and does not address the query about human/cognitive
+        memory types at all.
+      ku_label: Dynamic Memory Evaluation
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 31
+    OKU-0178:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about semantic memory and episodic memory (cognitive/psychological
+        concepts), while the KU describes LongBench v2, which is a benchmark for evaluating
+        LLM reasoning on long-context data. These are entirely different topics with
+        no conceptual overlap.
+      ku_label: LongBench v2
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 31
+    OKU-0260:
+      verdict: invalid
+      confidence: high
+      reasoning: The source text is merely a bibliography reference list, not actual
+        content defining episodic memory or comparing it to semantic memory. The KU's
+        definition ('poses risks requiring study and mitigation') comes from a paper
+        title in the references, not substantive content explaining what episodic
+        memory is or how it differs from semantic memory.
+      ku_label: Episodic Memory in AI Agents
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 43
+  Q03:
+    OKU-0019:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about procedural memory in LLM-based
+        agents, but the KU defines 'Structured Workspace Coordination' which is an
+        architectural pattern derived from cognitive models. The source text mentions
+        this as one of three architectural patterns but provides no information about
+        procedural memory, which is a distinct concept relating to how agents store
+        and execute learned skills or procedures.
+      ku_label: Structured Workspace Coordination
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 4
+    OKU-0025:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about procedural memory in LLM-based
+        agents, but the source text discusses Complementary Learning Systems Theory
+        from neuroscience (hippocampus and neocortex interaction for episodic memory),
+        with no mention of procedural memory or LLM-based agents.
+      ku_label: Index and content separation pattern
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 6
+    OKU-0039:
+      verdict: invalid
+      confidence: high
+      reasoning: The source text discusses the distinction between memory and context,
+        and memory and experience in LLM-based agents, but does not mention procedural
+        memory or the 4W Memory Taxonomy at all. The KU's definition about the 'What'
+        dimension and procedural skills is not supported by this source text.
+      ku_label: What (Type Dimension)
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 8
+    OKU-0051:
+      verdict: invalid
+      confidence: high
+      reasoning: The source text discusses session memory, working memory, and persistent
+        memory concepts, but does not contain any mention of procedural memory or
+        its definition involving executable knowledge, skills, action workflows, or
+        tool utilization. The KU's definition is not supported by this source text.
+      ku_label: Procedural Memory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 11
+    OKU-0056:
+      verdict: valid
+      confidence: high
+      reasoning: The source text explicitly states that 'Generative Agents utilize
+        procedural memory to store social interaction patterns and behavioral routines'
+        and that 'Procedural memory improves efficiency by storing and reusing action
+        sequences, leading to better task performance over time,' which directly matches
+        the KU's definition in the context of LLM-based agents.
+      ku_label: Procedural Memory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 12
+    OKU-0081:
+      verdict: invalid
+      confidence: high
+      reasoning: The source text discusses various memory architectures (OS-inspired,
+        cognitive evolution, graph-based) but contains no mention of procedural memory,
+        action plans, learned behaviors, or tool-calling sequences. The KU's definition
+        is not supported by this source text.
+      ku_label: Procedural Memory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 17
+    OKU-0155:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about procedural memory in LLM-based agents, but the
+        KU defines 'Personalization' as an evaluation methodology. The source text
+        discusses personalization assessment methods, not procedural memory, which
+        is a completely different concept referring to how agents store and execute
+        learned procedures or skills.
+      ku_label: Personalization
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 29
+    OKU-0182:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about 'procedural memory in LLM-based agents,' which
+        is a specific type of memory (knowledge of how to do things). The KU describes
+        HaluMem, which is a benchmark for evaluating hallucinations during memory
+        operations, not a definition or explanation of procedural memory.
+      ku_label: HaluMem
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 31
+    OKU-0220:
+      verdict: invalid
+      confidence: '?'
+      reasoning: The query asks specifically about 'procedural memory' in LLM-based
+        agents, but the KU defines 'Open-world Simulation' as a type of application
+        that uses event-log and episodic memory. The source text describes Open-world
+        Simulation's memory requirements but does not define or explain what procedural
+        memory is.
+      ku_label: Open-world Simulation
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 34
+    OKU-0384:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about procedural memory in LLM-based
+        agents, but the KU defines 'Task Settings' (a column header in a table about
+        continual learning methods). The source text is a table cataloging parametric
+        memory modification methods and does not define or explain procedural memory.
+        The KU addresses a classification scheme for continual learning, not procedural
+        memory.
+      ku_label: Task Settings (TS)
+      source_used: 2505.00675v3.pdf, SELF-PARAM, page 59
+  Q04:
+    OKU-0016:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about 'working memory' in AI agent architectures,
+        but the KU defines 'Abstracted Experience' which is a different concept. While
+        the source text mentions the Working Memory Model as an inspiration for AI
+        memory design, the KU itself addresses the distinction between Memory and
+        Experience, not working memory.
+      ku_label: Abstracted Experience
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 4
+    OKU-0041:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about 'working memory' in AI agent architectures,
+        but the source text does not mention working memory at all. The KU describes
+        a 'Which (Modality Dimension)' classification taxonomy, which is completely
+        unrelated to the concept of working memory. The source text discusses memory
+        vs. context and memory vs. experience distinctions, not modality dimensions
+        or working memory.
+      ku_label: Which (Modality Dimension)
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 8
+    OKU-0157:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about working memory in AI agent architectures, but
+        the KU defines 'Latency' which is a system efficiency metric for evaluating
+        memory modules. These are completely different concepts - one is a type of
+        memory architecture, the other is a performance measurement.
+      ku_label: Latency
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 29
+    OKU-0179:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about 'working memory in AI agent architectures,'
+        but the KU defines RULER, which is a benchmark for testing context limits.
+        RULER is an evaluation tool, not a definition or explanation of working memory
+        itself.
+      ku_label: RULER
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 31
+    OKU-0181:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks for the definition of 'working memory' in AI agent
+        architectures, but the KU describes MemoryAgentBench, which is a benchmark
+        for testing memory systems, not a definition of working memory itself. The
+        source text is a taxonomy of benchmarks and does not define working memory.
+      ku_label: MemoryAgentBench
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 31
+    OKU-0214:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about 'working memory' in AI agent architectures,
+        but the KU defines 'Dialogue Assistants' which describes a type of application/system,
+        not the concept of working memory. The source text is a table of applications
+        and does not define or explain what working memory is in AI agent contexts.
+      ku_label: Dialogue Assistants
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 34
+    OKU-0215:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about 'working memory' in AI agent architectures,
+        but the KU describes 'Embodied Robotics' as an application category with its
+        memory requirements. The source text is a table of applications and their
+        memory descriptions, not a definition of working memory as a cognitive/architectural
+        concept in AI agents.
+      ku_label: Embodied Robotics
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 34
+    OKU-0232:
+      verdict: invalid
+      confidence: high
+      reasoning: The source text discusses multi-agent memory systems for collaborative
+        workflows and open-world simulations, but contains no mention of 'Scientific
+        Discovery Memory' or scientific multi-agent systems storing hypotheses and
+        tool outputs. The KU's definition is not supported by this source text, and
+        neither the source text nor the KU addresses 'working memory' in AI agent
+        architectures.
+      ku_label: Scientific Discovery Memory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 37
+    OKU-0235:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about working memory in AI agent architectures, but
+        the KU describes an Experience Sharing Platform for cross-agent collaboration
+        and collective intelligence. The source text discusses experience sharing
+        and group-level memory, not working memory, which is a distinct concept referring
+        to temporary, active information storage during task execution.
+      ku_label: Experience Sharing Platform
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 38
+  Q05:
+    OKU-0030:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about parametric memory, which the source
+        text defines as 'embedded within pre-trained model weights' under LLM memory.
+        The KU instead describes Agent memory, which is a different concept focused
+        on autonomous behavior workflows, not parametric memory.
+      ku_label: Agent Memory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+    OKU-0049:
+      verdict: valid
+      confidence: high
+      reasoning: The source text explicitly defines parametric persistent memory as
+        'embedded within model weights through pre-training or fine-tuning' and states
+        it is 'often employed in domain-specific tasks where it supports rapid inference
+        without explicit retrieval,' which directly matches the KU definition and
+        answers the query about parametric memory in LLMs.
+      ku_label: Parametric Persistent Memory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 11
+    OKU-0054:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about parametric memory in LLMs, but the KU defines
+        'Social Memory' as modeling other agents for personalized interaction. The
+        source text actually defines parametric persistent memory as 'embedded within
+        model weights through pre-training or fine-tuning' for domain-specific tasks,
+        which is completely different from the social memory concept in the KU.
+      ku_label: Social Memory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 11
+    OKU-0061:
+      verdict: valid
+      confidence: high
+      reasoning: The source text explicitly defines parametric memory as 'memory embedded
+        directly within model parameters and weights, acquired through training processes
+        such as pre-training, fine-tuning, or parameter-efficient adaptation methods'
+        and states it 'enables rapid inference without explicit retrieval' — matching
+        the KU definition exactly.
+      ku_label: Parametric Memory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 13
+    OKU-0076:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about parametric memory in LLMs, but the source text
+        discusses multimodal memory representations (raw modality and Socratic paradigm)
+        for video understanding and embodied AI systems. There is no mention of parametric
+        memory or its definition in this passage.
+      ku_label: Paradigm Limitations
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 15
+    OKU-0123:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about parametric memory in LLMs, which refers to knowledge
+        encoded in model weights. The KU defines 'Retrieval Performance' as an evaluation
+        metric for memory retrieval systems, which is an entirely different concept
+        unrelated to parametric memory.
+      ku_label: Retrieval Performance
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 26
+  Q06:
+    OKU-0003:
+      verdict: questionable
+      confidence: high
+      reasoning: The query asks specifically about 'contextual memory' and its forms,
+        but the KU defines 'AI memory' in general terms. While the source text discusses
+        AI memory's role in enabling agents to retain historical information, it does
+        not specifically define 'contextual memory' as a distinct concept or enumerate
+        its forms.
+      ku_label: AI memory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 2
+    OKU-0032:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about 'contextual memory' and its forms, but the KU
+        defines 'Knowledge' as static sedimentation. The source text does not discuss
+        'contextual memory' as a concept, nor does it define 'Knowledge' in the way
+        the KU states. The source text discusses AI memory, Agent memory, and LLM
+        memory distinctions, not contextual memory or the KU's definition of Knowledge.
+      ku_label: Knowledge
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+    OKU-0033:
+      verdict: questionable
+      confidence: medium
+      reasoning: The query asks about 'contextual memory' and its forms, but the KU
+        defines 'Context' as an execution environment/buffer. While the source text
+        mentions 'context window' and 'runtime memory managed via the context window,'
+        it doesn't explicitly define 'contextual memory' as a distinct concept or
+        enumerate its forms. The KU addresses context but not specifically 'contextual
+        memory' as the query frames it.
+      ku_label: Context
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+  Q07:
+    OKU-0001:
+      verdict: valid
+      confidence: high
+      reasoning: The source text explicitly states 'We propose a structured 4W Memory
+        Taxonomy to enable consistent analysis across diverse architectures,' which
+        directly supports the KU's definition of it being a structured taxonomy proposed
+        to enable consistent analysis across diverse AI memory architectures.
+      ku_label: 4W Memory Taxonomy
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 1
+    OKU-0008:
+      verdict: invalid
+      confidence: high
+      reasoning: The source text provided does not contain any mention of the '4W
+        Memory Taxonomy' or its definition as a classification framework based on
+        'When, What, How, and Which' dimensions. The excerpt discusses the core value
+        of AI memory and agentification but does not define or describe this specific
+        taxonomy.
+      ku_label: 4W Memory Taxonomy
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 3
+    OKU-0250:
+      verdict: invalid
+      confidence: high
+      reasoning: The source text does not mention the '4W Memory Taxonomy' or its
+        definition as 'When-What-How-Which' dimensions anywhere. The text discusses
+        episodic memory, collective memory, access control, and self-organization,
+        but contains no reference to this specific framework or its four dimensions.
+      ku_label: 4W Memory Taxonomy
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 41
+  Q08:
+    OKU-0340:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about 'Anchor Node in a triple-layer knowledge architecture,'
+        but the source text is a bibliography/references section that contains no
+        information about anchor nodes or any knowledge architecture. The KU definition
+        about 'AgentCF++' as a memory-enhanced LLM agent is completely unrelated to
+        the query and unsupported by this source text.
+      ku_label: Agentcf++
+      source_used: 2602.05665v1.pdf, 1 Day Ago, page 24
+    OKU-0348:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about 'Anchor Node in a triple-layer
+        knowledge architecture,' but the source text discusses general graph foundations,
+        knowledge graphs, and graph definitions without any mention of 'Anchor Nodes'
+        or a 'triple-layer knowledge architecture.' The KU about graph embeddings
+        is not present in the provided source text and does not answer the query.
+      ku_label: Graph Embeddings
+      source_used: 2602.05665v1.pdf, PRELIMINARIES, page 26
+  Q09:
+    OKU-0018:
+      verdict: questionable
+      confidence: medium
+      reasoning: The source text mentions 'phasic consolidation' as one of three 'essential
+        architectural patterns' derived from cognitive models, but it does not define
+        what phasic consolidation actually is or explain memory consolidation in AI
+        agents. The query asks what memory consolidation is, but the source only lists
+        phasic consolidation as a concept without explaining it.
+      ku_label: Phasic Consolidation
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 4
+    OKU-0026:
+      verdict: questionable
+      confidence: medium
+      reasoning: The source text describes biological memory consolidation (hippocampus-neocortex
+        interactions, sleep-based replay, gradual refinement) but does not explicitly
+        define 'multiphase consolidation pattern' as an AI architectural pattern.
+        The KU's definition appears to be an interpretation/extension of the biological
+        theory for AI contexts, but the source text does not directly support the
+        specific terminology or framing as an AI design pattern.
+      ku_label: Multiphase consolidation pattern
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 6
+    OKU-0047:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about 'memory consolidation' in AI agents, which is
+        a specific process of transferring or stabilizing memories. The KU defines
+        'Session Memory' as a storage component, which is a type of memory structure,
+        not the consolidation process itself. The source text discusses session memory
+        storage but does not address memory consolidation.
+      ku_label: Session Memory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 11
+    OKU-0050:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about 'memory consolidation' in AI agents, but the
+        KU defines 'Non-Parametric Persistent Memory' which is a type of storage mechanism,
+        not a consolidation process. The source text discusses persistent memory types
+        but does not address memory consolidation at all.
+      ku_label: Non-Parametric Persistent Memory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 11
+    OKU-0084:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about memory consolidation, but the KU defines memory
+        storage formats (explicit vs implicit). The source text discusses storage
+        types, not consolidation processes. Memory consolidation is a distinct concept
+        involving how memories are processed, strengthened, or organized over time,
+        which this KU does not address.
+      ku_label: Memory Storage
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 18
+    OKU-0085:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about 'memory consolidation' but the KU defines 'Memory
+        Retrieval' - these are distinct memory operations. The source text discusses
+        retrieval mechanisms (vector-based, graph-based, hierarchical, multimodal)
+        but does not address memory consolidation, which typically refers to the process
+        of strengthening and stabilizing memories over time.
+      ku_label: Memory Retrieval
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 18
+    OKU-0092:
+      verdict: questionable
+      confidence: high
+      reasoning: The KU describes a specific implementation (LightMem's consolidation
+        mechanism) rather than defining what memory consolidation is as a general
+        concept in AI agents. The query asks for a conceptual definition, but the
+        KU provides details of one particular system's approach to consolidation.
+      ku_label: Cognition-Inspired Sleep-Time Consolidation Mechanism
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 19
+    OKU-0213:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about 'memory consolidation' in AI agents, which is
+        a specific process of transforming or stabilizing memories. The KU defines
+        'Multi-agent' as a paradigm for collaborative systems, which does not address
+        what memory consolidation is at all - these are entirely different concepts.
+      ku_label: Multi-agent
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 34
+    OKU-0242:
+      verdict: valid
+      confidence: high
+      reasoning: The source text explicitly describes 'Biomimetic Long-Term Memory
+        Consolidation' as a memory mechanism that separates rapid acquisition from
+        gradual integration using a volatile buffer and stable repository, with offline
+        phases to synthesize raw logs. This directly matches the KU definition and
+        answers the query about memory consolidation in AI agents.
+      ku_label: Biomimetic Long-Term Memory Consolidation
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 40
+    OKU-0270:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about 'memory consolidation in AI agents,' but the
+        KU defines Memorybank as a method for enhancing LLMs with long-term memory.
+        The source text only provides a bibliographic reference to Memorybank without
+        any discussion of memory consolidation specifically. Memory consolidation
+        is a distinct concept from simply having long-term memory.
+      ku_label: Memorybank
+      source_used: 2602.05665v1.pdf, 1 Day Ago, page 23
+    OKU-0276:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about 'memory consolidation in AI agents,' but the
+        KU defines 'proactive memory extraction,' which is a different concept. The
+        source text only shows a bibliography entry citing a paper about proactive
+        memory extraction - it provides no definition or explanation of memory consolidation.
+      ku_label: Proactive memory extraction
+      source_used: 2602.05665v1.pdf, 1 Day Ago, page 23
+  Q10:
+    OKU-0030:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about retrieval-augmented generation
+        (RAG) and its limitations for agent memory, but the source text does not mention
+        RAG at all. The KU defines Agent Memory, which is only tangentially related
+        to the query's actual focus on RAG limitations.
+      ku_label: Agent Memory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+    OKU-0031:
+      verdict: invalid
+      confidence: high
+      reasoning: The query specifically asks about RAG (retrieval-augmented generation)
+        and its limitations for agent memory, but the source text does not mention
+        RAG at all. The KU defines 'Memory' in general terms but does not address
+        RAG or its limitations, making it irrelevant to the query.
+      ku_label: Memory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+    OKU-0066:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about RAG and its limitations for agent
+        memory, but the source text discusses vector storage as a memory system without
+        mentioning RAG at all. The KU describes vector storage capabilities but does
+        not address what RAG is or its limitations.
+      ku_label: Vector Storage
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 14
+    OKU-0067:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about RAG (retrieval-augmented generation) and its
+        limitations for agent memory, but the source text discusses Graph Memory as
+        a storage type - it does not mention RAG at all, nor does it discuss RAG's
+        limitations. The KU about Graph Memory does not answer the query about RAG.
+      ku_label: Graph Memory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 14
+    OKU-0070:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about RAG and its limitations for agent
+        memory, but the source text discusses vector memory, graph memory, and introduces
+        multimodal memory classification - it does not mention RAG at all, nor does
+        it discuss any limitations of RAG for agent memory.
+      ku_label: Multimodal Memory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 14
+    OKU-0149:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about RAG and its limitations for agent memory, but
+        the source text discusses evaluation metrics for memory operations and introduces
+        'Personalization' as one aspect of cognitive capability - it contains no information
+        about RAG or its limitations.
+      ku_label: Personalization
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 28
+  Q11:
+    OKU-0004:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about specific main memory operations identified in
+        the literature, but this KU defines what memory mechanisms are at a high conceptual
+        level rather than identifying specific operations. The source text discusses
+        memory as a general concept enabling 'historical memory accumulation and reuse'
+        but does not enumerate or identify specific memory operations.
+      ku_label: Memory mechanism
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 2
+    OKU-0139:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about 'main memory operations' in the literature,
+        but Memory Recall is an evaluation metric for assessing memory writing quality,
+        not a memory operation itself. The source text identifies operations like
+        Memory Modification, Memory Writing, and Memory Forgetting, while Memory Recall
+        is listed as a metric to evaluate Memory Writing.
+      ku_label: Memory Recall
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 27
+    OKU-0141:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about 'main memory operations' in the literature,
+        but F1-score is an evaluation metric for assessing memory writing quality,
+        not a memory operation itself. The source text identifies Memory Modification,
+        Memory Writing, and Memory Forgetting as memory operations, while F1-score
+        is merely one of several metrics used to evaluate these operations.
+      ku_label: F1-score
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 27
+  Q12:
+    OKU-0078:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about KV cache and its use as a memory
+        mechanism, but the source text does not mention KV cache at all. The text
+        discusses agent memory architectures, storage/retrieval functions, and hierarchical
+        structures, but contains no information about KV cache, which is a specific
+        transformer attention mechanism component.
+      ku_label: OS-like Memory Architectures
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 16
+    OKU-0086:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about KV cache as a memory mechanism,
+        but the source text discusses memory retrieval architectures (vector-based,
+        graph-based, hierarchical, multimodal) and memory types in LLM agents - it
+        makes no mention of KV cache at all. The KU about 'Memory Updating' is also
+        unrelated to KV cache.
+      ku_label: Memory Updating
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 18
+    OKU-0089:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about KV cache as a memory mechanism, but the KU describes
+        'Consolidation Memory Updates' which is about semantic abstraction and summarization
+        of memories. The source text discusses memory consolidation concepts (like
+        MemoryOS and LightMem) but contains no mention of KV cache whatsoever.
+      ku_label: Consolidation Memory Updates
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 19
+  Q13:
+    OKU-0030:
+      verdict: invalid
+      confidence: high
+      reasoning: 'The query asks about continual learning in the context of parametric
+        memory, but the KU defines Agent Memory, which is a separate concept from
+        parametric memory. The source text explicitly distinguishes these: parametric
+        memory is described as ''embedded within pre-trained model weights'' under
+        LLM memory, while Agent Memory is about functional workflows for autonomous
+        behavior. The KU does not address continual learning or parametric memory.'
+      ku_label: Agent Memory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+    OKU-0049:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about 'continual learning' in the context
+        of parametric memory, but the source text does not mention continual learning
+        at all. The KU defines parametric persistent memory generally but does not
+        address how it relates to continual learning, which is a distinct concept
+        involving incremental learning over time.
+      ku_label: Parametric Persistent Memory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 11
+    OKU-0054:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about continual learning in the context of parametric
+        memory, but the KU defines 'Social Memory' which is about modeling other agents
+        for personalized interaction. The source text discusses parametric persistent
+        memory embedded in model weights but does not mention continual learning or
+        social memory concepts.
+      ku_label: Social Memory
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 11
+    OKU-0157:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about continual learning in parametric memory, but
+        the KU defines 'Latency' as a system efficiency metric for memory modules.
+        The source text discusses latency evaluation for memory-augmented agents,
+        which is completely unrelated to continual learning concepts.
+      ku_label: Latency
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 29
+    OKU-0239:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about continual learning in parametric
+        memory, but this KU is about theoretical gaps in methodology and evaluation
+        of memory systems generally. While the source text mentions catastrophic forgetting
+        (related to continual learning), the KU itself does not define or explain
+        continual learning - it defines a category of challenges, not the concept
+        being queried.
+      ku_label: Theoretical gaps in methodology and evaluation
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 39
+    OKU-0283:
+      verdict: invalid
+      confidence: high
+      reasoning: The KU defines 'Interpersonal memory' as a proactive dialogue task,
+        which does not answer the query about continual learning in parametric memory.
+        The source text mentions 'Non-parametric continual learning for large language
+        models' in reference [91], but this is the opposite concept (non-parametric,
+        not parametric), and the KU's definition is unrelated to continual learning
+        entirely.
+      ku_label: Interpersonal memory
+      source_used: 2602.05665v1.pdf, 1 Day Ago, page 23
+    OKU-0356:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about continual learning in parametric memory, but
+        the KU defines shortest-path traversal in graphs, which is an entirely unrelated
+        concept. The source text discusses graph traversal methods and contains no
+        mention of continual learning or parametric memory.
+      ku_label: Shortest-path traversal
+      source_used: 2602.05665v1.pdf, PRELIMINARIES, page 27
+  Q14:
+    OKU-0108:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about 'multi-source memory' and its challenges, but
+        the source text does not mention 'multi-source memory' or 'compressed knowledge'
+        at all. The source text discusses Dynamic Allocation and Implicit Communication
+        paradigms in multi-agent systems, with no reference to compression mechanisms
+        or the specific concept defined in the KU.
+      ku_label: Compressed Knowledge
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 23
+    OKU-0110:
+      verdict: invalid
+      confidence: high
+      reasoning: The source text discusses dynamic allocation and implicit communication
+        in multi-agent systems, but does not mention 'multi-source memory' or 'task-level
+        memory sharing' as defined in the KU. The KU's definition about retaining
+        and transferring knowledge across execution lifecycles is not supported by
+        this source text, which focuses on inter-agent communication paradigms.
+      ku_label: Task-level Memory Sharing
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 23
+    OKU-0158:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about multi-source memory and its challenges, but
+        the KU defines 'Token Overhead' which is a system efficiency metric for evaluating
+        memory modules. The source text discusses evaluation methodologies and system
+        efficiency metrics, not multi-source memory concepts or challenges.
+      ku_label: Token Overhead
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 29
+    OKU-0291:
+      verdict: invalid
+      confidence: high
+      reasoning: The source text is a references section containing only bibliographic
+        citations. It does not contain any definition of 'Perltqa' as a dataset, nor
+        does it discuss 'multi-source memory' or its challenges. The KU cannot be
+        validated as an answer to this query from this source text.
+      ku_label: Perltqa
+      source_used: 2602.05665v1.pdf, 1 Day Ago, page 23
+  Q15:
+    CKU-0007:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about context window saturation causing
+        performance degradation in LLM agents, but the source text does not discuss
+        performance degradation from context window saturation at all. The KU about
+        'validated memories causing knowledge through consolidation' is unrelated
+        to the query topic, and the source text only provides general definitions
+        distinguishing AI/Agent/LLM memory concepts.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+    CKU-0008:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks why context window saturation causes performance degradation,
+        but the KU and source text describe the normal operational loop between context
+        windows and memory integration - they do not address saturation, its causes,
+        or why it leads to performance degradation.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 8
+    CKU-0013:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about why context window saturation causes performance
+        degradation in LLM agents, but the KU and source text discuss parametric memory
+        enabling rapid inference - a completely different topic. The source text does
+        not address context window saturation or its effects on performance at all.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 13
+    CKU-0023:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks why context window saturation causes performance degradation
+        in LLM agents, but the source text discusses Dynamic Allocation as a memory-routing
+        mechanism for multi-agent collaboration. The source text does not address
+        context window saturation or its effects on performance at all.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 23
+    CKU-0034:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks WHY context window saturation causes performance degradation,
+        seeking a causal mechanism explanation. The KU describes that persistent memory
+        OVERCOMES context window limitations but does not explain the underlying reason
+        why saturation degrades performance (e.g., attention dilution, lost information,
+        computational constraints). The source text is a table of applications and
+        does not discuss degradation mechanisms at all.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 34
+    CKU-0037:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about why context window saturation causes performance
+        degradation in LLM agents, but the source text and KU discuss how memory enables
+        coherent long-term social behavior in open-world simulations. The KU addresses
+        a different topic entirely (benefits of memory systems) rather than the mechanism
+        of performance degradation from context window saturation.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 37
+  Q16:
+    CKU-0008:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks WHY memory consolidation improves long-term performance,
+        but the KU describes HOW context windows process and integrate memory (a different
+        mechanism). The source text does mention consolidation briefly at the end
+        as a process that transforms memory into experience, but the KU itself describes
+        context-memory interaction, not the causal mechanism explaining why consolidation
+        improves performance.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 8
+    CKU-0013:
+      verdict: questionable
+      confidence: medium
+      reasoning: The KU correctly describes parametric memory enabling rapid inference,
+        but this addresses inference speed, not 'memory consolidation' or 'long-term
+        agent performance improvement.' The query asks about consolidation benefits
+        for long-term performance, while the source text discusses parametric memory's
+        inference efficiency without explicitly connecting it to consolidation or
+        long-term agent outcomes.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 13
+    CKU-0023:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about memory consolidation and long-term agent performance,
+        but the KU and source text discuss Dynamic Allocation in multi-agent systems
+        for flexible collaboration. The source text makes no mention of memory consolidation
+        or long-term performance improvement.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 23
+    CKU-0043:
+      verdict: invalid
+      confidence: high
+      reasoning: 'The source text is a references/bibliography section containing
+        citation [61] about ''Emotional RAG: Enhancing role-playing agents through
+        emotional retrieval.'' This is merely a citation entry, not substantive content
+        explaining why memory consolidation improves long-term agent performance.
+        The KU does not answer the query about memory consolidation.'
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 44
+    CKU-0052:
+      verdict: questionable
+      confidence: medium
+      reasoning: The source text confirms that consolidation 'synthesizes insights
+        by processing raw materials,' which supports the KU's mechanism. However,
+        the query asks WHY this improves long-term performance, while the KU only
+        describes WHAT consolidation does, not the causal reasoning for performance
+        improvement.
+      ku_label: ''
+      source_used: 2512.13564v2.pdf, D-SMART, page 56
+  Q17:
+    CKU-0020:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks why parametric memory modification risks degrading
+        general reasoning ability, but the KU discusses early fusion stabilizing low-level
+        cues in multimodal processing, which is unrelated to the question about parametric
+        memory risks. The source text does mention implicit memory involving parameter
+        updates with 'prohibitive computational overhead,' but the KU does not address
+        this or explain reasoning degradation risks.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 20
+    CKU-0024:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically why parametric memory modification risks
+        degrading general reasoning ability, but the source text discusses memory
+        abstraction for experience accumulation and knowledge transfer - it does not
+        mention parametric memory modification or any risks of degrading reasoning
+        ability.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 24
+    CKU-0051:
+      verdict: questionable
+      confidence: medium
+      reasoning: The source text discusses limitations of parameterized internalization
+        (difficulty modifying/removing without side effects, limiting flexibility),
+        but does not explicitly connect this to 'degrading general reasoning ability'
+        as the query asks. The text focuses on adaptability limitations rather than
+        reasoning degradation specifically.
+      ku_label: ''
+      source_used: 2512.13564v2.pdf, 3. Memory Retrieval, page 55
+  Q18:
+    CKU-0001:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about why forgetting improves memory
+        efficiency, but the KU describes how memory enables cognitive capabilities
+        in AI systems. The source text does not mention forgetting at all, and the
+        KU addresses a completely different topic than what the query is asking about.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 1
+    CKU-0007:
+      verdict: invalid
+      confidence: high
+      reasoning: The source text discusses boundaries and definitions of AI memory
+        types (LLM memory, Agent memory, AI memory) but does not address forgetting
+        or how forgetting improves memory efficiency. The KU about 'validated memories
+        causing knowledge through consolidation' is not supported by this passage,
+        which focuses on distinguishing memory concepts rather than forgetting mechanisms.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+    CKU-0019:
+      verdict: questionable
+      confidence: high
+      reasoning: The source text confirms the KU's mechanism (H-MEM combining forgetting
+        curves with dynamic weight regulation), but the query asks WHY forgetting
+        improves memory efficiency, whereas the KU describes HOW one system implements
+        adaptive updating. The source mentions memory forgetting 'maintains memory
+        system efficiency by actively deleting or inhibiting redundant, sensitive,
+        or low-value information' which better addresses the 'why,' but this isn't
+        what the KU captures.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 19
+  Q19:
+    CKU-0014:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks why KV cache eviction causes performance drops, but
+        the source text discusses vector storage for semantic similarity retrieval
+        in agent memory systems. There is no mention of KV cache, eviction, or performance
+        degradation in the source text.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 14
+    CKU-0027:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about KV cache eviction causing performance
+        drops, which is a technical mechanism related to attention/transformer architectures.
+        The source text discusses dynamic memory updating for long-term interaction
+        in AI memory systems, which is an entirely different concept unrelated to
+        KV cache eviction.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 27
+    CKU-0045:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks why KV cache eviction causes performance drops, but
+        the KU describes how Layer-Condensed KV Cache enables efficient inference.
+        The source text is merely a reference citation for the Layer-Condensed KV
+        Cache paper and provides no explanation of eviction-related performance drops
+        or the mechanism described in the KU.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 48
+  Q20:
+    CKU-0003:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about why merging multi-source memory
+        without conflict checks causes hallucinations, but the KU and source text
+        discuss the general value of AI memory for enabling agent transformation and
+        continuity—they do not address multi-source memory merging, conflict checking,
+        or hallucination mechanisms at all.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 3
+    CKU-0007:
+      verdict: invalid
+      confidence: high
+      reasoning: The source text discusses boundaries and definitions of AI memory
+        types (LLM memory, Agent memory, AI memory) but contains no information about
+        merging multi-source memory, conflict checks, or hallucinations. The KU about
+        'validated memories causing knowledge through consolidation' is unrelated
+        to the query about why lacking conflict checks causes hallucinations.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+    CKU-0019:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks why merging multi-source memory without conflict checks
+        causes hallucinations, but the KU describes a mechanism for real-time correction
+        using forgetting curves and dynamic weight regulation. The source text discusses
+        H-MEM's correction capabilities but does not address multi-source memory merging,
+        conflict checks, or hallucinations at all.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 19
+    CKU-0030:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about why merging multi-source memory
+        without conflict checks causes hallucinations, but the KU discusses storage
+        inflation from caching full abstractive summaries - a completely different
+        topic. The source text confirms the KU's content about storage requirements
+        but contains no information about multi-source memory merging, conflict checks,
+        or hallucinations.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 30
+  Q21:
+    CKU-0006:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically about training on execution data enabling
+        consistent tool use in agents, which relates to AI agent training methodology.
+        The KU discusses neuroscience theory about hippocampus-neocortex memory systems,
+        which is completely unrelated to the query's topic of execution data and tool
+        use.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 6
+  Q22:
+    CKU-0003:
+      verdict: valid
+      confidence: high
+      reasoning: The source text explicitly states that memory serves as 'the prerequisite
+        for models to evolve into persistently adaptive agents' and that 'memory enables
+        the formation of user profiles' and 'retention of task execution trajectories,'
+        directly supporting how long-term memory enables continuity (temporal continuity,
+        cognitive consistency) and personalisation (user profiles, user-aware assistant)
+        in AI agents.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 3
+    CKU-0005:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically why long-term memory enables continuity
+        and personalisation in AI agents, but the KU describes selective attention's
+        role in transferring information to short-term memory, which is a different
+        cognitive process entirely and does not address long-term memory's role in
+        continuity or personalisation.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 5
+    CKU-0027:
+      verdict: questionable
+      confidence: medium
+      reasoning: The source text explains that dynamic updating capability is crucial
+        FOR long-term interaction, establishing a relationship between the two concepts.
+        However, the query asks why long-term memory enables continuity and personalisation,
+        while the KU inverts this to say long-term interaction requires dynamic updating.
+        The source text supports the mechanism but doesn't directly address how long-term
+        memory enables continuity/personalisation as the query asks.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 27
+    CKU-0077:
+      verdict: questionable
+      confidence: medium
+      reasoning: The source text only contains a citation reference to a paper titled
+        'Enabling personalized long-term interactions in llm-based agents through
+        persistent memory and user profiles' - it does not actually explain WHY or
+        HOW persistent memory enables continuity and personalization. The KU's mechanistic
+        explanation appears to be inferred rather than directly supported by this
+        source text.
+      ku_label: ''
+      source_used: 2512.13564v2.pdf, MIRIX, page 100
+  Q23:
+    CKU-0013:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks why parametric memory provides 'more stable reasoning'
+        than contextual memory, but the source text does not discuss stability or
+        compare parametric memory to contextual memory in terms of reasoning stability.
+        The KU describes rapid inference capability, which is unrelated to the stability
+        comparison the query asks about.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 13
+    CKU-0020:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks why parametric memory provides more stable reasoning
+        than contextual memory, but the source text discusses early fusion stabilizing
+        low-level cues in multimodal video processing (face tracks, speaker diarization)
+        - this is about multimodal fusion techniques, not about parametric vs contextual
+        memory comparison.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 20
+    CKU-0024:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks specifically why parametric memory provides more stable
+        reasoning than contextual memory, but the source text discusses memory abstraction
+        and experience accumulation in agent systems without any comparison between
+        parametric and contextual memory types or any mention of reasoning stability.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 24
+  Q24:
+    CKU-0013:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks why memory compression leads to performance degradation,
+        but the KU describes parametric memory enabling rapid inference - a completely
+        different topic. The source text discusses parametric memory's advantages
+        and limitations (catastrophic forgetting, expensive updates) but says nothing
+        about memory compression or its effects on performance.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 13
+  Q25:
+    CKU-0017:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about why cross-textual integration of multi-source
+        memory enables deeper reasoning, but the KU discusses heat-based segmented
+        paging for dynamic migration/eviction of dialogue context, which is an unrelated
+        memory management mechanism that does not address cross-textual integration
+        or reasoning capabilities.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 17
+    CKU-0064:
+      verdict: valid
+      confidence: high
+      reasoning: The source text explicitly states that 'Memory generation provides
+        a natural mechanism for fusing these fragmented signals into unified representations
+        that are more useful for downstream reasoning than raw concatenation or retrieval
+        alone,' which directly supports the KU's claim about how integration enables
+        deeper reasoning through unified representations.
+      ku_label: ''
+      source_used: 2512.13564v2.pdf, MIRIX, page 70
+  Q27:
+    CKU-0032:
+      verdict: invalid
+      confidence: high
+      reasoning: The source text discusses various memory evaluation benchmarks and
+        their characteristics, but contains no information about privacy risks, data
+        collection costs, or why LLM advancement leads to memory-related publications.
+        The KU's claims are not supported by this source text at all.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 32
+    CKU-0046:
+      verdict: invalid
+      confidence: high
+      reasoning: The source text is a bibliography/references section containing only
+        citations to other papers. It does not contain any discussion of why LLM advancement
+        leads to increased memory-related publications, nor does it support the causal
+        relationship stated in the KU.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 49
+  Q28:
+    CKU-0013:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about why RAG and long context windows create diminishing
+        signal-to-noise ratio, but the KU discusses parametric memory enabling rapid
+        inference - a completely different topic. The source text does not address
+        signal-to-noise ratio or the limitations of RAG/long context windows at all.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 13
+    CKU-0023:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about why RAG and long context windows create diminishing
+        signal-to-noise ratio, but the source text discusses Dynamic Allocation in
+        multi-agent systems for flexible collaboration - it does not mention RAG,
+        context windows, or signal-to-noise ratio at all.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 23
+    CKU-0037:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about why RAG and long context windows create diminishing
+        signal-to-noise ratio, but the source text discusses memory in open-world
+        simulations for coherent social behavior among agents. The KU does not address
+        RAG, context windows, or signal-to-noise ratio at all.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 37
+  Q29:
+    PKU-0031:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about how well-established the claim is that RAG reduces
+        hallucination in LLM agents, but the KU is about comparing graph memory tools
+        (OpenMemory and Mem0). The source text discusses memory management and learning
+        mechanisms in agents, with no mention of RAG, hallucination reduction, or
+        the tools cited in the KU.
+      ku_label: ''
+      source_used: 2602.05665v1.pdf, 1 Day Ago, page 15
+  Q30:
+    PKU-0003:
+      verdict: valid
+      confidence: high
+      reasoning: The source text explicitly states that short-term/working memory
+        'can actively hold only a handful of items, about four meaningful chunks [26]',
+        directly supporting the KU's claim with a citation to established research.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 5
+    PKU-0004:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about human short-term memory capacity (approximately
+        four chunks), which is a cognitive psychology finding. The KU discusses LLM
+        memory characteristics and computational priorities, which is entirely unrelated
+        to human memory capacity research.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+  Q31:
+    PKU-0001:
+      verdict: invalid
+      confidence: high
+      reasoning: The source text does not mention OpenAI's ChatGPT, a Memory feature,
+        or the year 2024. The KU's specific claim about ChatGPT's Memory feature is
+        not supported by this source text, which discusses LLM agents and memory architectures
+        in general terms.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 2
+    PKU-0005:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about evidence for long-term memory remaining a core
+        capability of foundation models, but the KU discusses transient memory (the
+        opposite of long-term memory) as temporary buffers for perceptual inputs.
+        The KU does not address long-term memory or its importance to foundation models
+        at all.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 9
+  Q32:
+    PKU-0003:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about the reliability of log-log regression models
+        for predicting citation impact in memory literature, which is a bibliometric/statistical
+        methodology question. The KU addresses cognitive psychology (short-term memory
+        capacity) and has no connection to regression models, citation prediction,
+        or bibliometric analysis.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 5
+  Q33:
+    PKU-0004:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about performance metrics/results on memory retrieval
+        benchmarks, but the KU describes a conceptual characteristic of LLM memory
+        architecture. The source text defines what LLM memory prioritizes, not how
+        well models perform on any benchmarks.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+    PKU-0008:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about model performance on memory retrieval benchmarks
+        (i.e., quantitative results or evaluation metrics), but the KU describes a
+        general characteristic of vector storage as a technique. The source text does
+        not discuss any benchmark performance or evaluation results.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 14
+    PKU-0018:
+      verdict: questionable
+      confidence: high
+      reasoning: The query asks about how well models perform on memory retrieval
+        benchmarks (i.e., performance results/scores), but the KU addresses the lack
+        of unified evaluation criteria, which is about evaluation methodology gaps
+        rather than actual performance metrics or results.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 25
+  Q34:
+    PKU-0001:
+      verdict: invalid
+      confidence: high
+      reasoning: The source text provided does not mention ChatGPT's Memory feature
+        or the year 2024 at all. The text discusses LLM agents and memory architectures
+        in general terms but contains no information about OpenAI's specific product
+        feature that the KU claims.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 2
+    PKU-0002:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about claims regarding the insufficiency of existing
+        taxonomies of agent memory, but this KU addresses a completely different topic
+        - the capability of AI memory to form user profiles. The source text discusses
+        memory's value and functions, not any critique of existing taxonomies.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 3
+    PKU-0003:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about claims regarding the insufficiency of existing
+        taxonomies of agent memory, but the KU describes a well-established fact about
+        human short-term memory capacity. The source text discusses foundational cognitive
+        psychology models, not critiques of existing AI agent memory taxonomies.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 5
+  Q35:
+    PKU-0012:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about evidence that KV cache storage optimisation
+        methods preserve performance, but the KU is about Zep's graph-based retrieval
+        implementation. Additionally, the source text does not mention Zep, Graphiti,
+        or KV cache optimisation at all - it discusses memory retrieval architectures
+        in general terms.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 18
+    PKU-0034:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about KV cache storage optimization methods preserving
+        performance, which is a specific technical approach related to transformer
+        memory/attention mechanisms. The source text discusses dialogue agent memory
+        systems (episodic, semantic, procedural memory types) in the ENGRAM project,
+        which is an entirely different domain and has nothing to do with KV cache
+        optimization.
+      ku_label: ''
+      source_used: 2602.05665v1.pdf, 1 Day Ago, page 18
+  Q36:
+    PKU-0004:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about the literature's confidence in prompt-based
+        methods versus meta-learning for parametric editing. The KU discusses LLM
+        memory characteristics (accuracy vs. coherent behavior), which is completely
+        unrelated to parametric editing methods or their comparative performance.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 7
+    PKU-0013:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about confidence in literature regarding prompt-based
+        methods vs meta-learning for parametric editing. The KU describes Heat score
+        calculation factors for memory consolidation, which is an entirely unrelated
+        topic that does not address the comparison between prompt-based and meta-learning
+        approaches.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 19
+  Q37:
+    PKU-0020:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about the claim that AI memory differs fundamentally
+        from biological memory. The KU defines a technical metric (Update Accuracy)
+        for evaluating AI memory systems, which does not address any comparison between
+        AI and biological memory mechanisms.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 27
+    PKU-0043:
+      verdict: invalid
+      confidence: high
+      reasoning: The KU is about 2WikiMultiHopQA benchmarking multi-hop QA, but the
+        query asks about whether memory mechanisms in AI agents differ fundamentally
+        from biological memory. The source text is a table of memory-related benchmarks
+        and datasets, and does not discuss biological memory or comparisons between
+        AI and biological memory systems at all.
+      ku_label: ''
+      source_used: 2505.00675v3.pdf, DISTINCT, page 50
+  Q38:
+    PKU-0001:
+      verdict: invalid
+      confidence: high
+      reasoning: The source text provided does not mention OpenAI's ChatGPT Memory
+        feature or the year 2024 at all. The KU claims specific information about
+        ChatGPT's Memory feature that is not present in this source passage, so the
+        source text cannot validate this KU as an answer to the query about fragmented
+        understanding of agent memory.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 2
+    PKU-0002:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about evidence for fragmented understanding of agent
+        memory in the community, which is a meta-question about the state of research.
+        The KU discusses a technical capability of AI memory (forming user profiles),
+        which does not address whether the community's understanding is fragmented.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 3
+    PKU-0003:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about evidence for fragmented understanding of agent
+        memory in the research community. The KU describes a fact about human short-term
+        memory capacity, which is foundational background information, not evidence
+        about the state of community understanding or fragmentation in the field.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 5
+  Q39:
+    PKU-0016:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about fusion methods in multi-modal memory coordination
+        and cross-modal integration, but the KU discusses latent representation compression
+        in multi-agent systems for agent collaboration and inference. The source text
+        covers agent communication paradigms (dynamic allocation, implicit communication,
+        latent representations) with no mention of multi-modal fusion or cross-modal
+        integration.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 23
+  Q40:
+    PKU-0002:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about how well-established the claim is regarding
+        AI memory volume being far greater than in humans. The KU addresses user profile
+        formation, which is unrelated to comparative memory volume between AI and
+        humans. The source text does not discuss memory volume comparisons at all.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 3
+    PKU-0021:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about the establishment of a claim regarding memory
+        volume differences between AI agents and humans, but the KU discusses TOFU's
+        Truth Ratio metric for verifying memory erasure - a completely unrelated technical
+        methodology that does not address comparative memory volumes at all.
+      ku_label: ''
+      source_used: Survey_of_Memory_SSRN.pdf, Introduction, page 28
+    PKU-0043:
+      verdict: invalid
+      confidence: high
+      reasoning: The query asks about the claim that memory volume in AI agents is
+        far greater than in humans, but the KU discusses 2WikiMultiHopQA benchmarking
+        multi-hop QA - a completely unrelated topic. The source text contains a table
+        of memory benchmarks for AI agents but makes no comparison to human memory
+        volume whatsoever.
+      ku_label: ''
+      source_used: 2505.00675v3.pdf, DISTINCT, page 50

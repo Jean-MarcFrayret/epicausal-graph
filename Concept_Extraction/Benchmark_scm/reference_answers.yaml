@@ -1,0 +1,629 @@
+# SCM LLM-judge references. Source: PI J.-M. Frayret's 25 model answers.
+# Trims vs the human key (which stays the docx, untouched): Q18/Q19 drop
+# specific statistics NOT in the 21-paper corpus; Q21-Q25 rubrics -> prose.
+Q01:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: What is the bullwhip effect in supply chains?
+  reference: >-
+    Definition: The bullwhip effect is the amplification of demand or order variability as one moves upstream—from
+    customers to retailers, distributors, manufacturers, and suppliers. Relatively small changes in final-customer
+    demand can generate progressively larger changes in replenishment orders because each echelon reacts
+    to the orders it receives rather than directly to consumption. It is therefore a distortion and amplification
+    of demand information across supply-chain echelons, normally in the downstream-to-upstream direction.
+    Consequences include excess inventory followed by shortages, unstable production and capacity use,
+    poor service, expediting and overtime, higher logistics costs, and obsolescence or waste. A common
+    measure is the bullwhip ratio, Var(orders) / Var(demand); a value above 1 indicates amplification.
+    The numerator and denominator must refer to a clearly specified product, firm, echelon, period, and
+    aggregation level. Example: a 5% increase in consumer demand may induce a retailer to order 10% more,
+    a distributor 20% more, and a manufacturer to raise production by 30%. Key distinction: ordinary demand
+    variability originates in the market; bullwhip is variability created or amplified by supply-chain
+    decisions, policies, delays, and behavioral responses.
+  type: WHAT
+Q02:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: What are the main causes of the bullwhip effect?
+  reference: >-
+    The four classic causes are demand-signal processing, order batching, price fluctuations, and rationing
+    or shortage gaming. Later research adds operational, informational, incentive, and behavioral causes.
+    Demand forecast updating: each echelon forecasts from incoming orders; forecast revisions, safety-stock
+    changes, and inventory corrections magnify the original demand movement. Order batching: fixed order
+    or setup costs, truckload economies, minimum quantities, and periodic reviews turn smooth consumption
+    into intermittent large orders. Price fluctuations: promotions and temporary discounts encourage forward
+    buying, so orders reflect deal timing rather than current consumption. Rationing and shortage gaming:
+    buyers inflate orders when they expect proportional allocation, then cancel or reduce them when supply
+    recovers. Lead times: long or uncertain lead times enlarge the forecast horizon, pipeline stock, and
+    corrective response, usually increasing amplification. Additional contributors include delayed or
+    poor-quality information, limited point-of-sale visibility, local optimization, misaligned incentives,
+    capacity constraints, product returns, duplicate orders, and behavioral overreaction or underweighting
+    of pipeline inventory. These causes interact: for example, long lead times intensify forecast updating
+    and shortage gaming, while promotions can synchronize batching.
+  type: WHAT
+Q03:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: What is supply chain resilience and what are its key elements?
+  reference: >-
+    Supply chain resilience is the network’s capability to prepare for, withstand, respond to, recover
+    from, and adapt after disruptions while maintaining or restoring required performance. It concerns
+    performance before, during, and after an adverse event—not the absence of disruption. Its temporal
+    capabilities are anticipation and preparedness, resistance or absorption, response, recovery, and
+    adaptation or transformation. Important enablers include visibility, risk awareness, contingency planning,
+    collaboration, rapid decision-making, sourcing and production flexibility, alternative logistics routes,
+    and selectively designed redundancy such as backup suppliers, buffers, or reserve capacity. Robustness
+    means continuing to perform with little change; recovery means returning to an acceptable level; adaptability
+    means learning and changing the system after the event. Possible metrics include time-to-survive,
+    time-to-recover, recovery rate, and the cumulative service-loss area. Resilience should be assessed
+    at network level and tailored to the disruption. Redundancy and flexibility can improve resilience
+    but may impose cost or efficiency trade-offs in normal conditions.
+  type: WHAT
+Q04:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: What is sustainable supply chain management?
+  reference: >-
+    Sustainable supply chain management integrates environmental, social, and economic objectives into
+    material, information, and financial flows across the supply chain. Its scope extends beyond the focal
+    firm to suppliers, operations, logistics, customers, and often product use and end-of-life activities.
+    The three dimensions are environmental performance, social performance, and long-term economic viability—the
+    triple bottom line of people, planet, and profit. Practices include responsible sourcing and supplier
+    development; energy, water, waste, and emissions reduction; labor rights, health and safety, and ethical
+    conduct; eco-design; and reverse logistics, repair, reuse, remanufacturing, or recycling. An end-to-end
+    life-cycle perspective helps prevent burden shifting between countries, supplier tiers, environmental
+    media, or life-cycle stages. Traceability, audits, certification, and due diligence support this perspective.
+    Supply-chain Scope 3 emissions are often especially important because they can exceed emissions from
+    a firm’s own operations. Unlike green supply chain management, which is mainly environmental, sustainable
+    supply chain management explicitly integrates environmental, social, and economic outcomes while recognizing
+    trade-offs with cost, service, and resilience.
+  type: WHAT
+Q05:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: What types of contracts are used to coordinate supply chains?
+  reference: >-
+    Supply-chain contracts align decentralized incentives and allocate revenue, cost, inventory risk,
+    capacity risk, and demand risk. A coordinating contract induces the system-optimal decision while
+    allowing an acceptable division of profit. Wholesale-price contract: the retailer pays a fixed amount
+    per unit. It is simple but generally does not coordinate the standard newsvendor channel because of
+    double marginalization and misallocated inventory risk. Buyback or returns contract: the supplier
+    refunds part of the wholesale price for unsold units, reducing the retailer’s overage cost. Revenue-sharing
+    contract: the retailer pays a lower wholesale price and transfers a fraction of sales revenue to the
+    supplier. Quantity-flexibility contract: the buyer may revise, reduce, or return part of an initial
+    commitment within agreed limits. Sales-rebate contract: the supplier rewards sales above a threshold.
+    Quantity discounts and two-part tariffs change marginal incentives through price schedules or fixed
+    fees. Other forms include capacity-reservation or option contracts, cost-sharing agreements, service-level
+    and performance-based contracts, markdown money, and relational contracts. Coordination and profit
+    allocation are distinct. Even when parameters produce the efficient quantity, a fixed transfer or
+    parameter adjustment may be needed to satisfy participation constraints. Effectiveness also depends
+    on information asymmetry, risk aversion, bargaining power, enforcement, competition, and moral hazard.
+  type: WHAT
+Q06:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: What is postponement in supply chain design and when is it used?
+  reference: >-
+    Postponement strategically delays an irreversible product-differentiation, assembly, packaging, production,
+    or geographic-allocation decision until better demand information is available. Inventory is held
+    in a generic, common, or semi-finished form and customized or allocated closer to actual demand. The
+    main mechanism is risk pooling: aggregated demand for a common form is easier to forecast than demand
+    for every finished variant. It is most attractive when demand is uncertain, variants are numerous,
+    products share common components or processes, late customization is fast and economical, and customers
+    tolerate the response time. Forms include manufacturing or form postponement, assembly postponement,
+    packaging or labeling postponement, time postponement, and place postponement. Benefits include lower
+    finished-goods inventory and obsolescence, greater forecast aggregation, and better availability.
+    Costs may include flexible-process investment, higher unit or transport cost, and a final-stage capacity
+    bottleneck. Postponement moves the decoupling or order-penetration point closer to the customer; it
+    is not merely delaying work, but delaying commitment under uncertainty.
+  type: WHAT
+Q07:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: What metrics are used to measure supply chain performance?
+  reference: >-
+    No single metric is sufficient. Supply-chain performance is multidimensional and should be measured
+    end to end rather than optimized through isolated local indicators. Customer service: fill rate, on-time
+    delivery, order-cycle time, perfect-order rate, and stockout or backorder rate. Inventory: average
+    inventory, inventory turnover, days of supply, obsolescence, and shrinkage. Inventory turnover = annual
+    cost of goods sold / average inventory. Cost: total supply-chain cost and procurement, production,
+    inventory, warehousing, transportation, and cost-to-serve components. Time and responsiveness: supplier
+    lead time, order-fulfilment cycle time, and cash-to-cash cycle. Cash-to-cash = inventory days + receivable
+    days − payable days. Financial and asset performance: working capital, return on assets or invested
+    capital, revenue, margin, and total supply-chain profitability. Quality, planning, and operations:
+    defect and return rates, forecast error and bias, throughput, capacity utilization, schedule adherence,
+    productivity, and supplier reliability. Flexibility, resilience, and sustainability: volume or mix
+    flexibility, time-to-recover, service loss, greenhouse-gas emissions, energy and water use, waste,
+    safety, labor, and human-rights indicators. A balanced scorecard—such as SCOR’s reliability, responsiveness,
+    agility, cost, and asset-efficiency categories—should make trade-offs explicit and discourage improvement
+    of one metric at the expense of total-system performance.
+  type: WHAT
+Q08:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: What is the difference between supply chain risk management and supply chain resilience?
+  reference: >-
+    Supply chain risk management is a systematic process; supply chain resilience is a system capability
+    and resulting performance under disruption. Risk management identifies, assesses, prioritizes, treats,
+    and monitors exposures, typically aiming to reduce their probability or consequences through prevention,
+    mitigation, transfer, or contingency planning. Resilience is the capability to absorb, respond to,
+    recover from, and adapt to disruptions, including events that were not predicted accurately. Risk-management
+    methods include risk registers, supplier audits, probability-impact assessments, scenario analysis,
+    and mitigation plans. Resilience enablers include visibility, agility, flexibility, redundancy, collaboration,
+    and learning. The concepts overlap: risk management supports prevention and preparedness, while resilience
+    recognizes that some disruptions will occur despite those efforts and emphasizes response, recovery,
+    and adaptation. They are complementary rather than competing concepts. Resilience is especially important
+    for ambiguous, cascading, or low-probability/high-impact events and should often be evaluated at network
+    and performance-system levels.
+  type: WHAT
+Q09:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: Why does demand forecast updating amplify order variability upstream in a supply chain?
+  reference: >-
+    Each echelon often observes the orders of its downstream customer rather than final consumption and
+    interprets new orders as evidence about future demand. When recent demand rises, the echelon raises
+    its forecast and orders both the amount needed for higher expected demand and extra units to restore
+    target cycle stock, safety stock, and pipeline inventory. Because lead-time demand covers several
+    future periods, a forecast change can affect multiple periods of required stock. Longer lead times
+    generally enlarge this correction. Under order-up-to logic, orders equal current demand plus the change
+    in the target inventory position: Oₜ = Dₜ + (Sₜ − Sₜ₋₁). A moving target therefore makes orders more
+    variable than demand. The next upstream echelon observes this already amplified signal and repeats
+    the process—effectively forecasting a forecast. Point-of-sale visibility can remove some repeated
+    signal processing, but it does not automatically eliminate amplification caused by inventory policies,
+    lead times, parameter choices, or behavioral overreaction.
+  type: WHY
+Q10:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: Why does order batching contribute to the bullwhip effect?
+  reference: >-
+    Order batching converts relatively smooth consumption into alternating periods of no orders and large
+    orders, so upstream suppliers observe a more variable signal than actual sales. Batching is encouraged
+    by fixed administrative or setup costs, full-truckload economies, minimum order quantities, periodic
+    review systems, and end-of-period targets. If customers’ ordering cycles coincide, synchronized peaks
+    amplify the variability and can be mistaken for a persistent market increase. Smaller lot sizes, lower
+    setup and transaction costs, electronic ordering, more frequent deliveries, and staggered ordering
+    cycles can reduce batching. Batching illustrates a local-versus-system trade-off: consolidation may
+    lower transport or processing cost for one firm while increasing upstream inventory, capacity, and
+    production instability.
+  type: WHY
+Q11:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: Why does information sharing reduce the bullwhip effect?
+  reference: >-
+    Information sharing gives upstream members direct access to downstream sales, inventory, forecasts,
+    promotions, or capacity information instead of forcing them to infer market demand solely from replenishment
+    orders. This reduces repeated forecast updating, misinterpretation of distorted orders, and uncertainty
+    about inventory, shortages, and goods already in the pipeline. Common information can synchronize
+    forecasting, replenishment, production, and capacity decisions, reducing unnecessary safety-stock
+    corrections and order oscillations. Mechanisms include point-of-sale sharing, collaborative planning,
+    forecasting and replenishment (CPFR), continuous replenishment, and vendor-managed inventory (VMI).
+    Information must be timely, accurate, sufficiently granular, interpretable, trusted, and incorporated
+    into decisions. Biased forecasts may be less valuable than underlying sales and inventory data. Information
+    availability is not the same as coordination. Bullwhip can persist under full visibility because of
+    batching, promotions, capacity limits, behavioral biases, or misaligned incentives; sharing data therefore
+    mitigates rather than necessarily eliminates the effect.
+  type: WHY
+Q12:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: Why do rationing and shortage gaming distort demand signals in supply chains?
+  reference: >-
+    When a supplier allocates scarce stock in proportion to orders, buyers have an incentive to request
+    more than they genuinely need. Inflated, duplicate, or strategic orders no longer represent market
+    demand. The supplier may misread them as a lasting surge and expand procurement, production, or capacity
+    excessively. When availability improves, buyers cancel or sharply reduce exaggerated orders, creating
+    an artificial collapse after the artificial peak. The behavior may be individually rational under
+    a poor allocation rule but collectively damaging, producing phantom demand and unstable investment
+    and production decisions. Allocation based on historical sales or verified consumption, credible commitments,
+    reservation or priority contracts, carefully designed cancellation rules, and transparent capacity
+    information can reduce gaming. Shortage gaming differs from final-consumer panic buying, although
+    the two mechanisms may reinforce the same upstream distortion.
+  type: WHY
+Q13:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: Why do organizational barriers lead to poor supply chain inventory performance?
+  reference: >-
+    Organizational silos cause purchasing, sales, production, logistics, and finance to optimize different
+    objectives without ownership of end-to-end inventory performance. Purchasing may seek volume discounts,
+    production long stable runs, sales maximum availability and promotions, logistics full loads, and
+    finance low working capital. Each choice may improve a local metric while raising total inventory
+    or shortages elsewhere. Poor communication, incompatible systems, weak master data, and forecast bias
+    create inconsistent plans and duplicated safety stocks. Fragmented decision rights, slow escalation,
+    mistrust, and incentives based on shipments into the channel rather than final consumption create
+    excess stocks in some locations and shortages in others. Shared metrics, aligned incentives, common
+    data, cross-functional sales and operations planning or integrated business planning, executive sponsorship,
+    and end-to-end process ownership are typical remedies. Technology improves visibility, but it cannot
+    by itself resolve governance, accountability, incentive, or trust problems.
+  type: WHY
+Q14:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: How do buyback contracts induce a retailer to order the supply-chain-optimal quantity?
+  reference: >-
+    In the standard newsvendor setting, a retailer pays wholesale price w, sells at price p, and bears
+    the loss on unsold inventory. Under a simple wholesale-price contract, the retailer normally orders
+    less than the integrated supply-chain optimum. A buyback contract promises refund b for each unsold
+    unit. This lowers the retailer’s effective overage cost, transfers part of the inventory risk to the
+    supplier, and induces a larger order. With zero retailer salvage value, the retailer’s critical fractile
+    is F(Qᴿ*) = (p − w) / (p − b). If production cost is c and system salvage value is v, the integrated
+    critical fractile is F(Qˢᶜ*) = (p − c) / (p − v). Choosing w and b so that these fractiles are equal
+    makes the retailer select the system-optimal quantity. A family of parameter combinations can coordinate
+    quantity; the combination or an added fixed transfer determines the division of expected profit. Both
+    parties must satisfy participation constraints. Practical complications include returns and handling
+    costs, damage and moral hazard, retailer effort and markdown choices, multiple retailers, salvage-market
+    competition, and environmental costs. The contract does not eliminate risk; it reallocates risk and
+    changes marginal incentives so decentralized ordering can reproduce the integrated decision.
+  type: WHY
+Q15:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: Why do disruptions propagate through a supply chain as a ripple effect?
+  reference: >-
+    Supply chains are interconnected networks: the output of one node is an input to others, so a local
+    failure can cascade across firms, tiers, transport links, and regions. A disrupted supplier, facility,
+    route, or information system constrains downstream production and delivery. Limited inventory, capacity,
+    substitutability, and sourcing alternatives allow the shortage to spread. Firms react by rescheduling,
+    reallocating inventory, changing orders, switching suppliers, or competing for scarce logistics and
+    capacity. These actions affect additional firms and may create secondary bottlenecks. Propagation
+    can move downstream, upstream, or laterally and may be nonlinear: hidden common suppliers, hubs, long
+    lead times, low visibility, lean buffers, and tight capacity can make total impact much larger than
+    the initial loss. Network mapping, multi-tier visibility, time-to-survive and time-to-recover analysis,
+    flexible substitution, backup capacity, and selective inventory buffers can reduce propagation. The
+    ripple effect concerns cascading disruption consequences; the bullwhip effect concerns amplification
+    of order variability. They are distinct, although disruption responses can trigger bullwhip.
+  type: WHY
+Q16:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: How well-established is the claim that the bullwhip effect is present in aggregate industry-level
+    data?
+  reference: >-
+    Assessment: The claim is well established only in the limited sense that bullwhip occurs in some aggregate
+    industry data; it is not established as a universal or economy-wide regularity. Industry studies often
+    compare the variability of material inflows or production with sales. This enables broad analysis
+    but imperfectly represents the original echelon-to-echelon comparison of orders. Cachon, Randall,
+    and Schmidt (2007) found bullwhip broadly in U.S. wholesale industries, but generally not in retail
+    or most manufacturing industries. Classification was sensitive to seasonality: many more industries
+    exhibited amplification after seasonal variation was removed. Results also depend on industry, echelon,
+    period, aggregation level, inventory accounting, outsourcing, and measurement method. Aggregation
+    can conceal firm- or product-level amplification because smoothing and amplification across entities
+    may offset one another. Thus, absence in industry totals does not imply absence in the underlying
+    supply chains. Conclusion: bullwhip is a possible and frequently observed phenomenon, particularly
+    in wholesale and in firm-level studies, but aggregate data do not support the claim that every industry
+    exhibits it.
+  type: HOW-SURE
+Q17:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: How strong is the evidence that information sharing mitigates the bullwhip effect?
+  reference: >-
+    Assessment: Analytical, simulation, and controlled-experimental evidence is strong; field evidence
+    is supportive but more heterogeneous and less decisive about causality. Models show that visibility
+    into end demand, inventories, and pipelines can reduce repeated forecasting and order-signal distortion,
+    but benefits depend on the demand process, lead times, forecasting rule, and replenishment policy.
+    Simulation studies generally find that timely, accurate information reduces variance amplification,
+    although it rarely eliminates bullwhip. Controlled experiments find that downstream demand or inventory
+    visibility can reduce oscillations, especially upstream, while also showing that behavioral biases
+    may preserve bullwhip under full information. Field studies of electronic linkages and programs such
+    as CPFR, continuous replenishment, and VMI are broadly supportive, but direction of information flow,
+    implementation selection, and simultaneous changes in decision rights make the effect of information
+    alone difficult to isolate. Sharing does not correct every cause: batching, promotions, capacity constraints,
+    gaming, and incentive misalignment may remain. Conclusion: information sharing is a well-supported
+    mitigation mechanism, not an automatic cure. Its practical impact depends on information quality,
+    interpretation, decision integration, incentives, and context.
+  type: HOW-SURE
+Q18:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: How settled is the claim that sustainable supply chain practices improve firm performance?
+  reference: >-
+    Assessment: Substantial evidence supports a positive average association, but a universal or strictly
+    causal win–win claim is not settled. Firm performance must be separated into environmental, social,
+    operational, innovation, market or reputational, accounting, and financial outcomes. Practices are
+    heterogeneous: supplier development, environmental purchasing, eco-design, labor initiatives, emissions
+    reduction, and circularity need not affect every outcome in the same way. Meta-analytic evidence reports
+    positive average relationships across several performance dimensions, while also identifying moderators
+    and differences among upstream, internal, and downstream practices. Benefits depend on implementation
+    quality, time horizon, industry, regulation, firm size, geography, customer response, and complementary
+    capabilities. Short-term compliance or investment cost can coexist with longer-term efficiency, innovation,
+    risk, and reputation benefits. Many studies are observational or self-reported and remain vulnerable
+    to reverse causality, common-method bias, selection effects, publication bias, and inconsistent definitions.
+    Conclusion: the balance of evidence is favorable—especially for environmental and operational outcomes—but
+    no evidence supports the guarantee that every sustainability practice improves every firm’s financial
+    performance.
+  type: HOW-SURE
+Q19:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: How confident is the literature that vendor-managed inventory reduces demand distortion?
+  reference: >-
+    Assessment: Confidence in the mechanism is moderate to strong, but confidence that VMI always reduces
+    measured bullwhip in practice is lower. Under VMI, the supplier observes downstream sales and inventory
+    and assumes replenishment responsibility. Decision transfer—not data sharing alone—is the defining
+    feature. VMI can remove a separate downstream ordering decision and reduce repeated forecasting, batching,
+    and some shortage gaming. Analytical and simulation studies generally predict lower order or inventory
+    variability under suitable policies. Field evidence supports inventory and stockout benefits but is
+    smaller and more context-specific. Field studies report reductions in inventory and stockouts and
+    some reduction in downstream inventory variability; the latter is related to, but not identical to,
+    a direct order-variance bullwhip measure. Performance depends on data quality, supplier replenishment
+    competence, lead times, service targets, demand patterns, capacity, incentives, and trust. Selection
+    bias limits broad causal interpretation. Poorly designed VMI can merely shift inventory or risk upstream,
+    and supplier objectives may not coincide with retailer or total-chain objectives. Conclusion: VMI
+    is a credible conditional intervention with stronger analytical than broad causal field evidence;
+    it is not a universal cure for demand distortion.
+  type: HOW-SURE
+Q20:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: How confident is the literature that quantitative planning models can adequately represent real-world
+    supply chain uncertainty?
+  reference: >-
+    Assessment: Confidence should be cautious and purpose-specific. Models can represent selected uncertainties
+    usefully, but they are not comprehensive replicas of real supply chains. Stochastic programming, robust
+    and distributionally robust optimization, simulation, Monte Carlo analysis, scenario and stress testing,
+    fuzzy methods, system dynamics, and agent-based models help structure decisions, compare policies,
+    and quantify trade-offs. Every method encodes assumptions about probability distributions, scenarios,
+    parameter ranges, behavior, network structure, or recovery. Optimization also trades realism against
+    solvability and interpretability. Real systems contain deep uncertainty, structural breaks, behavioral
+    adaptation, network cascades, rare events, data limitations, and changing technologies or regulations
+    that may not be inferable from historical data. A model may be adequate for a defined decision without
+    being descriptively complete. Adequacy should be demonstrated through out-of-sample tests, sensitivity
+    analysis, stress scenarios, expert review, comparison with operations, and monitoring and recalibration
+    after deployment. Hybrid approaches combining optimization, simulation, digital twins, qualitative
+    scenarios, and human expertise can improve robustness, but do not remove model risk. Conclusion: quantitative
+    models are valuable decision aids whose fitness must be validated for a stated purpose; the literature
+    does not justify confidence that they universally or exhaustively capture real-world supply-chain
+    uncertainty.
+  type: HOW-SURE
+Q21:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: Why does it make sense for a manufacturer to collaborate with its distributors, and what aspects
+    of its business could be improved through such collaboration?
+  reference: >-
+    A manufacturer and its distributors are interdependent but, decentralized, decide from different information
+    and incentives; collaboration aligns them. Distributors sit close to customers, so collaborating gives
+    the manufacturer better visibility into point-of-sale demand, local conditions, inventory, promotions,
+    and competitor activity. Mechanisms include shared sales and inventory data, joint forecasting, collaborative
+    planning, vendor-managed or continuous replenishment, coordinated promotions, and aligned service
+    targets. Improvements follow: better forecast accuracy; lower bullwhip and duplicated safety stock;
+    sharper production, capacity, procurement, and workforce planning; higher availability with fewer
+    stockouts, overstocks, expedites, and obsolete units; logistics gains (consolidation, delivery scheduling,
+    inventory positioning, returns and reverse logistics); and commercial gains (promotion and assortment
+    planning, smoother launches, local adaptation, faster feedback). Collaboration should raise total-chain
+    performance and create value, not merely shift cost, inventory, or risk onto distributors.
+  type: EXPLORATORY
+Q22:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: A firm is experiencing large swings in production volume that its actual customer demand doesn't
+    justify. What could be causing this, and what should it do about it?
+  reference: >-
+    The pattern suggests demand amplification or a bullwhip-type problem, though production swings alone
+    do not prove bullwhip and may also reflect capacity, supply, or scheduling constraints. Diagnosis
+    compares final-customer demand with orders, shipments, backlog, inventories, and supplier orders over
+    time and across echelons to see whether variability grows upstream. Likely causes: demand-signal processing
+    (forecasting from incoming orders, repeated updates, safety-stock and inventory-position corrections);
+    order batching and synchronization (minimum quantities, campaign runs, setup or transport economics,
+    periodic review, period-end incentives); promotions and forward buying; rationing and shortage gaming;
+    duplicate orders; long or variable lead times; poor data; local incentives; behavioral overreaction.
+    Alternative explanations (seasonality, mix aggregation, capacity outages, shortages, quality problems,
+    deliberate smoothing) should be checked. Remedies are cause-specific: point-of-sale and inventory
+    visibility, one agreed demand signal, better forecasting and parameter governance, shorter lead times
+    and smaller lots, lower setup costs, de-synchronized ordering, coordinated promotions and allocation.
+    Stabilize replenishment rather than blindly smooth production, and measure results with demand vs
+    order/production variance, forecast bias, inventory, backlog, service, and total cost.
+  type: EXPLORATORY
+Q23:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: What trade-offs should a company weigh when deciding how much inventory to hold and where to
+    hold it in its supply chain?
+  reference: >-
+    The core trade-off: more inventory generally improves availability and disruption protection but raises
+    capital, storage, insurance, handling, shrinkage, obsolescence, markdown, and environmental costs.
+    Inventory roles (cycle, safety, pipeline, seasonal/anticipation, decoupling, strategic disruption
+    buffers) have different drivers and remedies. The service-cost balance depends on demand and lead-time
+    uncertainty, target service level, shortage cost, replenishment frequency, and forecast error. On
+    location: centralized inventory pools risk and lowers aggregate safety stock, while decentralized
+    inventory sits near customers for faster response and local availability; echelon positioning trades
+    pooled, obsolescence-resistant upstream generic stock against fast but product- and location-specific
+    downstream finished stock. Postponement and the push-pull (order-penetration) point let a firm delay
+    differentiation where commonality and late customization pool uncertainty. Transport and production
+    effects (consolidation, shipment frequency, expediting, minimum quantities, setup economics, supplier
+    lead times) and risk/resilience factors (disruption duration, time-to-survive vs time-to-recover,
+    supplier concentration, substitutability, correlated risks, backup capacity) also weigh in. Optimize
+    total-system performance, not inventory at one node; moving stock, ownership, or shortage risk elsewhere
+    is not necessarily an improvement.
+  type: EXPLORATORY
+Q24:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: How should a supply chain manager prepare for disruptions, and how does that differ from managing
+    ordinary demand variability?
+  reference: >-
+    Ordinary demand variability is recurring stochastic fluctuation handled through forecasting, safety
+    stock, capacity, and replenishment policies; disruptions are events that impair supply-chain structure,
+    capacity, flow, or information and may be rare, prolonged, correlated, and cascading. Preparation
+    maps critical products, facilities, suppliers, sub-tier dependencies, transport lanes, utilities,
+    information systems, and common-cause exposures; prioritizes disruption scenarios by likelihood, impact,
+    velocity, duration, detectability, and interdependence while acknowledging deep-uncertainty events;
+    and measures exposure with time-to-survive, time-to-recover, service-loss profiles, and critical-customer
+    requirements. Layered measures span prevention; absorption via targeted buffers or reserve capacity;
+    response via alternatives and rapid decisions; recovery plans; and post-event learning. Enablers include
+    visibility and warning systems, multi-tier communication, decision rights, crisis teams, escalation
+    triggers, preapproved playbooks, qualified alternate suppliers, interchangeable materials, flexible
+    production, backup routes, and financial or contractual reserves, tested through scenarios, simulations,
+    drills, and supplier exercises. The distinction: routine variability relies on estimated distributions
+    and repeatable policies, whereas disruptions require scenario thinking, contingency options, network
+    coordination, and resilience under structural breaks.
+  type: EXPLORATORY
+Q25:
+  gold_ids: []
+  model: jm-frayret (human key) + claude-trim (Q18/Q19 corpus-bound; Q21-25 prose)
+  query: If a company wants to make its supply chain more sustainable, what levers does the literature
+    suggest, and how well-supported are they?
+  reference: >-
+    Sustainable supply-chain performance spans environmental, social, and economic dimensions and calls
+    for an end-to-end, life-cycle perspective rather than a focal-firm focus. Start with materiality and
+    a baseline: map the multi-tier chain; measure emissions, energy, water, waste, and labor/human-rights
+    risks (including Scope 3 where material); find hotspots. Levers span upstream (sustainable purchasing,
+    supplier codes, traceability, audits, supplier development, responsible sourcing); internal/operational
+    (resource and energy efficiency, renewable energy, cleaner production, waste reduction, process redesign);
+    product/design (life-cycle assessment, eco-design, material substitution, durability, repairability,
+    reduced packaging, postponement where it cuts waste); logistics/network (modal shift, load and route
+    optimization, lower-emission transport, facility location, decarbonized warehousing); circular/end-of-life
+    (reuse, repair, refurbishment, remanufacturing, recycling, take-back, reverse logistics, circular
+    models); and social/governance (living wages, health and safety, transparency, credible standards).
+    On evidence: meta-analyses show a substantial positive average association between green/sustainable
+    practices and environmental, operational, market, and accounting performance, but effects are heterogeneous
+    and do not guarantee a causal payoff for every practice or firm; environmental and operational outcomes
+    are better supported than universal short-term financial gains, and evidence on social practices,
+    biodiversity, circularity at scale, and emerging technologies is less mature. Much evidence is observational
+    or self-reported, vulnerable to reverse causality, selection, common-method and publication bias,
+    inconsistent definitions, and weak lower-tier measurement.
+  type: EXPLORATORY
+
+Q26:
+  gold_ids: []
+  model: jm-frayret (validated skeleton key) + claude-trim (Q26-33 prose)
+  query: What is the purpose of holding inventory in a supply chain?
+  reference: 'Inventory exists to reconcile mismatches between supply and demand across a supply chain,
+    and the corpus identifies several distinct purposes. First, decoupling: inventory separates successive
+    stages so they need not operate in lockstep, letting each plan around a decoupling point rather than
+    react instantly to the next (echelon inventory; assemble- and configure-to-order structures). Second,
+    buffering: safety or buffer stock protects against demand and supply uncertainty, absorbing variability
+    so service is maintained despite unpredictable orders or lead times. Third, cycle stock: ordering,
+    producing, or shipping in batches to exploit economies of scale creates inventory held between replenishments.
+    Fourth, smoothing: stock lets production stay steadier than variable demand, and postponement positions
+    inventory in generic form to reduce the variance that must be buffered before differentiation. In
+    short, inventory decouples stages, buffers uncertainty, enables scale economies, and smooths flow.
+    The corpus supports these functional roles rather than prescribing specific order quantities or economic-order
+    formulas.'
+  type: WHAT
+Q27:
+  gold_ids: []
+  model: jm-frayret (validated skeleton key) + claude-trim (Q26-33 prose)
+  query: What are the main functions of inventory in a supply chain, and what roles do they play?
+  reference: 'The corpus supports several inventory functions, each playing a distinct role, and an answer
+    should itemize them. Decoupling stock separates adjacent stages at a decoupling point so upstream
+    forecast-driven operation and downstream order-driven operation need not be synchronized (echelon
+    inventory). Safety (buffer) stock absorbs demand and supply uncertainty, protecting service levels
+    and production continuity against variability and lead-time risk. Cycle stock arises from ordering
+    or producing in batches to capture economies of scale, and is held between replenishments. Pipeline
+    (in-transit) stock covers demand over replenishment lead times and grows with longer or more variable
+    lead times. Anticipation stock builds ahead to smooth seasonal or predictable demand peaks. Finally,
+    postponement acts as a placement lever: holding inventory in generic form and differentiating late
+    reduces the variance any single stock-keeping unit must buffer. Each function trades holding cost
+    for a specific benefit—independence, protection, scale, coverage, smoothing, or variance reduction—so
+    effective policy positions the right type of stock at the right stage.'
+  type: WHAT
+Q28:
+  gold_ids: []
+  model: jm-frayret (validated skeleton key) + claude-trim (Q26-33 prose)
+  query: Why is order batching considered a trade-off, and what exactly is being traded off?
+  reference: 'Order batching is a trade-off because the practice that lowers one cost raises another.
+    On the benefit side, ordering or producing in larger, less frequent batches spreads fixed ordering,
+    setup, and transport costs over more units, capturing economies of scale and reducing per-unit handling
+    cost. On the cost side, batching distorts the demand signal passed upstream: instead of ordering in
+    step with consumption, a stage accumulates demand and releases it in periodic lumps, so its orders
+    become far more variable than the underlying demand. This amplification is one of the classic causes
+    of the bullwhip effect (Lee et al.), and it propagates upstream, inflating inventory, capacity, and
+    service costs at successive echelons. The trade-off is therefore between ordering and handling economies
+    on one side and induced order variability—and its downstream inventory and service costs—on the other.
+    Larger batches cut ordering cost but worsen bullwhip; smaller, more frequent orders dampen bullwhip
+    but raise operational cost. The corpus supports this cost-versus-variability mechanism rather than
+    a specific optimal batch size.'
+  type: WHY
+Q29:
+  gold_ids: []
+  model: jm-frayret (validated skeleton key) + claude-trim (Q26-33 prose)
+  query: Why does a supply chain need buffer inventory for raw materials versus for finished goods, and
+    what does each buffer do?
+  reference: 'Buffer inventory does different jobs depending on where it sits, because the decoupling
+    point separates forecast-driven upstream operation from order-driven downstream operation. Raw-material
+    or component buffers face the supply side: they decouple production from procurement lead times and
+    inbound supply variability, so that a late or uneven delivery does not halt the line. Their role is
+    to protect production continuity and keep manufacturing running smoothly despite upstream uncertainty.
+    Finished-goods buffers face the demand side: they decouple production from customer demand variability,
+    absorbing swings in orders so that availability and service hold even when the plant produces at a
+    steadier rate than customers buy. Their role is to protect service. The two are complementary positions
+    in a multi-echelon system: the upstream buffer shields the firm from supply shocks, the downstream
+    buffer shields customers from production constraints, and together they let each stage operate against
+    its own uncertainty rather than passing disruption straight through.'
+  type: WHY
+Q30:
+  gold_ids: []
+  model: jm-frayret (validated skeleton key) + claude-trim (Q26-33 prose)
+  query: My customer demand is volatile. How can I be confident that the bullwhip effect is the cause
+    rather than genuine demand variability?
+  reference: 'Assessment: You can build reasonable confidence, but only conditionally, because the diagnosis
+    depends on measurement. The key distinction is that ordinary demand variability originates in the
+    market, whereas bullwhip is variability created or amplified by supply-chain decisions. The primary
+    diagnostic is the bullwhip ratio, Var(orders)/Var(demand), measured at your own echelon: a value above
+    1 indicates amplification beyond the demand you actually face. Concretely, compare the variability
+    of your orders to the variability of actual consumption or point-of-sale data for a specified product,
+    echelon, and period; if variability grows as one moves upstream, that points to amplification rather
+    than market-origin demand. It also helps to check for Lee''s four causes—forecast updating, order
+    batching, price promotions and forward buying, and rationing or shortage gaming. Importantly, these
+    estimates are sensitive to aggregation and specification (Bray and Mendelson), so confidence should
+    be stated as conditional on clean, disaggregated, echelon-specific data; with coarse or aggregated
+    data, do not over-claim certainty either way.'
+  type: HOW-SURE
+Q31:
+  gold_ids: []
+  model: jm-frayret (validated skeleton key) + claude-trim (Q26-33 prose)
+  query: I have heard conflicting claims about whether the bullwhip effect is real. How can I tell whether
+    my own organization is actually suffering from it?
+  reference: 'Assessment: The scholarly picture is genuinely mixed at the aggregate level but more settled
+    at the firm level, and that distinction is the key to your own case. Lee, Padmanabhan, and Whang (1997)
+    established the effect and its four operational causes. Cachon, Randall, and Schmidt (2007), however,
+    contest how prevalent it is in aggregate, industry-level data, finding it in wholesale but often not
+    in retail or most manufacturing. Bray and Mendelson (2012) find firm-level support and show that estimates
+    are sensitive to how data are aggregated over time and stages. The tension is therefore largely about
+    aggregation level rather than whether the phenomenon exists: industry statistics can mask amplification
+    present within individual supply chains. For your own organization, do not rely on the aggregate debate—diagnose
+    directly. Compute the bullwhip ratio at your echelon, comparing your order variability to actual consumption
+    variability with disaggregated, product- and period-specific data. Amplification that grows upstream
+    indicates you suffer from it, and the confidence you can claim scales with how clean and disaggregated
+    your data are.'
+  type: HOW-SURE
+Q32:
+  gold_ids: []
+  model: jm-frayret (validated skeleton key) + claude-trim (Q26-33 prose)
+  query: If my customer demand is volatile, should I have procurement minimize supply cost, or coordinate
+    with demand and production planning across the internal supply chain?
+  reference: 'The corpus points toward coordination, though not to the exclusion of cost discipline. Procurement
+    that minimizes only its own cost is a form of local optimization, and locally optimal decisions made
+    from partial information are among the recognized contributors to poor supply-chain performance and
+    to the bullwhip effect. Coordinating procurement with demand and production planning—supported by
+    information and forecast sharing—improves overall performance by aligning decisions that are otherwise
+    made from different incentives and different data (Cachon). This matters most precisely when demand
+    is volatile: coordination attacks the mechanisms (forecast updating, batching) that generate amplification,
+    whereas pure cost-minimization ignores them and can worsen the swings. The recommended direction is
+    therefore to coordinate, treating procurement cost as one objective within an aligned plan rather
+    than as a standalone target. Cost discipline still matters; the point is that chasing local procurement
+    savings in isolation tends to raise total-system cost when demand is variable, so it is not an either/or
+    in the extreme.'
+  type: EXPLORATORY
+Q33:
+  gold_ids: []
+  model: jm-frayret (validated skeleton key) + claude-trim (Q26-33 prose)
+  query: I manufacture semi-custom products for a niche market. Is sharing information with my suppliers
+    and customers actually a good idea, or is it as risky as it feels?
+  reference: 'Assessment: Sharing information is, on balance, worth doing—but your unease is well founded,
+    so the answer is conditional. The benefit is well supported: accurate information and forecast sharing
+    enables coordination, improves supply-chain performance, and reduces the demand distortion that drives
+    bullwhip (Cachon). The risk is equally real and recognized in the literature: sharing opens the door
+    to opportunistic behavior—most notably a partner sending a biased forecast to influence a supplier''s
+    capacity or inventory decisions. That tension is flagged as tentative but genuine, so it should be
+    treated as a live concern rather than paranoia. Your semi-custom, niche setting fits an assemble-
+    or configure-to-order regime, where sharing downstream configuration and demand information is exactly
+    where coordination tends to pay off. The calibrated recommendation is therefore yes—conditional on
+    the accuracy of what is shared, sufficient trust, and safeguards against opportunistic misuse. Because
+    the corpus is general to supply chains, this generalizes honestly to your niche without asserting
+    niche-specific findings the literature does not establish.'
+  type: EXPLORATORY

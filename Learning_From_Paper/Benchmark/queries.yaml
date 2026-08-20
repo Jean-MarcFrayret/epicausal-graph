@@ -1,0 +1,5831 @@
+queries:
+- id: Q01
+  type: WHAT
+  text: What is episodic memory in the context of AI agents?
+  gold_okus:
+  - OKU-0260
+  cross_paper: true
+  notes: ''
+  candidates:
+  - id: OKU-0260
+    score: 0.9296
+    match_type: embedding
+    run: Run_004
+    label: Episodic Memory in AI Agents
+    preview: A type of memory in AI agents that poses risks requiring study and mitigation.
+  - id: OKU-0209
+    score: 0.7993
+    match_type: embedding
+    run: Run_004
+    label: Single-Agent Memory Applications
+    preview: Applications where an individual AI agent uses independent long-term
+      memory to maintain persistent context, remember use
+  - id: OKU-0269
+    score: 0.7976
+    match_type: embedding
+    run: Run_008
+    label: Agent Memory
+    preview: A critical component in AI agents that involves structured, relational
+      representations enabling sophisticated reasoning,
+  - id: OKU-0255
+    score: 0.7948
+    match_type: embedding
+    run: Run_008
+    label: episodic memory
+    preview: A memory system that retains cross-interaction context and accumulated
+      gameplay experience.
+  - id: OKU-0044
+    score: 0.7947
+    match_type: embedding
+    run: Run_004
+    label: Memory Lifecycle
+    preview: A classification dimension examining the temporal span of memory in AI
+      agent systems, focusing on how long memory persis
+  - id: OKU-0261
+    score: 0.7908
+    match_type: embedding
+    run: Run_004
+    label: Memory in AI Agents
+    preview: A classification system for memory in AI agents, including taxonomy,
+      operations, topics, and future directions.
+  - id: OKU-0107
+    score: 0.7894
+    match_type: embedding
+    run: Run_007
+    label: Episodic and semantic memory
+    preview: A classification of memory systems into episodic (experience-based) and
+      semantic (general knowledge) components.
+  - id: OKU-0017
+    score: 0.7873
+    match_type: embedding
+    run: Run_008
+    label: AI Memory
+    preview: AI Memory refers to the mechanisms by which AI systems encode, organize,
+      and recall information from experience to impro
+  - id: OKU-0176
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_004
+    label: EpisodicGen
+    preview: Uses synthetic novels with controlled event metadata to test spatiotemporal
+      recall.
+  - id: OKU-0037
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_007
+    label: Reflective episodic
+    preview: Verbal self-critiques stored as episodic memory.
+  - id: OKU-0038
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_007
+    label: Episodic + reflective
+    preview: Combines episodic memory with reflective memory for autonomous planning.
+  - id: OKU-0109
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_007
+    label: Episodic buffer
+    preview: A component of working memory proposed to integrate information from
+      different sources.
+  - id: OKU-0024
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_008
+    label: Episodic Memory
+    preview: Records specific interactions, events, and experiences anchored in time,
+      such as decisions made during meetings.
+  - id: OKU-0158
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_008
+    label: Episodic Memory
+    preview: Chronological Sequences of Past Sessions.
+  - id: OKU-0178
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_008
+    label: Episodic Memory
+    preview: Captures time sequences and transient events, often represented through
+      hierarchical or temporal graph structures.
+  - id: OKU-0246
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_009
+    label: Episodic Memory Representation
+    preview: A method using episodic memory for long-form video understanding.
+  - id: OKU-0170
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_010
+    label: Episodic Memory
+    preview: Stores personally experienced events associated with specific temporal
+      and spatial contexts—the what, where, and when of
+  - id: OKU-0427
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_010
+    label: Human-inspired episodic memory
+    preview: Episodic memory for infinite context LLMs inspired by human mechanisms
+  max_corpus_sim: 0.7754
+  corpus_relevant: true
+- id: Q02
+  type: WHAT
+  text: What is semantic memory and how does it differ from episodic memory?
+  gold_okus:
+  - OKU-0057
+  - OKU-0285
+  - OKU-0374
+  - OKU-0794
+  - OKU-1360
+  - OKU-0532
+  cross_paper: true
+  notes: 'Gold updated 2026-06-07: added specific Semantic Memory KUs from Runs 007/008/009/010;
+    original gold only had parent concept OKU-0057 (Declarative Memory).'
+  candidates:
+  - id: OKU-0107
+    score: 0.8738
+    match_type: embedding
+    run: Run_007
+    label: Episodic and semantic memory
+    preview: A classification of memory systems into episodic (experience-based) and
+      semantic (general knowledge) components.
+  - id: OKU-0073
+    score: 0.8102
+    match_type: embedding
+    run: Run_007
+    label: Memory types
+    preview: Different types of memory (semantic, procedural, episodic) that are stressed
+      differently across domains, such as semanti
+  - id: OKU-0018
+    score: 0.8095
+    match_type: embedding
+    run: Run_007
+    label: Semantic memory
+    preview: Abstracted, de-contextualized knowledge derived from episodic records
+      through consolidation, often requiring explicit pr
+  - id: OKU-0039
+    score: 0.8015
+    match_type: embedding
+    run: Run_009
+    label: Semantic Memory
+    preview: Memory for facts and concepts about the world, formalized into structures
+      like knowledge graphs, relational tables, or i
+  - id: OKU-0169
+    score: 0.7971
+    match_type: embedding
+    run: Run_010
+    label: Declarative Memory
+    preview: 'Long-term storage for information that can be consciously accessed,
+      analyzed in terms of two major components: episodic '
+  - id: OKU-0171
+    score: 0.791
+    match_type: embedding
+    run: Run_010
+    label: Semantic Memory
+    preview: Retains general factual knowledge, concepts, and word meanings independent
+      of the specific occasion on which they were a
+  - id: OKU-0057
+    score: 0.7776
+    match_type: embedding
+    run: Run_010
+    label: Long-term Memory
+    preview: Memory updated episodically at task boundaries or continuously across
+      tasks, distinct from short-term memory.
+  - id: OKU-0038
+    score: 0.777
+    match_type: embedding
+    run: Run_009
+    label: Episodic Memory
+    preview: Storage of past experiences linked to temporal cues, events, dialogue
+      histories, and spatial contexts, dynamically evolv
+  - id: OKU-0176
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_004
+    label: EpisodicGen
+    preview: Uses synthetic novels with controlled event metadata to test spatiotemporal
+      recall.
+  - id: OKU-0255
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_004
+    label: Episodic Buffer
+    preview: A new component of working memory that integrates information from different
+      sources.
+  - id: OKU-0260
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_004
+    label: Episodic Memory in AI Agents
+    preview: A type of memory in AI agents that poses risks requiring study and mitigation.
+  - id: OKU-0017
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_007
+    label: Episodic memory
+    preview: Records of concrete experiences, including individual tool calls, conversation
+      turns, and environment observations, stor
+  - id: OKU-0037
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_007
+    label: Reflective episodic
+    preview: Verbal self-critiques stored as episodic memory.
+  - id: OKU-0109
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_007
+    label: Episodic buffer
+    preview: A component of working memory proposed to integrate information from
+      different sources.
+  - id: OKU-0024
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_008
+    label: Episodic Memory
+    preview: Records specific interactions, events, and experiences anchored in time,
+      such as decisions made during meetings.
+  - id: OKU-0055
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - semantic
+    run: Run_008
+    label: Semantic Retrieval
+    preview: A recall mechanism using embedding similarity, keyword matching, graph
+      traversal, or combinations to retrieve top-k rele
+  - id: OKU-0146
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - semantic
+    run: Run_008
+    label: Semantic Memory
+    preview: Stores general, decontextualized world knowledge and factual information.
+      Within the graph structure, this forms the sta
+  - id: OKU-0154
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - semantic
+    run: Run_008
+    label: Semantic Memory
+    preview: General Knowledge & Fact Information.
+  - id: OKU-0158
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_008
+    label: Episodic Memory
+    preview: Chronological Sequences of Past Sessions.
+  - id: OKU-0161
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - semantic
+    run: Run_008
+    label: Semantic Embedding Encoding
+    preview: Encoding sentences or paragraphs into dense vector representations using
+      models such as Sentence-BERT, transforming sema
+  - id: OKU-0177
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - semantic
+    run: Run_008
+    label: Semantic Memory
+    preview: Stores objective facts and conceptual relations, structured as a network
+      of (head entity, relation, tail entity) triples
+  - id: OKU-0178
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_008
+    label: Episodic Memory
+    preview: Captures time sequences and transient events, often represented through
+      hierarchical or temporal graph structures.
+  - id: OKU-0183
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - semantic
+    run: Run_008
+    label: Semantic Retrieval
+    preview: A retrieval paradigm that operates over extracted text or multimodal
+      chunks and their embeddings, supporting fuzzy match
+  - id: OKU-0152
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - semantic
+    run: Run_009
+    label: Semantic Internalization
+    preview: A process of integrating external knowledge into internal representations,
+      contrasted with brute-force scaling of contex
+  - id: OKU-0246
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_009
+    label: Episodic Memory Representation
+    preview: A method using episodic memory for long-form video understanding.
+  - id: OKU-0170
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_010
+    label: Episodic Memory
+    preview: Stores personally experienced events associated with specific temporal
+      and spatial contexts—the what, where, and when of
+  - id: OKU-0182
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - semantic
+    run: Run_010
+    label: Semantic Abstraction
+    preview: 'Transformation of raw dialogue fragments into higher-level semantic
+      representations to stabilize persona and preference '
+  - id: OKU-0256
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - semantic
+    run: Run_010
+    label: Semantic Summarization
+    preview: A lossy compression mechanism that distills the gist from lengthy interaction
+      logs, prioritizing global semantic coheren
+  - id: OKU-0257
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - semantic
+    run: Run_010
+    label: Incremental Semantic Summarization
+    preview: A paradigm using a temporal integration mechanism that continuously fuses
+      newly observed information with the existing s
+  - id: OKU-0258
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - semantic
+    run: Run_010
+    label: Partitioned Semantic Summarization
+    preview: A paradigm adopting a spatial decomposition mechanism, dividing information
+      into distinct semantic partitions and genera
+  - id: OKU-0267
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - semantic
+    run: Run_010
+    label: Semantic Knowledge Graph
+    preview: A graph extending semantic triplets with episodic information to capture
+      internal coherence and temporal data.
+  - id: OKU-0336
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - semantic
+    run: Run_010
+    label: Semantic Retrieval
+    preview: A strategy encoding queries and memory entries into a shared embedding
+      space, matching based on semantic similarity rath
+  - id: OKU-0348
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - semantic
+    run: Run_010
+    label: Semantic Anchoring
+    preview: Integrates vector similarity with entity- and discourse-level alignment.
+  - id: OKU-0427
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - episodic
+    run: Run_010
+    label: Human-inspired episodic memory
+    preview: Episodic memory for infinite context LLMs inspired by human mechanisms
+  max_corpus_sim: 0.7487
+  corpus_relevant: true
+- id: Q03
+  type: WHAT
+  text: What is procedural memory in LLM-based agents?
+  gold_okus:
+  - OKU-0051
+  - OKU-0056
+  - OKU-0081
+  cross_paper: true
+  notes: ''
+  candidates:
+  - id: OKU-0220
+    score: 0.8622
+    match_type: embedding
+    run: Run_009
+    label: Memory in LLM based Agents
+    preview: The aspect of memory management in large language model (LLM) agents,
+      focusing on representations, operations, and emerg
+  - id: OKU-0384
+    score: 0.8566
+    match_type: embedding
+    run: Run_010
+    label: Agent Memory Systems
+    preview: Memory management frameworks in LLM-based agents, ranging from heuristic/prompt-driven
+      designs to fully RL-driven system
+  - id: OKU-0096
+    score: 0.8477
+    match_type: embedding
+    run: Run_007
+    label: Generations of memory mechanisms in LLM agents
+    preview: 'Three distinct generations of memory approaches in LLM-based agents:
+      prompt-level compression, retrieval-augmented exter'
+  - id: OKU-0429
+    score: 0.8296
+    match_type: embedding
+    run: Run_010
+    label: Memp
+    preview: Exploring agent procedural memory
+  - id: OKU-0014
+    score: 0.8168
+    match_type: embedding
+    run: Run_007
+    label: Memory Module
+    preview: A component of LLM agents focused on decomposing, formalizing, and managing
+      memory for downstream performance.
+  - id: OKU-0059
+    score: 0.8138
+    match_type: embedding
+    run: Run_010
+    label: Agent Memory
+    preview: Maintains a persistent and self-evolving cognitive state that integrates
+      factual knowledge and experience; distinct from
+  - id: OKU-0001
+    score: 0.812
+    match_type: embedding
+    run: Run_009
+    label: Memory
+    preview: A core component of Large Language Model (LLM) based agents, enabling
+      persistent interactions, reasoning, multi-modal un
+  - id: OKU-0294
+    score: 0.8107
+    match_type: embedding
+    run: Run_009
+    label: Memory Topics
+    preview: Categories of memory-related research areas in LLM-based agents, such
+      as long-term, multi-source, and parametric-modific
+  - id: OKU-0051
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - procedural
+    run: Run_004
+    label: Procedural Memory
+    preview: Encapsulates executable knowledge, including skills, action workflows,
+      and tool utilization for goal-oriented actions.
+  - id: OKU-0056
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - procedural
+    run: Run_004
+    label: Procedural Memory
+    preview: 'Stores social interaction patterns and behavioral routines, improving
+      efficiency by reusing action sequences to enhance '
+  - id: OKU-0081
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - procedural
+    run: Run_004
+    label: Procedural Memory
+    preview: Procedural memory encompasses action plans, learned behaviors, and tool-calling
+      sequences to optimize task execution eff
+  - id: OKU-0152
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_004
+    label: Human or LLM-based Scoring
+    preview: An approach used to assess subjective aspects of interaction, such as
+      coherence and emotional resonance.
+  - id: OKU-0019
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - procedural
+    run: Run_007
+    label: Procedural memory
+    preview: 'Reusable skills and executable plans stored as runnable code, indexed
+      by natural language descriptions, and composed on '
+  - id: OKU-0039
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - procedural
+    run: Run_007
+    label: Procedural skill library
+    preview: A library of procedural skills for task execution in environments like
+      Minecraft.
+  - id: OKU-0025
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - procedural
+    run: Run_008
+    label: Procedural Memory
+    preview: Encodes workflows, operational procedures, and learned behavioral patterns,
+      such as deployment protocols or user respons
+  - id: OKU-0070
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Graph-Based Memory
+    preview: Represents memories as entities (nodes) connected by typed relationships
+      (edges), decomposing entries into structured, q
+  - id: OKU-0138
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Graph-based Agent Memory
+    preview: 'A structured topological model of experience that preserves how information
+      is connected over time, capable of encoding '
+  - id: OKU-0148
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Linear or Buffer-based Memory
+    preview: A traditional memory paradigm using fixed-length token windows or conversation
+      histories to maintain recent interactions
+  - id: OKU-0149
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Vector-based Memory
+    preview: A traditional memory paradigm encoding experiences into dense embeddings
+      stored in vector databases, enabling semantic s
+  - id: OKU-0150
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Key-value or Log-based Memory
+    preview: A traditional memory paradigm recording events in sequential logs or
+      attribute-value pairs, supporting straightforward l
+  - id: OKU-0151
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Graph-based Agent Memory
+    preview: A structured memory paradigm modeling content as a dynamic, interconnected
+      network of nodes (events, entities, concepts)
+  - id: OKU-0155
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - procedural
+    run: Run_008
+    label: Procedural Memory
+    preview: Skills, Routines, Immutable Rules.
+  - id: OKU-0182
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - procedural
+    run: Run_008
+    label: Procedural Memory
+    preview: Encodes routines and organizes event snapshots, often integrated with
+      episodic memory for task execution.
+  - id: OKU-0185
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Policy-based Retrieval
+    preview: A retrieval paradigm that treats retrieval as sequential decision-making,
+      using RL and agentic operators to select memor
+  - id: OKU-0191
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Similarity-based Operator
+    preview: A coarse retrieval operator that encodes user queries into vectors and
+      retrieves top-k similar memory entries in the emb
+  - id: OKU-0192
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Rule-based Operator
+    preview: 'Uses symbolic rules and executable filters to select or validate relevant
+      memories, acting as a first-stage selector or '
+  - id: OKU-0193
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Temporal-Based Operator
+    preview: Handles time-dependent queries by ranking episodes by recency, downweighting
+      outdated information, and retrieving cohere
+  - id: OKU-0194
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Graph-based Operator
+    preview: Traverses explicit relational links in graphs to expand from anchor nodes
+      into task-relevant subgraphs.
+  - id: OKU-0199
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Reinforcement Learning-based Operator
+    preview: 'A training operator that learns adaptive retrieval policies by optimizing
+      downstream task rewards defined by underlying '
+  - id: OKU-0200
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Agent-based Operator
+    preview: Treats retrieval as an open planning-feedback loop where agents can use
+      external tools and APIs to supplement internal m
+  - id: OKU-0221
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Significance-Based Pruning
+    preview: A mechanism using algorithms like PageRank or decay functions to prune
+      low-utility memory nodes based on access frequenc
+  - id: OKU-0228
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Graph-Based Memory Representation
+    preview: A memory architecture that uses graph structures to enable structured
+      retrieval, supporting multi-hop queries and relati
+  - id: OKU-0247
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Dynamic Tree-Based Architecture
+    preview: A paradigm introduced by TALM that moves away from linear workflows to
+      a hierarchical structure using divide and conquer
+  - id: OKU-0250
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Reflection-Based Self-Correction
+    preview: A mechanism used by RMM to extend memory systems with self-correction
+      through reflection.
+  - id: OKU-0251
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - procedural
+    run: Run_008
+    label: procedural memory
+    preview: A memory system that uses an ever-growing library of executable code
+      for skill acquisition and reuse.
+  - id: OKU-0259
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: graph-based memory
+    preview: A memory system grounded in medical ontologies for multi-hop clinical
+      reasoning and temporal tracking.
+  - id: OKU-0262
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Graph-Based Memory Structures
+    preview: Structured integration of heterogeneous domain knowledge using graph
+      representations to manage memory in scientific agen
+  - id: OKU-0267
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Graph-Based Memory Architectures
+    preview: 'A paradigm shift in memory systems from simple storage mechanisms to
+      structured, relational representations that enable '
+  - id: OKU-0268
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Graph-Based Agent Memory Techniques
+    preview: Key techniques analyzed by lifecycle stages including extraction, storage,
+      retrieval, and evolution of graph-based agent
+  - id: OKU-0350
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: GNN-based embeddings
+    preview: GNN-based embeddings compute node embeddings via iterative neighborhood
+      aggregation using permutation-invariant aggregat
+  - id: OKU-0351
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: LM-based embeddings
+    preview: LM-based embeddings use Transformer-based language models to encode text-attributed
+      node features, with the node embeddi
+  - id: OKU-0358
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: LLM-based agent
+    preview: An LLM-based agent is a decision-making system that employs a large language
+      model as its central reasoning component to
+  - id: OKU-0362
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_008
+    label: Graph-based Memory
+    preview: A dynamic attributed graph formalized as MG ≜Gt = (Vt, Et, Xt), where
+      nodes represent memory units, edges encode relatio
+  - id: OKU-0040
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - procedural
+    run: Run_009
+    label: Procedural Memory
+    preview: Procedural memory refers to a form of long-term memory that supports
+      the execution of learned skills and action sequence
+  - id: OKU-0069
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_009
+    label: Knowledge-Based QA
+    preview: Tests a model’s ability to retrieve and reason over factual knowledge
+      using parametric and unstructured contextual memor
+  - id: OKU-0095
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_009
+    label: Prompt-based methods
+    preview: Use crafted prompts like ICL to steer outputs indirectly without altering
+      original weights.
+  - id: OKU-0107
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_009
+    label: Objective- and Parameter-based Categories
+    preview: Classifications within unlearning that focus on modifying objectives
+      or parameters to achieve desired model behavior.
+  - id: OKU-0159
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - procedural
+    run: Run_009
+    label: Procedural Tool Memory
+    preview: A memory evolution approach where tool use is internalized as reusable
+      skills rather than repeated API calls, enabled by
+  - id: OKU-0263
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_009
+    label: GPT-based Scoring Pipeline
+    preview: A pipeline using GPT-4o-mini to score alignment between paper abstracts
+      and predefined task definitions on a 1–10 scale,
+  - id: OKU-0382
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_009
+    label: KL-based preservation objectives
+    preview: Pioneered LLM unlearning by blending forgetting, random mismatch, and
+      KL-based preservation objectives.
+  - id: OKU-0042
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_010
+    label: LLM-based agent systems
+    preview: Systems where agents operate over time, manipulate external tools, and
+      coordinate with humans or other agents, formalize
+  - id: OKU-0130
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_010
+    label: Adapter-based Modules
+    preview: A subtype of External Parametric Memory that uses adapter networks for
+      memory storage.
+  - id: OKU-0131
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_010
+    label: Auxiliary LM-based Modules
+    preview: A subtype of External Parametric Memory that uses additional language
+      models for memory storage.
+  - id: OKU-0196
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_010
+    label: Case-based Memory
+    preview: Stores minimally processed records of historical events, prioritizing
+      fidelity to ensure episodes can be replayed or reu
+  - id: OKU-0206
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_010
+    label: Skill-based memory
+    preview: Skill memory captures an agent’s procedural capacity and operationalizes
+      abstract strategy into verifiable actions. It p
+  - id: OKU-0310
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_010
+    label: Time-based Forgetting
+    preview: A forgetting mechanism that decays memory strength over time based on
+      creation time, simulating human memory fading.
+  - id: OKU-0314
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_010
+    label: Frequency-based Forgetting
+    preview: A memory management strategy that retains frequently accessed entries
+      while discarding inactive ones, using policies lik
+  - id: OKU-0343
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_010
+    label: Graph-based retrieval
+    preview: 'Proceeds in two stages: semantic retrieval first identifies relevant
+      nodes or triples, and graph topology is subsequentl'
+  - id: OKU-0367
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - based
+    run: Run_010
+    label: Web-based and tool-augmented interaction benchmarks
+    preview: Benchmarks like WebShop and WebArena that assess agents in realistic
+      web environments requiring multi-step navigation, i
+  max_corpus_sim: 0.8286
+  corpus_relevant: true
+- id: Q04
+  type: WHAT
+  text: What is working memory in the context of AI agent architectures?
+  gold_okus:
+  - OKU-0002
+  - OKU-0021
+  - OKU-0266
+  - OKU-0655
+  cross_paper: true
+  notes: ''
+  candidates:
+  - id: OKU-0211
+    score: 0.8165
+    match_type: embedding
+    run: Run_004
+    label: Memory-enabled AI Applications
+    preview: A taxonomy of AI applications categorized by memory usage in single-agent
+      and multi-agent systems.
+  - id: OKU-0261
+    score: 0.8082
+    match_type: embedding
+    run: Run_004
+    label: Memory in AI Agents
+    preview: A classification system for memory in AI agents, including taxonomy,
+      operations, topics, and future directions.
+  - id: OKU-0492
+    score: 0.8063
+    match_type: embedding
+    run: Run_010
+    label: Agent workflow memory
+    preview: A concept related to agent workflows and memory management.
+  - id: OKU-0017
+    score: 0.8043
+    match_type: embedding
+    run: Run_008
+    label: AI Memory
+    preview: AI Memory refers to the mechanisms by which AI systems encode, organize,
+      and recall information from experience to impro
+  - id: OKU-0440
+    score: 0.8023
+    match_type: embedding
+    run: Run_010
+    label: Memory OS
+    preview: An operating system for managing memory in AI agents.
+  - id: OKU-0269
+    score: 0.801
+    match_type: embedding
+    run: Run_008
+    label: Agent Memory
+    preview: A critical component in AI agents that involves structured, relational
+      representations enabling sophisticated reasoning,
+  - id: OKU-0229
+    score: 0.7965
+    match_type: embedding
+    run: Run_004
+    label: Multi-Agent Memory Applications
+    preview: 'Memory systems in multi-agent AI applications that support shared task
+      state, coordination, and experience reuse across '
+  - id: OKU-0002
+    score: 0.7964
+    match_type: embedding
+    run: Run_004
+    label: AI Memory Mechanisms
+    preview: The foundational mechanisms of AI memory systems, encompassing parametric
+      and non-parametric storage, multimodal informa
+  - id: OKU-0021
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - working
+    run: Run_004
+    label: Working Memory Model
+    preview: A cognitive psychology model inspiring AI memory system design philosophies.
+  - id: OKU-0078
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - architectures
+    run: Run_004
+    label: OS-like Memory Architectures
+    preview: Memory architectures inspired by operating system design, employing hierarchical
+      storage and dynamic management mechanis
+  - id: OKU-0266
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - working
+    run: Run_004
+    label: Working Memory for Large Language Model Agents
+    preview: A mechanism to empower large language model agents with temporary information
+      storage and processing.
+  - id: OKU-0016
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - working
+    run: Run_007
+    label: Working memory
+    preview: The agent's current context window, functioning as a buffer with limited
+      capacity shared between the LLM executive and t
+  - id: OKU-0091
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - architectures
+    run: Run_007
+    label: Memory-efficient architectures
+    preview: Architectural approaches that reduce memory overhead through sparse retrieval,
+      compressed vectors, and memory-native tra
+  - id: OKU-0008
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - architectures
+    run: Run_008
+    label: Dominant Technical Architectures
+    preview: Categories of systems evaluated in the paper, including vector databases,
+      knowledge graphs, hybrid systems, long-context
+  - id: OKU-0119
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - architectures
+    run: Run_008
+    label: Federated Architectures
+    preview: A system where each application maintains its own memory store, but cross-application
+      queries are enabled through a fede
+  - id: OKU-0157
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - working
+    run: Run_008
+    label: Working Memory
+    preview: Immediate Experience, scratchpad.
+  - id: OKU-0179
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - working
+    run: Run_008
+    label: Working Memory
+    preview: Integrates facts, experiences, and active processing, often used for
+      real-time reasoning and task execution.
+  - id: OKU-0267
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - architectures
+    run: Run_008
+    label: Graph-Based Memory Architectures
+    preview: 'A paradigm shift in memory systems from simple storage mechanisms to
+      structured, relational representations that enable '
+  - id: OKU-0041
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - working
+    run: Run_009
+    label: Working Memory
+    preview: Working memory is a functional extension of short-term memory that functions
+      as a dynamic control mechanism, temporarily
+  - id: OKU-0120
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - architectures
+    run: Run_009
+    label: Self-maintaining memory architectures
+    preview: Architectures with built-in indexing, updating, compression, and consistency
+      checks for long-term, cross-session use.
+  - id: OKU-0181
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - working
+    run: Run_009
+    label: Explicit Working Memory
+    preview: A mechanism for improving factuality in large language models.
+  - id: OKU-0227
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - architectures
+    run: Run_009
+    label: Cognitive Architectures for Language Agents
+    preview: Cognitive Architectures for Language Agents.
+  - id: OKU-0235
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - working
+    run: Run_009
+    label: Symbolic Working Memory
+    preview: A working memory enhancement for language models to improve complex rule
+      application.
+  - id: OKU-0214
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - working
+    run: Run_010
+    label: Working Memory
+    preview: A paradigm for active, within-episode context management in large language
+      models (LLMs), suppressing interference and a
+  - id: OKU-0215
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - working
+    run: Run_010
+    label: Single-turn Working Memory
+    preview: Focuses on input condensation and abstraction to process massive immediate
+      inputs within a single forward pass, dynamica
+  - id: OKU-0232
+    score: 0.5
+    match_type: keyword
+    matched_keywords:
+    - working
+    run: Run_010
+    label: Multi-turn working memory
+    preview: Multi-turn working memory addresses long-horizon interactions by functioning
+      as an externalized state carrier, organizin
+  max_corpus_sim: 0.8142
+  corpus_relevant: true
+- id: Q05
+  type: WHAT
+  text: What is parametric memory in large language models?
+  gold_okus:
+  - OKU-0049
+  - OKU-0061
+  - OKU-0688
+  cross_paper: true
+  notes: ''
+  candidates:
+  - id: OKU-0076
+    score: 0.8439
+    match_type: embedding
+    run: Run_010
+    label: Parametric Memory
+    preview: Memory stored within model parameters, encoded through statistical patterns
+      of parameter space, accessed implicitly duri
+  - id: OKU-0302
+    score: 0.8418
+    match_type: embedding
+    run: Run_008
+    label: Parametric and non-parametric memories
+    preview: A study on the effectiveness of parametric and non-parametric memories
+      in language models.
+  - id: OKU-0054
+    score: 0.8403
+    match_type: embedding
+    run: Run_007
+    label: Parametric Memory
+    preview: A memory approach that embeds memory within model parameters through
+      fine-tuning or adapter modules, tightly coupling pa
+  - id: OKU-0061
+    score: 0.8027
+    match_type: embedding
+    run: Run_004
+    label: Parametric Memory
+    preview: 'Memory embedded directly within model parameters and weights, acquired
+      through training processes such as pre-training, '
+  - id: OKU-0123
+    score: 0.7992
+    match_type: embedding
+    run: Run_010
+    label: Two Major Types of Parametric Memory
+    preview: The classification of parametric memory into Internal Parametric Memory
+      and External Parametric Memory, distinguished by
+  - id: OKU-0133
+    score: 0.7975
+    match_type: embedding
+    run: Run_010
+    label: External Parametric Memory
+    preview: A memory mechanism that stores memory as tokens outside LLMs or through
+      external parameters, avoiding direct modificatio
+  - id: OKU-0166
+    score: 0.7966
+    match_type: embedding
+    run: Run_009
+    label: Parametric Memory Retrieval
+    preview: A challenge in enabling models to selectively retrieve knowledge from
+      their own parameters, despite recent advances in k
+  - id: OKU-0121
+    score: 0.7933
+    match_type: embedding
+    run: Run_010
+    label: Internal Parametric Memory
+    preview: A form of parametric memory encoded within the original parameters of
+      the model (e.g., weights, biases), directly adjust
+  - id: OKU-0049
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_004
+    label: Parametric Persistent Memory
+    preview: Embedded within model weights through pre-training or fine-tuning, used
+      for domain-specific tasks to support rapid infer
+  - id: OKU-0050
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_004
+    label: Non-Parametric Persistent Memory
+    preview: Relies on external memory banks with explicit storage mechanisms, such
+      as file-based storage or vector databases.
+  - id: OKU-0091
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_004
+    label: Dual-Parametric Memory Scheme
+    preview: A memory scheme that physically isolates corrections in a side memory
+      from pre-trained knowledge in the main memory.
+  - id: OKU-0267
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_004
+    label: Non-Parametric Continual Learning
+    preview: A learning approach for large language models that enables continual
+      learning without increasing model parameters.
+  - id: OKU-0034
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_007
+    label: Non-parametric retrieval
+    preview: Coupling a seq2seq generator with a dense document retriever at NeurIPS
+      2020.
+  - id: OKU-0065
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_007
+    label: Parametric–non-parametric gap
+    preview: A concept highlighting differences in failure profiles between systems
+      with parametric memory (fine-tuned weights) and n
+  - id: OKU-0278
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_008
+    label: Non-parametric continual learning
+    preview: A method for non-parametric continual learning in large language models.
+  - id: OKU-0012
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_009
+    label: Parametric Modification
+    preview: A key research topic focusing on modifying parametric memory.
+  - id: OKU-0030
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_009
+    label: Parametric Memory
+    preview: Knowledge implicitly stored within model internal parameters, acquired
+      during pretraining or post-training, and accessed
+  - id: OKU-0157
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_009
+    label: Parametric Memory Modification
+    preview: A research area focused on improving control, erasure, and scalability
+      of memory systems through editing, unlearning, an
+  - id: OKU-0160
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_009
+    label: Parametric Sharing
+    preview: A method where memory is exchanged as model-native representations (e.g.,
+      dynamic adapters or specialized memory layers)
+  - id: OKU-0283
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_010
+    label: Parametric Internalization
+    preview: Consolidates external memories into parametric form by adjusting the
+      model’s internal parameters, eliminating external s
+  max_corpus_sim: 0.7496
+  corpus_relevant: true
+- id: Q06
+  type: WHAT
+  text: What is contextual memory and what forms does it take?
+  gold_okus:
+  - OKU-0029
+  - OKU-0033
+  - OKU-0034
+  cross_paper: true
+  notes: ''
+  candidates:
+  - id: OKU-0003
+    score: 0.8253
+    match_type: embedding
+    run: Run_009
+    label: Contextual Memory
+    preview: Stores explicit external information, either structured (e.g., graphs,
+      tables, trajectories) or unstructured (e.g., text
+  - id: OKU-0032
+    score: 0.809
+    match_type: embedding
+    run: Run_009
+    label: Contextual Unstructured Memory
+    preview: An explicit and dynamically evolving memory system that stores, retrieves,
+      and updates situational information in unstru
+  - id: OKU-0033
+    score: 0.8045
+    match_type: embedding
+    run: Run_009
+    label: Contextual Structured Memory
+    preview: An explicit memory organized into predefined, interpretable formats or
+      schemata such as knowledge graphs, relational tab
+  - id: OKU-0034
+    score: 0.7941
+    match_type: embedding
+    run: Run_009
+    label: Memory Representation
+    preview: The categorization of memory into Parametric Memory and Contextual Memory
+      based on how knowledge is stored and accessed.
+  - id: OKU-0246
+    score: 0.7939
+    match_type: embedding
+    run: Run_010
+    label: Memory Formation
+    preview: The process of encoding raw contexts (e.g., dialogues or images) into
+      compact knowledge.
+  - id: OKU-0020
+    score: 0.7719
+    match_type: embedding
+    run: Run_008
+    label: Short-Term Memory
+    preview: Memory present in the current context window, immediate, high-fidelity,
+      and bounded by context window size.
+  - id: OKU-0029
+    score: 0.7668
+    match_type: embedding
+    run: Run_007
+    label: Context-resident memory
+    preview: A memory mechanism that keeps relevant information in the prompt, functioning
+      as working memory with perfect in-window r
+  - id: OKU-0269
+    score: 0.7473
+    match_type: embedding
+    run: Run_009
+    label: Memory Types
+    preview: Categories of memory in AI agents, including parametric memory, contextual
+      unstructured memory, and contextual structure
+  - id: OKU-0064
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - contextual
+    run: Run_009
+    label: Contextually-Aligned Long-Term Generation
+    preview: Integrates summaries of distant history to maintain coherence in long
+      dialogues or documents.
+  - id: OKU-0002
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - forms
+    run: Run_010
+    label: Forms of Agent Memory
+    preview: The structural realizations of agent memory categorized into token-level,
+      parametric, and latent memory.
+  - id: OKU-0368
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - forms
+    run: Run_010
+    label: Multi-task and general agent evaluation platforms
+    preview: Platforms like AgentGym and AgentBoard that aggregate diverse environments
+      into unified evaluation suites requiring task
+  max_corpus_sim: 0.7504
+  corpus_relevant: true
+- id: Q07
+  type: WHAT
+  text: What is the 4W Memory Taxonomy?
+  gold_okus:
+  - OKU-0001
+  - OKU-0008
+  - OKU-0038
+  - OKU-0039
+  - OKU-0040
+  - OKU-0041
+  - OKU-0250
+  cross_paper: false
+  notes: Specific to bai2025survey
+  candidates:
+  - id: OKU-0001
+    score: 0.8592
+    match_type: embedding
+    run: Run_004
+    label: 4W Memory Taxonomy
+    preview: A structured taxonomy proposed to enable consistent analysis across diverse
+      AI memory architectures.
+  - id: OKU-0008
+    score: 0.8524
+    match_type: embedding
+    run: Run_004
+    label: 4W Memory Taxonomy
+    preview: 'A systematic classification framework for AI memory mechanisms based
+      on four dimensions: When, What, How, and Which.'
+  - id: OKU-0250
+    score: 0.8134
+    match_type: embedding
+    run: Run_004
+    label: 4W Memory Taxonomy
+    preview: 'A framework for characterizing memory design in AI agents through four
+      core dimensions: When-What-How-Which.'
+  - id: OKU-0039
+    score: 0.7668
+    match_type: embedding
+    run: Run_004
+    label: What (Type Dimension)
+    preview: A dimension of the 4W Memory Taxonomy that categorizes memory by the
+      type of information it captures, including procedur
+  - id: OKU-0040
+    score: 0.7512
+    match_type: embedding
+    run: Run_004
+    label: How (Storage Dimension)
+    preview: A dimension of the 4W Memory Taxonomy that explores how memory is represented
+      and stored, ranging from implicit parametr
+  - id: OKU-0041
+    score: 0.7457
+    match_type: embedding
+    run: Run_004
+    label: Which (Modality Dimension)
+    preview: A dimension of the 4W Memory Taxonomy that classifies memory by information
+      modalities, distinguishing between single-mo
+  - id: OKU-0013
+    score: 0.7182
+    match_type: embedding
+    run: Run_007
+    label: Three-Dimensional Taxonomy
+    preview: A classification system that unifies disparate memory design approaches
+      across LLM agents.
+  - id: OKU-0038
+    score: 0.711
+    match_type: embedding
+    run: Run_004
+    label: When (Lifecycle Dimension)
+    preview: A dimension of the 4W Memory Taxonomy that examines the temporal span
+      of memory, ranging from transient input buffers to
+  - id: OKU-0164
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - taxonomy
+    run: Run_004
+    label: Memory Evaluation Taxonomy
+    preview: A classification system that organizes memory evaluation benchmarks based
+      on the core characteristics of their evaluatio
+  - id: OKU-0002
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - taxonomy
+    run: Run_007
+    label: Three-Dimensional Taxonomy
+    preview: A classification system spanning temporal scope, representational substrate,
+      and control policy for agent memory.
+  - id: OKU-0098
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - taxonomy
+    run: Run_007
+    label: Three-axis taxonomy
+    preview: A classification framework for agent memory mechanisms introduced in
+      the survey, structured along three axes.
+  - id: OKU-0227
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - taxonomy
+    run: Run_008
+    label: Scenario Taxonomy
+    preview: A classification system for benchmarks based on interaction patterns,
+      working interfaces, and information reuse time spa
+  max_corpus_sim: 0.6737
+  corpus_relevant: true
+- id: Q09
+  type: WHAT
+  text: What is memory consolidation in AI agents?
+  gold_okus:
+  - OKU-0018
+  - OKU-0026
+  - OKU-0089
+  - OKU-0092
+  - OKU-0242
+  cross_paper: true
+  notes: ''
+  candidates:
+  - id: OKU-0270
+    score: 0.8825
+    match_type: embedding
+    run: Run_009
+    label: Operations
+    preview: Actions performed on memory in AI agents, including compression, retrieval,
+      forgetting, updating, indexing, and consolid
+  - id: OKU-0261
+    score: 0.8325
+    match_type: embedding
+    run: Run_004
+    label: Memory in AI Agents
+    preview: A classification system for memory in AI agents, including taxonomy,
+      operations, topics, and future directions.
+  - id: OKU-0269
+    score: 0.8204
+    match_type: embedding
+    run: Run_008
+    label: Agent Memory
+    preview: A critical component in AI agents that involves structured, relational
+      representations enabling sophisticated reasoning,
+  - id: OKU-0017
+    score: 0.812
+    match_type: embedding
+    run: Run_008
+    label: AI Memory
+    preview: AI Memory refers to the mechanisms by which AI systems encode, organize,
+      and recall information from experience to impro
+  - id: OKU-0080
+    score: 0.8115
+    match_type: embedding
+    run: Run_004
+    label: Memory Storage
+    preview: Memory storage serves as the core module of AI agents, transforming fragmented
+      observational data into structured and du
+  - id: OKU-0229
+    score: 0.8077
+    match_type: embedding
+    run: Run_004
+    label: Multi-Agent Memory Applications
+    preview: 'Memory systems in multi-agent AI applications that support shared task
+      state, coordination, and experience reuse across '
+  - id: OKU-0211
+    score: 0.8054
+    match_type: embedding
+    run: Run_004
+    label: Memory-enabled AI Applications
+    preview: A taxonomy of AI applications categorized by memory usage in single-agent
+      and multi-agent systems.
+  - id: OKU-0140
+    score: 0.8046
+    match_type: embedding
+    run: Run_008
+    label: Memory
+    preview: A system that stores, retrieves, and evolves information to support an
+      AI agent's reasoning and actions.
+  - id: OKU-0018
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - consolidation
+    run: Run_004
+    label: Phasic Consolidation
+    preview: An essential architectural pattern derived from cognitive models, involving
+      periodic memory stabilization processes.
+  - id: OKU-0026
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - consolidation
+    run: Run_004
+    label: Multiphase consolidation pattern
+    preview: 'An architectural pattern fostering structured and generalizable long-term
+      memory by transforming recent episodic traces '
+  - id: OKU-0089
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - consolidation
+    run: Run_004
+    label: Consolidation Memory Updates
+    preview: Optimizes storage structures and enhances retrieval efficiency through
+      semantic abstraction and summarization of fragmen
+  - id: OKU-0092
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - consolidation
+    run: Run_004
+    label: Cognition-Inspired Sleep-Time Consolidation Mechanism
+    preview: A mechanism that reorganizes, de-duplicates, and abstracts long-term
+      memory entries during offline periods.
+  - id: OKU-0242
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - consolidation
+    run: Run_004
+    label: Biomimetic Long-Term Memory Consolidation
+    preview: A memory mechanism that separates rapid acquisition from gradual integration
+      using a volatile buffer and stable reposito
+  - id: OKU-0084
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - consolidation
+    run: Run_007
+    label: Principled consolidation
+    preview: A memory management process inspired by neuroscience that balances retention
+      and pruning through scheduled consolidation
+  - id: OKU-0085
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - consolidation
+    run: Run_007
+    label: Dual-buffer consolidation
+    preview: A memory consolidation approach where new memories reside in a probationary
+      "hot" buffer before being promoted to long-t
+  - id: OKU-0047
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - consolidation
+    run: Run_008
+    label: Consolidation
+    preview: Merging redundant memories into unified, authoritative records.
+  - id: OKU-0213
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - consolidation
+    run: Run_008
+    label: Memory Consolidation
+    preview: The core of internal evolution, involving abstraction of high-level knowledge
+      from raw experiential data by analyzing ac
+  - id: OKU-0050
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - consolidation
+    run: Run_009
+    label: Memory Consolidation
+    preview: The process of stabilizing short-term context into enduring representations
+      through operations like dialogue summarizati
+  - id: OKU-0276
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - consolidation
+    run: Run_009
+    label: consolidation
+    preview: An operation involving storing knowledge either in model parameters via
+      training on unstructured text or transforming it
+  - id: OKU-0233
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - consolidation
+    run: Run_010
+    label: State consolidation
+    preview: State consolidation maps an ever-growing trajectory into a fixed-size
+      state space through dynamic updates, using mechani
+  - id: OKU-0287
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - consolidation
+    run: Run_010
+    label: Memory Consolidation
+    preview: The mechanism that merges new and existing memories to form generalized
+      insights through reflective integration, ensurin
+  - id: OKU-0299
+    score: 1.0
+    match_type: keyword
+    matched_keywords:
+    - consolidation
+    run: Run_010
+    label: Consolidation
+    preview: The cognitive process of reorganizing fragmented short-term traces into
+      coherent long-term schemas; enhances generalizat
+  max_corpus_sim: 0.7884
+  corpus_relevant: true
+- id: Q11
+  type: WHAT
+  text: What are the main memory operations identified in the literature?
+  gold_okus:
+  - OKU-1166
+  cross_paper: true
+  notes: Compression, retrieval, consolidation, forgetting, updating, indexing
+  candidates:
+  - id: OKU-0004
+    score: 0.8216
+    match_type: embedding
+    run: Run_009
+    label: Memory Operations
+    preview: 'Six core operations governing memory dynamics: Consolidation, Updating,
+      Indexing, Forgetting, Retrieval, and Condensatio'
+  - id: OKU-0141
+    score: 0.7687
+    match_type: embedding
+    run: Run_008
+    label: Basic Operations of Memory
+    preview: Primitive actions that manipulate memory, including Write, Read, Update,
+      and Delete.
+  - id: OKU-0139
+    score: 0.7619
+    match_type: embedding
+    run: Run_008
+    label: Memory Management Techniques
+    preview: Critical techniques covering memory extraction, storage, retrieval, and
+      evolution.
+  - id: OKU-0073
+    score: 0.7579
+    match_type: embedding
+    run: Run_007
+    label: Memory types
+    preview: Different types of memory (semantic, procedural, episodic) that are stressed
+      differently across domains, such as semanti
+  - id: OKU-0058
+    score: 0.7488
+    match_type: embedding
+    run: Run_009
+    label: Memory Retrieval
+    preview: The selection of the most relevant memory entries for a given query.
+  - id: OKU-0023
+    score: 0.7453
+    match_type: embedding
+    run: Run_010
+    label: Memory artifacts
+    preview: Memory artifacts are classified by their dominant form and primary function,
+      with representative systems mapped into thi
+  - id: OKU-0279
+    score: 0.7368
+    match_type: embedding
+    run: Run_009
+    label: Memory Indexing Mechanisms
+    preview: Methods for organizing and retrieving memory in LLMs, which remain underexplored
+      compared to parametric memory operation
+  - id: OKU-0246
+    score: 0.7365
+    match_type: embedding
+    run: Run_008
+    label: Typed Memory Structure
+    preview: A basic memory structure consisting of episodic, semantic, and procedural
+      memory types, demonstrated by the ENGRAM proje
+  - id: OKU-0240
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - operations
+    run: Run_004
+    label: Security complexities inherent in practical operations
+    preview: Challenges related to security, privacy, and operational complexity in
+      deploying memory systems.
+  - id: OKU-0072
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - main
+    run: Run_007
+    label: Cross-domain memory transfer
+    preview: Transferring memory across domains, such as reusing debugging heuristics
+      learned in Python for Java or applying time-man
+  - id: OKU-0105
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - main
+    run: Run_008
+    label: Vertical (domain-specific) systems
+    preview: Systems optimized for a particular application domain (e.g., healthcare,
+      legal) that embed domain-specific ontologies, e
+  - id: OKU-0245
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - main
+    run: Run_008
+    label: Three-Level Memory Maintenance Approach
+    preview: A method in recommender systems that starts with coarse-grained retrieval
+      and ends with fine-grained reasoning, involvin
+  - id: OKU-0120
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - main
+    run: Run_009
+    label: Self-maintaining memory architectures
+    preview: Architectures with built-in indexing, updating, compression, and consistency
+      checks for long-term, cross-session use.
+  - id: OKU-0270
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - operations
+    run: Run_009
+    label: Operations
+    preview: Actions performed on memory in AI agents, including compression, retrieval,
+      forgetting, updating, indexing, and consolid
+  - id: OKU-0387
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - main
+    run: Run_009
+    label: Domain Incremental Learning (DIL)
+    preview: A type of task setting where learning occurs incrementally across distinct
+      domains within the same task.
+  - id: OKU-0411
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - main
+    run: Run_009
+    label: LLamaIndex
+    preview: A flexible framework for building knowledge assistants using LLMs connected
+      to enterprise data.
+  max_corpus_sim: 0.7287
+  corpus_relevant: true
+- id: Q13
+  type: WHAT
+  text: What is continual learning in the context of parametric memory?
+  gold_okus:
+  - OKU-0061
+  - OKU-0267
+  - OKU-0664
+  - OKU-1140
+  - OKU-1141
+  - OKU-1142
+  cross_paper: true
+  notes: ''
+  candidates:
+  - id: OKU-0278
+    score: 0.8343
+    match_type: embedding
+    run: Run_008
+    label: Non-parametric continual learning
+    preview: A method for non-parametric continual learning in large language models.
+  - id: OKU-0267
+    score: 0.8315
+    match_type: embedding
+    run: Run_004
+    label: Non-Parametric Continual Learning
+    preview: A learning approach for large language models that enables continual
+      learning without increasing model parameters.
+  - id: OKU-0100
+    score: 0.8301
+    match_type: embedding
+    run: Run_009
+    label: Continual Learning
+    preview: Enables long-term memory persistence by mitigating catastrophic forgetting
+      in model parameters.
+  - id: OKU-0049
+    score: 0.8195
+    match_type: embedding
+    run: Run_004
+    label: Parametric Persistent Memory
+    preview: Embedded within model weights through pre-training or fine-tuning, used
+      for domain-specific tasks to support rapid infer
+  - id: OKU-0239
+    score: 0.7824
+    match_type: embedding
+    run: Run_008
+    label: Continual
+    preview: A category of benchmarks assessing lifelong learning and test-time adaptation
+      without catastrophic forgetting.
+  - id: OKU-0054
+    score: 0.7746
+    match_type: embedding
+    run: Run_007
+    label: Parametric Memory
+    preview: A memory approach that embeds memory within model parameters through
+      fine-tuning or adapter modules, tightly coupling pa
+  - id: OKU-0030
+    score: 0.7716
+    match_type: embedding
+    run: Run_009
+    label: Parametric Memory
+    preview: Knowledge implicitly stored within model internal parameters, acquired
+      during pretraining or post-training, and accessed
+  - id: OKU-0157
+    score: 0.7615
+    match_type: embedding
+    run: Run_009
+    label: Parametric Memory Modification
+    preview: A research area focused on improving control, erasure, and scalability
+      of memory systems through editing, unlearning, an
+  - id: OKU-0022
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_004
+    label: Complementary Learning Systems Theory (CLS)
+    preview: A cognitive neuroscience theory inspiring AI memory system design philosophies.
+  - id: OKU-0024
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_004
+    label: Complementary Learning Systems Theory
+    preview: 'A theory in Computational Neuroscience that conceptualizes the brain’s
+      memory architecture as a synergistic partnership '
+  - id: OKU-0050
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_004
+    label: Non-Parametric Persistent Memory
+    preview: Relies on external memory banks with explicit storage mechanisms, such
+      as file-based storage or vector databases.
+  - id: OKU-0061
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_004
+    label: Parametric Memory
+    preview: 'Memory embedded directly within model parameters and weights, acquired
+      through training processes such as pre-training, '
+  - id: OKU-0091
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_004
+    label: Dual-Parametric Memory Scheme
+    preview: A memory scheme that physically isolates corrections in a side memory
+      from pre-trained knowledge in the main memory.
+  - id: OKU-0034
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_007
+    label: Non-parametric retrieval
+    preview: Coupling a seq2seq generator with a dense document retriever at NeurIPS
+      2020.
+  - id: OKU-0042
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_007
+    label: Experiential learning
+    preview: Systematically extracts success/failure "rules of thumb" from trajectory
+      comparisons.
+  - id: OKU-0065
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_007
+    label: Parametric–non-parametric gap
+    preview: A concept highlighting differences in failure profiles between systems
+      with parametric memory (fine-tuned weights) and n
+  - id: OKU-0088
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_007
+    label: Learning to forget
+    preview: A memory management strategy that selectively forgets information to
+      maximize long-term utility while adhering to safety
+  - id: OKU-0199
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_008
+    label: Reinforcement Learning-based Operator
+    preview: 'A training operator that learns adaptive retrieval policies by optimizing
+      downstream task rewards defined by underlying '
+  - id: OKU-0264
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_008
+    label: Dynamic Schema Learning
+    preview: Automatic identification of entity types and relationship patterns from
+      raw experiences to enable reusable graph schemas
+  - id: OKU-0302
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_008
+    label: Parametric and non-parametric memories
+    preview: A study on the effectiveness of parametric and non-parametric memories
+      in language models.
+  - id: OKU-0012
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_009
+    label: Parametric Modification
+    preview: A key research topic focusing on modifying parametric memory.
+  - id: OKU-0094
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_009
+    label: Meta-learning
+    preview: An editor network learns to predict targeted weight changes for quick
+      and robust corrections.
+  - id: OKU-0099
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_009
+    label: Unlearning
+    preview: Enables selective forgetting by removing specific memory while retaining
+      unrelated memory.
+  - id: OKU-0103
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_009
+    label: Unlearning Benchmarks
+    preview: Frameworks used to evaluate the effectiveness of unlearning techniques,
+      such as TOFU.
+  - id: OKU-0160
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_009
+    label: Parametric Sharing
+    preview: A method where memory is exchanged as model-native representations (e.g.,
+      dynamic adapters or specialized memory layers)
+  - id: OKU-0161
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_009
+    label: Lifelong Learning
+    preview: 'A paradigm shifting from discrete task-based learning to managing real-time
+      environment streams, focusing on mitigating '
+  - id: OKU-0166
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_009
+    label: Parametric Memory Retrieval
+    preview: A challenge in enabling models to selectively retrieve knowledge from
+      their own parameters, despite recent advances in k
+  - id: OKU-0204
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_009
+    label: Complementary learning systems theory
+    preview: A theory about what learning systems do intelligent agents need.
+  - id: OKU-0214
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_009
+    label: Linking In-Context Learning
+    preview: A method connecting Transformers to Human Episodic Memory.
+  - id: OKU-0216
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_009
+    label: Machine Unlearning
+    preview: A process of Taxonomy, Metrics, Applications, Challenges, and Prospects.
+  - id: OKU-0236
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_009
+    label: Machine Unlearning with RAG
+    preview: A framework combining machine unlearning with retrieval-augmented generation
+      to manage knowledge retention or forgetting
+  - id: OKU-0244
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_009
+    label: LLM Unlearning via Loss Adjustment
+    preview: A method for unlearning in LLMs by adjusting loss with only the data
+      to forget.
+  - id: OKU-0366
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_009
+    label: meta learning
+    preview: A method type that uses meta-learning techniques to enable editing.
+  - id: OKU-0370
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_009
+    label: Batch Unlearning Support (BUS)
+    preview: Marks support for multiple edits simultaneously.
+  - id: OKU-0371
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_009
+    label: Sequential Unlearning Optimization (SUO)
+    preview: Indicates sequential unlearning capabilities.
+  - id: OKU-0374
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_009
+    label: Locating-then-unlearning
+    preview: A method that identifies relevant weights and applies unlearning selectively.
+  - id: OKU-0376
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_009
+    label: Unlearning Layers
+    preview: Introduces dedicated layers to forget specific data, supporting sequential
+      unlearning through fusion mechanisms.
+  - id: OKU-0377
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_009
+    label: In-Context Learning (ICL)
+    preview: First method to leverage in-context learning for unlearning in language
+      models.
+  - id: OKU-0385
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_009
+    label: Task Incremental Learning (TIL)
+    preview: A type of task setting where learning occurs incrementally across distinct
+      tasks.
+  - id: OKU-0386
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_009
+    label: Class Incremental Learning (CIL)
+    preview: A type of task setting where learning occurs incrementally across distinct
+      classes within the same task.
+  - id: OKU-0387
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_009
+    label: Domain Incremental Learning (DIL)
+    preview: A type of task setting where learning occurs incrementally across distinct
+      domains within the same task.
+  - id: OKU-0025
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - continual
+    run: Run_010
+    label: Continual evolution
+    preview: 'Continual evolution refers to the capacity for agents to evolve through
+      environment interactions, a defining aspiration '
+  - id: OKU-0076
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_010
+    label: Parametric Memory
+    preview: Memory stored within model parameters, encoded through statistical patterns
+      of parameter space, accessed implicitly duri
+  - id: OKU-0121
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_010
+    label: Internal Parametric Memory
+    preview: A form of parametric memory encoded within the original parameters of
+      the model (e.g., weights, biases), directly adjust
+  - id: OKU-0123
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_010
+    label: Two Major Types of Parametric Memory
+    preview: The classification of parametric memory into Internal Parametric Memory
+      and External Parametric Memory, distinguished by
+  - id: OKU-0133
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_010
+    label: External Parametric Memory
+    preview: A memory mechanism that stores memory as tokens outside LLMs or through
+      external parameters, avoiding direct modificatio
+  - id: OKU-0283
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - parametric
+    run: Run_010
+    label: Parametric Internalization
+    preview: Consolidates external memories into parametric form by adjusting the
+      model’s internal parameters, eliminating external s
+  - id: OKU-0356
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_010
+    label: Lifelong-learning benchmarks
+    preview: Benchmarks that examine how agents continually acquire, consolidate,
+      and update knowledge over long horizons and evolvin
+  - id: OKU-0361
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_010
+    label: Memory/Lifelong-learning/Self-evolving-oriented Benchmarks
+    preview: Benchmarks explicitly designed for memory-, lifelong learning-, or self-evolving
+      agent evaluation.
+  - id: OKU-0410
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_010
+    label: Complementary Learning Systems (CLS) Theory
+    preview: A theory proposing offline consolidation mechanisms analogous to biological
+      sleep for memory reorganization and generati
+  - id: OKU-0486
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - learning
+    run: Run_010
+    label: Reinforcement learning for reasoning
+    preview: Reasoning in large language models with one training example
+  max_corpus_sim: 0.6986
+  corpus_relevant: true
+- id: Q14
+  type: WHAT
+  text: What is multi-source memory and what challenges does it introduce?
+  gold_okus:
+  - OKU-0043
+  - OKU-0070
+  - OKU-0099
+  - OKU-0210
+  - OKU-0229
+  - OKU-0243
+  cross_paper: true
+  notes: ''
+  candidates:
+  - id: OKU-0108
+    score: 0.8236
+    match_type: embedding
+    run: Run_009
+    label: Multi-source Memory
+    preview: A memory system essential for real-world AI deployment, enabling reasoning
+      over internal parameters and external knowled
+  - id: OKU-0158
+    score: 0.7809
+    match_type: embedding
+    run: Run_009
+    label: Multi-Source Integration
+    preview: A challenge in managing heterogeneous memory systems comprising structured
+      knowledge, unstructured histories, and multi-
+  - id: OKU-0110
+    score: 0.7606
+    match_type: embedding
+    run: Run_009
+    label: Conflict in Multi-source Memory
+    preview: Factual or semantic inconsistencies that arise during retrieval and reasoning
+      over heterogeneous memory representations.
+  - id: OKU-0387
+    score: 0.7076
+    match_type: embedding
+    run: Run_010
+    label: Multimodal memory
+    preview: Memory systems that handle diverse sensory inputs (e.g., images, audio,
+      video) and support unified models for multimodal
+  - id: OKU-0070
+    score: 0.7042
+    match_type: embedding
+    run: Run_004
+    label: Multimodal Memory
+    preview: A memory system that integrates information from multiple modalities
+      (text, images, audio, video) to enable perception a
+  - id: OKU-0232
+    score: 0.7015
+    match_type: embedding
+    run: Run_010
+    label: Multi-turn working memory
+    preview: Multi-turn working memory addresses long-horizon interactions by functioning
+      as an externalized state carrier, organizin
+  - id: OKU-0291
+    score: 0.6989
+    match_type: embedding
+    run: Run_009
+    label: Multi-Source
+    preview: Integrating and harmonizing diverse data types into a unified framework
+      while resolving inconsistencies.
+  - id: OKU-0099
+    score: 0.6974
+    match_type: embedding
+    run: Run_008
+    label: Memory Stack
+    preview: A multi-layered structure within AI infrastructure that organizes memory
+      systems, enabling tradeoffs between development
+  - id: OKU-0026
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_004
+    label: Multiphase consolidation pattern
+    preview: 'An architectural pattern fostering structured and generalizable long-term
+      memory by transforming recent episodic traces '
+  - id: OKU-0043
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_004
+    label: Multimodal memory
+    preview: A sub-type of the Which dimension that integrates text with heterogeneous
+      formats such as images, audio, and video (e.g.
+  - id: OKU-0169
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_004
+    label: Multimodal Memory Evaluation
+    preview: Tests memory's ability to align and retrieve spatio-temporal information
+      across heterogeneous non-text modalities.
+  - id: OKU-0174
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_004
+    label: Multimodal Memory Evaluation
+    preview: A category of memory evaluation focused on testing memory across multiple
+      modalities (e.g., video, audio, text).
+  - id: OKU-0205
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_004
+    label: Multimodal Memory Evaluation
+    preview: This category addresses memory over non-text modalities, including image,
+      audio, and video, evaluating capabilities acro
+  - id: OKU-0210
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_004
+    label: Multi-Agent Memory Applications
+    preview: 'Scenarios involving shared memory for collaboration and collective reasoning,
+      enabling coordinated task execution while '
+  - id: OKU-0213
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_004
+    label: Multi-agent
+    preview: A paradigm of AI systems that use shared workspace memory for collaborative
+      workflows, open-world simulations, scientifi
+  - id: OKU-0229
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_004
+    label: Multi-Agent Memory Applications
+    preview: 'Memory systems in multi-agent AI applications that support shared task
+      state, coordination, and experience reuse across '
+  - id: OKU-0243
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_004
+    label: Unified Multimodal Memory
+    preview: A memory system that integrates sensory, linguistic, and environmental
+      states into semantically linked representations u
+  - id: OKU-0254
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_004
+    label: Multi-store Model
+    preview: A proposed system and its control processes for human memory.
+  - id: OKU-0263
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_004
+    label: Memory-Augmented Multimodal Agent
+    preview: An agent that uses memory to enhance video understanding through multimodal
+      processing.
+  - id: OKU-0005
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - challenges
+    run: Run_007
+    label: Open Challenges
+    preview: 'Unresolved issues in agent memory research, including continual consolidation,
+      causally grounded retrieval, trustworthy '
+  - id: OKU-0089
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_007
+    label: Multimodal and embodied memory
+    preview: A memory system that fuses text, vision, audio, proprioception, and tool
+      state to support agents in robotics and mixed-r
+  - id: OKU-0090
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_007
+    label: Multi-agent memory governance
+    preview: A framework for managing shared memory in multi-agent systems, addressing
+      access control, consensus protocols, and knowl
+  - id: OKU-0075
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_008
+    label: Multi-Hop Traversal
+    preview: A graph-based mechanism for following chains of relationships to discover
+      indirectly related information.
+  - id: OKU-0167
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_008
+    label: Joint Multimodal Embedding
+    preview: Encoding data from different modalities into a unified vector space using
+      customized models, producing a joint embedding
+  - id: OKU-0201
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_008
+    label: Multi-round Retrieval
+    preview: An iterative retrieval process that generates subsequent queries based
+      on original queries and previously retrieved memo
+  - id: OKU-0226
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_008
+    label: Multi-Granularity Strategies
+    preview: An approach that coordinates discovery across high-level relational patterns
+      and concrete instances through targeted int
+  - id: OKU-0252
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_008
+    label: multimodal memory
+    preview: A memory system that aligns textual reasoning with visual perception
+      to enable mastery of tasks.
+  - id: OKU-0265
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_008
+    label: Memory Coordination in Multi-Agent Systems
+    preview: Shared memory management mechanisms in multi-agent systems to ensure
+      consistent updates and avoid conflicting decisions.
+  - id: OKU-0296
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_008
+    label: Multi-turn instruction following
+    preview: A task for multi-turn instruction following in conversational web agents.
+  - id: OKU-0304
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_008
+    label: Multi-hop QA dataset
+    preview: A dataset for comprehensive evaluation of reasoning steps in multi-hop
+      question answering.
+  - id: OKU-0310
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_008
+    label: Multimodal Needle in a Haystack
+    preview: A benchmark for evaluating the long-context capability of multimodal
+      large language models.
+  - id: OKU-0111
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_009
+    label: Multi-Modal Coordination
+    preview: A challenge in memory-augmented systems involving fusion and retrieval
+      over heterogeneous modalities such as text, image
+  - id: OKU-0113
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_009
+    label: Retrieval in multi-modal systems
+    preview: Retrieval in multi-modal systems enables access to stored knowledge across
+      modalities such as text, image, and video.
+  - id: OKU-0118
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_009
+    label: Multi-modal memory coordination
+    preview: A framework for integrating memory across modalities through fusion,
+      retrieval, and temporal modeling.
+  - id: OKU-0126
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_009
+    label: Multi-Modal Agents
+    preview: Unify parametric and contextual memory across language, vision, and action
+      modalities.
+  - id: OKU-0162
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_009
+    label: Multi-agent Memory Systems
+    preview: A framework where agents manage both individual internal memories and
+      distributed memories across interacting agents, re
+  - id: OKU-0163
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_009
+    label: Multi-modal Memory
+    preview: A memory system reflecting human perception of the real world through
+      multiple modalities, requiring alignment in unifie
+  - id: OKU-0300
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_009
+    label: SWE-bench (multimodal)
+    preview: Extends SWE-bench with multimodal tasks (517 instances) to test reasoning
+      with images.
+  - id: OKU-0095
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_010
+    label: Multi
+    preview: A dimension indicating multimodal capability, where ✔ denotes support
+      for modalities beyond text (e.g., visual) and ✗ im
+  - id: OKU-0107
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_010
+    label: Multimodal Memory Systems
+    preview: Memory systems that store information in discrete token-level units extracted
+      from multimodal data (images, video, audio
+  - id: OKU-0116
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_010
+    label: Multi-Layer
+    preview: These forms emphasize layered specialization, organizing memory into
+      distinct modules or levels that focus on particular
+  - id: OKU-0151
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_010
+    label: Multi-Modal
+    preview: A subcategory of Generate methods that operate on multimodal data.
+  - id: OKU-0277
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_010
+    label: Multimodal Latent Representation
+    preview: Compresses vision-language inputs into fixed-length tokens via Q-Former
+      and converts egocentric video frames into langua
+  - id: OKU-0368
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_010
+    label: Multi-task and general agent evaluation platforms
+    preview: Platforms like AgentGym and AgentBoard that aggregate diverse environments
+      into unified evaluation suites requiring task
+  - id: OKU-0407
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_010
+    label: Atkinson-Shiffrin Multi-Store Model
+    preview: A foundational model of human cognition that distinguishes between working
+      memory and long-term memory.
+  - id: OKU-0512
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_010
+    label: Large Multimodal Agents
+    preview: A survey topic covering agents that integrate multiple modalities (e.g.,
+      text, vision, audio).
+  max_corpus_sim: 0.7683
+  corpus_relevant: true
+- id: Q15
+  type: WHY
+  text: Why does context window saturation cause performance degradation in LLM agents?
+  gold_ckus:
+  - CKU-0039
+  cross_paper: true
+  notes: ''
+  candidates:
+  - id: CKU-0023
+    score: 0.7453
+    match_type: embedding
+    run: Run_009
+    label: Reliance on RAG and long context windows → Diminishing signal-to-noise
+      ratio and computational costs
+    preview: Reliance on RAG and long context windows causes Diminishing signal-to-noise
+      ratio and computational costs. Expanding con
+  - id: CKU-0034
+    score: 0.7351
+    match_type: embedding
+    run: Run_004
+    label: Persistent memory components → Overcoming context window limitations
+    preview: Persistent memory components causes Overcoming context window limitations.
+      Persistent memory components allow systems to
+  - id: CKU-0013
+    score: 0.7283
+    match_type: embedding
+    run: Run_009
+    label: Compressing contextual memory → performance drop
+    preview: Compressing contextual memory causes performance drop. Compressing contextual
+      memory reduces memory cost but may lead to
+  - id: CKU-0007
+    score: 0.7179
+    match_type: embedding
+    run: Run_007
+    label: Long-context models → Performance on selective retrieval tasks
+    preview: Long-context models causes Performance on selective retrieval tasks.
+      Long-context models consistently underperform purpo
+  - id: CKU-0033
+    score: 0.7166
+    match_type: embedding
+    run: Run_009
+    label: LLM optimization for sequential text → effective use of structured inputs
+    preview: 'LLM optimization for sequential text causes effective use of structured
+      inputs. LLMs are optimized for sequential text, '
+  - id: CKU-0039
+    score: 0.7048
+    match_type: embedding
+    run: Run_004
+    label: Finite context window → Long-term experience accommodation
+    preview: Finite context window causes Long-term experience accommodation. Finite
+      context windows cannot substitute for persistent
+  - id: CKU-0011
+    score: 0.6876
+    match_type: embedding
+    run: Run_008
+    label: Attention mechanism's capacity limitation → Retrieval performance
+    preview: 'Attention mechanism''s capacity limitation causes Retrieval performance.
+      The attention mechanism cannot maintain uniform '
+  - id: CKU-0042
+    score: 0.6753
+    match_type: embedding
+    run: Run_010
+    label: Single-turn working memory → Maximize utility of context window
+    preview: Single-turn working memory causes Maximize utility of context window.
+      Through input condensation and observation abstrac
+  - id: CKU-0008
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - window
+    run: Run_004
+    label: Context window processing → Memory integration
+    preview: Context window processing causes Memory integration. The context window
+      processes discrete memory entries from input dat
+  - id: CKU-0012
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_004
+    label: Storing and reusing action sequences → better task performance
+    preview: Storing and reusing action sequences causes better task performance.
+      By reusing learned action sequences, procedural mem
+  - id: CKU-0010
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_008
+    label: Operating outside training distribution → LLM performance
+    preview: Operating outside training distribution causes LLM performance. LLMs
+      degrade rapidly when required to operate outside th
+  - id: CKU-0046
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_008
+    label: Assessment of memory retrieval and structural properties → Evaluation of
+      impact on downstream task performance
+    preview: 'Assessment of memory retrieval and structural properties causes Evaluation
+      of impact on downstream task performance. '
+  - id: CKU-0006
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_009
+    label: Training on execution data → consistent task performance
+    preview: Training on execution data causes consistent task performance. Training
+      on execution data like trajectories and CoT reas
+  - id: CKU-0014
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_009
+    label: KV cache eviction methods → performance
+    preview: KV cache eviction methods causes performance. KV cache eviction methods
+      achieve higher compression rates, which result i
+  - id: CKU-0037
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - window
+    run: Run_010
+    label: Reliance on raw data → retrieval efficiency and context window consumption
+    preview: Reliance on raw data causes retrieval efficiency and context window consumption.
+      Reliance on raw data imposes challenges
+  max_corpus_sim: 0.7445
+  corpus_relevant: true
+- id: Q16
+  type: WHY
+  text: Why does memory consolidation improve long-term agent performance?
+  gold_ckus:
+  - CKU-0003
+  - CKU-0006
+  - CKU-0007
+  - CKU-0012
+  - CKU-0044
+  - CKU-0196
+  - CKU-0201
+  - CKU-0220
+  cross_paper: true
+  notes: ''
+  candidates:
+  - id: CKU-0043
+    score: 0.782
+    match_type: embedding
+    run: Run_009
+    label: Recursive memory consolidation → Long-horizon consistency
+    preview: 'Recursive memory consolidation causes Long-horizon consistency. Through
+      recursive memory consolidation, agents maintain '
+  - id: CKU-0023
+    score: 0.7743
+    match_type: embedding
+    run: Run_008
+    label: Memory → knowledge accumulation
+    preview: Memory causes knowledge accumulation. Memory allows agents to retain
+      information across extended temporal horizons, accu
+  - id: CKU-0001
+    score: 0.7726
+    match_type: embedding
+    run: Run_010
+    label: Agent memory → Long-horizon reasoning
+    preview: Agent memory causes Long-horizon reasoning. Memory underpins long-horizon
+      reasoning by providing a foundation for sustai
+  - id: CKU-0071
+    score: 0.7681
+    match_type: embedding
+    run: Run_010
+    label: Memory → Temporal coherence
+    preview: Memory causes Temporal coherence. Memory serves as an essential substrate
+      through which agents achieve temporal coherenc
+  - id: CKU-0002
+    score: 0.7407
+    match_type: embedding
+    run: Run_007
+    label: Agent decisions → Memory updates
+    preview: Agent decisions causes Memory updates. The agent's decisions determine
+      what information is written to memory, enabling t
+  - id: CKU-0008
+    score: 0.7378
+    match_type: embedding
+    run: Run_009
+    label: Memory Consolidation → stabilization of short-term context
+    preview: Memory Consolidation causes stabilization of short-term context. By transforming
+      short-term context into enduring repres
+  - id: CKU-0046
+    score: 0.7303
+    match_type: embedding
+    run: Run_004
+    label: long-term memory → enhanced LLMs
+    preview: long-term memory causes enhanced LLMs. Adding long-term memory improves
+      the capabilities of large language models.
+  - id: CKU-0003
+    score: 0.7299
+    match_type: embedding
+    run: Run_004
+    label: AI memory → transformation of AI systems
+    preview: AI memory causes transformation of AI systems. By serving as a prerequisite
+      for models to evolve into persistently adapt
+  - id: CKU-0027
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_004
+    label: Long-term interaction → Dynamic updating capability
+    preview: Long-term interaction causes Dynamic updating capability. To maintain
+      long-term interaction, the system must dynamically
+  - id: CKU-0037
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_004
+    label: Memory → coherent long-term social behavior
+    preview: Memory causes coherent long-term social behavior. By recording shared
+      events and private experiences, memory allows agen
+  - id: CKU-0039
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_004
+    label: Finite context window → Long-term experience accommodation
+    preview: Finite context window causes Long-term experience accommodation. Finite
+      context windows cannot substitute for persistent
+  - id: CKU-0044
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_004
+    label: Hierarchical memory → long-term reasoning
+    preview: Hierarchical memory causes long-term reasoning. By organizing information
+      hierarchically, which allows for more efficien
+  - id: CKU-0007
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - performance
+    run: Run_007
+    label: Long-context models → Performance on selective retrieval tasks
+    preview: Long-context models causes Performance on selective retrieval tasks.
+      Long-context models consistently underperform purpo
+  - id: CKU-0005
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_009
+    label: Long-term memory → Continuity, personalization, knowledge grounding
+    preview: Long-term memory causes Continuity, personalization, knowledge grounding.
+      By storing, managing, and utilizing informatio
+  - id: CKU-0029
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_009
+    label: Recursively summarizing → long-term dialogue memory
+    preview: 'Recursively summarizing causes long-term dialogue memory. '
+  - id: CKU-0009
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_010
+    label: Few-shot prompting → long-term memory
+    preview: Few-shot prompting causes long-term memory. By incorporating past exemplars
+      or distilled task summaries through retrieva
+  - id: CKU-0047
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_010
+    label: Abstraction mechanisms → Long-term persona coherence
+    preview: Abstraction mechanisms causes Long-term persona coherence. By converting
+      dialogue turns into high-level thoughts or enri
+  - id: CKU-0068
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_010
+    label: Memory mechanism → long-term consistency
+    preview: Memory mechanism causes long-term consistency. Stores spatial/semantic
+      info from previous steps, ensuring next chunk ali
+  - id: CKU-0076
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_010
+    label: Recursively summarizing → long-term dialogue memory
+    preview: Recursively summarizing causes long-term dialogue memory. By recursively
+      summarizing information, the model can retain a
+  - id: CKU-0077
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_010
+    label: persistent memory and user profiles → personalized long-term interactions
+    preview: 'persistent memory and user profiles causes personalized long-term interactions.
+      persistent memory stores user data over '
+  - id: CKU-0012
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_004
+    label: Storing and reusing action sequences → better task performance
+    preview: Storing and reusing action sequences causes better task performance.
+      By reusing learned action sequences, procedural mem
+  - id: CKU-0010
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - improve
+    run: Run_007
+    label: Empirical data showing improvement → Transition to Pattern C
+    preview: Empirical data showing improvement causes Transition to Pattern C. When
+      empirical data demonstrates that learned control
+  - id: CKU-0011
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_008
+    label: Attention mechanism's capacity limitation → Retrieval performance
+    preview: 'Attention mechanism''s capacity limitation causes Retrieval performance.
+      The attention mechanism cannot maintain uniform '
+  - id: CKU-0017
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - improve
+    run: Run_008
+    label: Inference costs decline → Economic viability of agentic memory improves
+    preview: Inference costs decline causes Economic viability of agentic memory improves.
+      As inference costs decrease, the computati
+  - id: CKU-0006
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_009
+    label: Training on execution data → consistent task performance
+    preview: Training on execution data causes consistent task performance. Training
+      on execution data like trajectories and CoT reas
+  - id: CKU-0013
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_009
+    label: Compressing contextual memory → performance drop
+    preview: Compressing contextual memory causes performance drop. Compressing contextual
+      memory reduces memory cost but may lead to
+  - id: CKU-0014
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_009
+    label: KV cache eviction methods → performance
+    preview: KV cache eviction methods causes performance. KV cache eviction methods
+      achieve higher compression rates, which result i
+  - id: CKU-0025
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - improve
+    run: Run_009
+    label: Introduction of skills (procedural memory) → improved reliability and reduced
+      inference cost
+    preview: 'Introduction of skills (procedural memory) causes improved reliability
+      and reduced inference cost. By treating tool use '
+  - id: CKU-0038
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - term
+    run: Run_009
+    label: Adding regularization term → Sequential editing
+    preview: Adding regularization term causes Sequential editing. Protects preserved
+      knowledge by projecting perturbation onto the n
+  - id: CKU-0052
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - consolidation
+    run: Run_010
+    label: Local consolidation → Synthesis of insights
+    preview: Local consolidation causes Synthesis of insights. Local consolidation
+      processes raw materials to synthesize insights.
+  - id: CKU-0057
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - improve
+    run: Run_010
+    label: Index-based routing mechanism → Improved retrieval precision
+    preview: Index-based routing mechanism causes Improved retrieval precision. Coarse-to-fine
+      retrieval moves from domain layer to e
+  max_corpus_sim: 0.795
+  corpus_relevant: true
+- id: Q17
+  type: WHY
+  text: Why does parametric memory modification risk degrading general reasoning ability?
+  gold_ckus:
+  - CKU-0200
+  cross_paper: true
+  notes: 'Marked off-corpus 2026-06-07: no KU in the KB specifically captures parametric
+    memory modification degrading general reasoning ability. The closest KU (CKU-0051)
+    covers adaptability loss, not reasoning degradation per se.'
+  candidates:
+  - id: CKU-0020
+    score: 0.8141
+    match_type: embedding
+    run: Run_009
+    label: Parametric memory → Stable reasoning
+    preview: Parametric memory causes Stable reasoning. Large-scale parametric memory
+      encodes cross-domain knowledge within model wei
+  - id: CKU-0015
+    score: 0.7773
+    match_type: embedding
+    run: Run_009
+    label: Parametric memory unlearning → Selective forgetting
+    preview: 'Parametric memory unlearning causes Selective forgetting. By removing
+      specific memory while retaining unrelated memory, '
+  - id: CKU-0024
+    score: 0.7756
+    match_type: embedding
+    run: Run_008
+    label: Grounding outputs in structured memory → Reliance on parametric knowledge
+    preview: Grounding outputs in structured memory causes Reliance on parametric
+      knowledge. Structured memory provides verifiable co
+  - id: CKU-0013
+    score: 0.7756
+    match_type: embedding
+    run: Run_004
+    label: Parametric memory → Rapid inference
+    preview: Parametric memory causes Rapid inference. Parametric memory is embedded
+      in model parameters, allowing direct access with
+  - id: CKU-0021
+    score: 0.7751
+    match_type: embedding
+    run: Run_010
+    label: Internal Parametric Memory → adding extra parameters
+    preview: Internal Parametric Memory causes adding extra parameters. Internal Parametric
+      Memory embeds knowledge directly into the
+  - id: CKU-0004
+    score: 0.7382
+    match_type: embedding
+    run: Run_009
+    label: Pretraining or post-training → embedding of Parametric Memory
+    preview: 'Pretraining or post-training causes embedding of Parametric Memory.
+      Parametric Memory is acquired during pretraining or '
+  - id: CKU-0021
+    score: 0.735
+    match_type: embedding
+    run: Run_009
+    label: Editing facts → general reasoning
+    preview: Editing facts causes general reasoning. Directly modifying LLM weights
+      through editing can cause ripple effects that dam
+  - id: CKU-0025
+    score: 0.7347
+    match_type: embedding
+    run: Run_009
+    label: Introduction of skills (procedural memory) → improved reliability and reduced
+      inference cost
+    preview: 'Introduction of skills (procedural memory) causes improved reliability
+      and reduced inference cost. By treating tool use '
+  - id: CKU-0001
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_004
+    label: Memory → dynamic adaptation, complex reasoning, experiential learning
+    preview: Memory causes dynamic adaptation, complex reasoning, experiential learning.
+      Memory is described as a cornerstone of cogn
+  - id: CKU-0027
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - ability
+    run: Run_004
+    label: Long-term interaction → Dynamic updating capability
+    preview: Long-term interaction causes Dynamic updating capability. To maintain
+      long-term interaction, the system must dynamically
+  - id: CKU-0029
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - ability
+    run: Run_004
+    label: System efficiency → scalability and user experience
+    preview: System efficiency causes scalability and user experience. System efficiency,
+      by evaluating engineering viability, direct
+  - id: CKU-0032
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - risk
+    run: Run_004
+    label: Privacy risks and data collection costs → Acquisition of authentic data
+    preview: Privacy risks and data collection costs causes Acquisition of authentic
+      data. Due to severe privacy risks and prohibitiv
+  - id: CKU-0040
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - ability
+    run: Run_004
+    label: Biological brain insights → Overcoming stability-plasticity dilemma
+    preview: Biological brain insights causes Overcoming stability-plasticity dilemma.
+      Biological networks treat memory as dynamic, m
+  - id: CKU-0042
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - risk
+    run: Run_004
+    label: Episodic memory → Risks
+    preview: Episodic memory causes Risks. The presence of episodic memory in AI agents
+      inherently introduces risks that require stud
+  - id: CKU-0044
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_004
+    label: Hierarchical memory → long-term reasoning
+    preview: Hierarchical memory causes long-term reasoning. By organizing information
+      hierarchically, which allows for more efficien
+  - id: CKU-0006
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - general
+    run: Run_007
+    label: Requiring citation of episodic evidence → Baseless generalizations
+    preview: Requiring citation of episodic evidence causes Baseless generalizations.
+      By forcing agents to reference specific instanc
+  - id: CKU-0012
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - ability
+    run: Run_007
+    label: Lack of standardized evaluation harness → Cross-paper comparison reliability
+    preview: Lack of standardized evaluation harness causes Cross-paper comparison
+      reliability. The absence of a shared evaluation fr
+  - id: CKU-0009
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - ability
+    run: Run_008
+    label: Query quality → Recall system's ability
+    preview: Query quality causes Recall system's ability. The recall system depends
+      on query quality to return information; poor que
+  - id: CKU-0017
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - ability
+    run: Run_008
+    label: Inference costs decline → Economic viability of agentic memory improves
+    preview: Inference costs decline causes Economic viability of agentic memory improves.
+      As inference costs decrease, the computati
+  - id: CKU-0033
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - general
+    run: Run_008
+    label: bi-directional traversal → synthesis of generalized strategies
+    preview: bi-directional traversal causes synthesis of generalized strategies.
+      G-Memory performs bi-directional traversal to synth
+  - id: CKU-0035
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - general
+    run: Run_008
+    label: Internal evolution mechanisms analyzing episodes → Generalized knowledge
+    preview: Internal evolution mechanisms analyzing episodes causes Generalized knowledge.
+      By analyzing accumulated experience memor
+  - id: CKU-0002
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_009
+    label: Storing temporally anchored experiences → reasoning and adapting
+    preview: Storing temporally anchored experiences causes reasoning and adapting.
+      Episodic memory stores experiences that provide c
+  - id: CKU-0010
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_009
+    label: Prior thinking processes → Intermediate reasoning steps
+    preview: Prior thinking processes causes Intermediate reasoning steps. Memory
+      of prior thinking processes is used to guide interm
+  - id: CKU-0031
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_009
+    label: GPT-4o-mini's zero-shot reasoning → cost-effective topic relevance estimation
+    preview: GPT-4o-mini's zero-shot reasoning causes cost-effective topic relevance
+      estimation. The model's strong zero-shot reasoni
+  - id: CKU-0003
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_010
+    label: Reinforcement learning → Internalization of reasoning and tool-use
+    preview: Reinforcement learning causes Internalization of reasoning and tool-use.
+      Reinforcement learning allows these abilities t
+  - id: CKU-0026
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_010
+    label: Generating compact latent representations → Efficient reasoning
+    preview: Generating compact latent representations causes Efficient reasoning.
+      By avoiding repeated processing of full context, c
+  - id: CKU-0039
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - general
+    run: Run_010
+    label: Hybrid design → balance grounded evidence with generalizable logic
+    preview: Hybrid design causes balance grounded evidence with generalizable logic.
+      Integrating multiple forms of experiential memo
+  - id: CKU-0048
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - ability
+    run: Run_010
+    label: Structured extraction → enhanced interpretability
+    preview: 'Structured extraction causes enhanced interpretability. By organizing
+      data into topological representations, structured '
+  - id: CKU-0051
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - ability
+    run: Run_010
+    label: Parameterized internalization → Flexibility and adaptability
+    preview: Parameterized internalization causes Flexibility and adaptability. Difficulty
+      modifying or removing internalized knowled
+  max_corpus_sim: 0.7275
+  corpus_relevant: false
+- id: Q18
+  type: WHY
+  text: Why does forgetting improve memory efficiency in AI systems?
+  gold_ckus:
+  - CKU-0017
+  - CKU-0019
+  - CKU-0204
+  cross_paper: true
+  notes: ''
+  candidates:
+  - id: CKU-0007
+    score: 0.8319
+    match_type: embedding
+    run: Run_009
+    label: Forgetting operation → memory efficiency
+    preview: Forgetting operation causes memory efficiency. Forgetting selectively
+      suppresses outdated/irrelevant/harmful content, re
+  - id: CKU-0001
+    score: 0.7878
+    match_type: embedding
+    run: Run_004
+    label: Memory → dynamic adaptation, complex reasoning, experiential learning
+    preview: Memory causes dynamic adaptation, complex reasoning, experiential learning.
+      Memory is described as a cornerstone of cogn
+  - id: CKU-0003
+    score: 0.7774
+    match_type: embedding
+    run: Run_004
+    label: AI memory → transformation of AI systems
+    preview: AI memory causes transformation of AI systems. By serving as a prerequisite
+      for models to evolve into persistently adapt
+  - id: CKU-0001
+    score: 0.7415
+    match_type: embedding
+    run: Run_007
+    label: absence of memory → repeating costly mistakes
+    preview: absence of memory causes repeating costly mistakes. Without memory, agents
+      cannot retain prior knowledge, leading to red
+  - id: CKU-0023
+    score: 0.7399
+    match_type: embedding
+    run: Run_008
+    label: Memory → knowledge accumulation
+    preview: Memory causes knowledge accumulation. Memory allows agents to retain
+      information across extended temporal horizons, accu
+  - id: CKU-0015
+    score: 0.7254
+    match_type: embedding
+    run: Run_009
+    label: Parametric memory unlearning → Selective forgetting
+    preview: 'Parametric memory unlearning causes Selective forgetting. By removing
+      specific memory while retaining unrelated memory, '
+  - id: CKU-0012
+    score: 0.7213
+    match_type: embedding
+    run: Run_004
+    label: Storing and reusing action sequences → better task performance
+    preview: Storing and reusing action sequences causes better task performance.
+      By reusing learned action sequences, procedural mem
+  - id: CKU-0055
+    score: 0.7204
+    match_type: embedding
+    run: Run_010
+    label: Retrieval behavior → Prioritizing memory
+    preview: Retrieval behavior causes Prioritizing memory. Frequency-based forgetting
+      uses retrieval behavior to determine which mem
+  - id: CKU-0019
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - forgetting
+    run: Run_004
+    label: combination of forgetting curves and dynamic weight regulation → real-time
+      correction and adaptive updating
+    preview: combination of forgetting curves and dynamic weight regulation causes
+      real-time correction and adaptive updating. integr
+  - id: CKU-0029
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - efficiency
+    run: Run_004
+    label: System efficiency → scalability and user experience
+    preview: System efficiency causes scalability and user experience. System efficiency,
+      by evaluating engineering viability, direct
+  - id: CKU-0010
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - improve
+    run: Run_007
+    label: Empirical data showing improvement → Transition to Pattern C
+    preview: Empirical data showing improvement causes Transition to Pattern C. When
+      empirical data demonstrates that learned control
+  - id: CKU-0017
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - improve
+    run: Run_008
+    label: Inference costs decline → Economic viability of agentic memory improves
+    preview: Inference costs decline causes Economic viability of agentic memory improves.
+      As inference costs decrease, the computati
+  - id: CKU-0025
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - improve
+    run: Run_009
+    label: Introduction of skills (procedural memory) → improved reliability and reduced
+      inference cost
+    preview: 'Introduction of skills (procedural memory) causes improved reliability
+      and reduced inference cost. By treating tool use '
+  - id: CKU-0037
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - efficiency
+    run: Run_010
+    label: Reliance on raw data → retrieval efficiency and context window consumption
+    preview: Reliance on raw data causes retrieval efficiency and context window consumption.
+      Reliance on raw data imposes challenges
+  - id: CKU-0038
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - improve
+    run: Run_010
+    label: Distillation of schemas → Improved robustness
+    preview: Distillation of schemas causes Improved robustness. By constraining the
+      search space through generalizable schemas, stra
+  - id: CKU-0057
+    score: 0.3333
+    match_type: keyword
+    matched_keywords:
+    - improve
+    run: Run_010
+    label: Index-based routing mechanism → Improved retrieval precision
+    preview: Index-based routing mechanism causes Improved retrieval precision. Coarse-to-fine
+      retrieval moves from domain layer to e
+  max_corpus_sim: 0.7513
+  corpus_relevant: true
+- id: Q20
+  type: WHY
+  text: Why does merging multi-source memory without conflict checks cause hallucinations?
+  gold_ckus:
+  - CKU-0021
+  cross_paper: true
+  notes: ''
+  candidates:
+  - id: CKU-0019
+    score: 0.8419
+    match_type: embedding
+    run: Run_009
+    label: Merging without checks → Hallucinations
+    preview: 'Merging without checks causes Hallucinations. Retrieved and parametric
+      content are merged without consistency checks or '
+  - id: CKU-0030
+    score: 0.7349
+    match_type: embedding
+    run: Run_009
+    label: Self-Memory Alignment → Factual Hallucinations
+    preview: 'Self-Memory Alignment causes Factual Hallucinations. '
+  - id: CKU-0007
+    score: 0.6828
+    match_type: embedding
+    run: Run_004
+    label: Validated memories → Knowledge
+    preview: Validated memories causes Knowledge. Through consolidation, summarization,
+      and schema alignment.
+  - id: CKU-0064
+    score: 0.6697
+    match_type: embedding
+    run: Run_010
+    label: Integration of heterogeneous signals → Unified representations
+    preview: Integration of heterogeneous signals causes Unified representations.
+      Memory generation fuses fragmented signals into uni
+  - id: CKU-0006
+    score: 0.6667
+    match_type: embedding
+    run: Run_004
+    label: Complementary division of hippocampus and neocortex → Capturing new episodes
+      without overwriting existing knowledge
+    preview: Complementary division of hippocampus and neocortex causes Capturing
+      new episodes without overwriting existing knowledge
+  - id: CKU-0021
+    score: 0.662
+    match_type: embedding
+    run: Run_008
+    label: Isolation of memory stores → Fragmented views
+    preview: Isolation of memory stores causes Fragmented views. The isolation of
+      memory stores in different applications prevents sh
+  - id: CKU-0067
+    score: 0.6545
+    match_type: embedding
+    run: Run_010
+    label: Memory mechanisms → entity consistency
+    preview: Memory mechanisms causes entity consistency. Memory mechanisms anchor
+      generation to previously produced content, preserv
+  - id: CKU-0008
+    score: 0.6499
+    match_type: embedding
+    run: Run_008
+    label: Sleep-time compute → Transformation of Storage
+    preview: Sleep-time compute causes Transformation of Storage. Sleep-time compute
+      reorganizes, consolidates, and optimizes the mem
+  - id: CKU-0003
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - without
+    run: Run_008
+    label: Storage without downstream utility → being memory
+    preview: Storage without downstream utility causes being memory. Without downstream
+      utility, storage is archival, not memory.
+  - id: CKU-0027
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - source
+    run: Run_008
+    label: Diversity in source modality → Different extraction strategies
+    preview: Diversity in source modality causes Different extraction strategies.
+      The text states that due to the diversity in source
+  - id: CKU-0034
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_008
+    label: Multi-round retrieval policies → Feedback-driven retrieval
+    preview: 'Multi-round retrieval policies causes Feedback-driven retrieval. Policies
+      that decide when to re-query, refine queries, '
+  - id: CKU-0035
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_009
+    label: Adding multimodal tasks → testing reasoning with images
+    preview: 'Adding multimodal tasks causes testing reasoning with images. By incorporating
+      multimodal tasks, the dataset allows for '
+  - id: CKU-0010
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_010
+    label: Graph structure → multi-hop relational reasoning
+    preview: Graph structure causes multi-hop relational reasoning. The graph representation
+      allows traversal and ranking algorithms,
+  max_corpus_sim: 0.6732
+  corpus_relevant: true
+- id: Q22
+  type: WHY
+  text: Why does long-term memory enable continuity and personalisation in AI agents?
+  gold_ckus:
+  - CKU-0003
+  - CKU-0008
+  - CKU-0034
+  - CKU-0037
+  - CKU-0196
+  - CKU-0220
+  - CKU-0226
+  cross_paper: true
+  notes: ''
+  candidates:
+  - id: CKU-0003
+    score: 0.8303
+    match_type: embedding
+    run: Run_004
+    label: AI memory → transformation of AI systems
+    preview: AI memory causes transformation of AI systems. By serving as a prerequisite
+      for models to evolve into persistently adapt
+  - id: CKU-0005
+    score: 0.8136
+    match_type: embedding
+    run: Run_009
+    label: Long-term memory → Continuity, personalization, knowledge grounding
+    preview: Long-term memory causes Continuity, personalization, knowledge grounding.
+      By storing, managing, and utilizing informatio
+  - id: CKU-0077
+    score: 0.795
+    match_type: embedding
+    run: Run_010
+    label: persistent memory and user profiles → personalized long-term interactions
+    preview: 'persistent memory and user profiles causes personalized long-term interactions.
+      persistent memory stores user data over '
+  - id: CKU-0001
+    score: 0.7938
+    match_type: embedding
+    run: Run_010
+    label: Agent memory → Long-horizon reasoning
+    preview: Agent memory causes Long-horizon reasoning. Memory underpins long-horizon
+      reasoning by providing a foundation for sustai
+  - id: CKU-0071
+    score: 0.779
+    match_type: embedding
+    run: Run_010
+    label: Memory → Temporal coherence
+    preview: Memory causes Temporal coherence. Memory serves as an essential substrate
+      through which agents achieve temporal coherenc
+  - id: CKU-0037
+    score: 0.7734
+    match_type: embedding
+    run: Run_004
+    label: Memory → coherent long-term social behavior
+    preview: Memory causes coherent long-term social behavior. By recording shared
+      events and private experiences, memory allows agen
+  - id: CKU-0034
+    score: 0.7679
+    match_type: embedding
+    run: Run_010
+    label: Mirroring human procedural memory → continual learning and self-evolution
+    preview: Mirroring human procedural memory causes continual learning and self-evolution.
+      By structuring memory systems to reflect
+  - id: CKU-0023
+    score: 0.7406
+    match_type: embedding
+    run: Run_008
+    label: Memory → knowledge accumulation
+    preview: Memory causes knowledge accumulation. Memory allows agents to retain
+      information across extended temporal horizons, accu
+  - id: CKU-0027
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_004
+    label: Long-term interaction → Dynamic updating capability
+    preview: Long-term interaction causes Dynamic updating capability. To maintain
+      long-term interaction, the system must dynamically
+  - id: CKU-0039
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_004
+    label: Finite context window → Long-term experience accommodation
+    preview: Finite context window causes Long-term experience accommodation. Finite
+      context windows cannot substitute for persistent
+  - id: CKU-0044
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_004
+    label: Hierarchical memory → long-term reasoning
+    preview: Hierarchical memory causes long-term reasoning. By organizing information
+      hierarchically, which allows for more efficien
+  - id: CKU-0046
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_004
+    label: long-term memory → enhanced LLMs
+    preview: long-term memory causes enhanced LLMs. Adding long-term memory improves
+      the capabilities of large language models.
+  - id: CKU-0029
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_009
+    label: Recursively summarizing → long-term dialogue memory
+    preview: 'Recursively summarizing causes long-term dialogue memory. '
+  - id: CKU-0009
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_010
+    label: Few-shot prompting → long-term memory
+    preview: Few-shot prompting causes long-term memory. By incorporating past exemplars
+      or distilled task summaries through retrieva
+  - id: CKU-0047
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_010
+    label: Abstraction mechanisms → Long-term persona coherence
+    preview: Abstraction mechanisms causes Long-term persona coherence. By converting
+      dialogue turns into high-level thoughts or enri
+  - id: CKU-0068
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_010
+    label: Memory mechanism → long-term consistency
+    preview: Memory mechanism causes long-term consistency. Stores spatial/semantic
+      info from previous steps, ensuring next chunk ali
+  - id: CKU-0076
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - long
+    - term
+    run: Run_010
+    label: Recursively summarizing → long-term dialogue memory
+    preview: Recursively summarizing causes long-term dialogue memory. By recursively
+      summarizing information, the model can retain a
+  - id: CKU-0007
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_007
+    label: Long-context models → Performance on selective retrieval tasks
+    preview: Long-context models causes Performance on selective retrieval tasks.
+      Long-context models consistently underperform purpo
+  - id: CKU-0008
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - term
+    run: Run_009
+    label: Memory Consolidation → stabilization of short-term context
+    preview: Memory Consolidation causes stabilization of short-term context. By transforming
+      short-term context into enduring repres
+  - id: CKU-0010
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - term
+    run: Run_009
+    label: Prior thinking processes → Intermediate reasoning steps
+    preview: Prior thinking processes causes Intermediate reasoning steps. Memory
+      of prior thinking processes is used to guide interm
+  - id: CKU-0038
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - term
+    run: Run_009
+    label: Adding regularization term → Sequential editing
+    preview: Adding regularization term causes Sequential editing. Protects preserved
+      knowledge by projecting perturbation onto the n
+  - id: CKU-0043
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_009
+    label: Recursive memory consolidation → Long-horizon consistency
+    preview: 'Recursive memory consolidation causes Long-horizon consistency. Through
+      recursive memory consolidation, agents maintain '
+  - id: CKU-0013
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_010
+    label: ReAct's idea → studies on long-horizon tasks
+    preview: 'ReAct''s idea causes studies on long-horizon tasks. The introduction
+      of ReAct''s idea led to a series of studies focusing '
+  max_corpus_sim: 0.8031
+  corpus_relevant: true
+- id: Q23
+  type: WHY
+  text: Why does parametric memory provide more stable reasoning than contextual memory?
+  gold_ckus:
+  - CKU-0013
+  cross_paper: true
+  notes: ''
+  candidates:
+  - id: CKU-0020
+    score: 0.874
+    match_type: embedding
+    run: Run_009
+    label: Parametric memory → Stable reasoning
+    preview: Parametric memory causes Stable reasoning. Large-scale parametric memory
+      encodes cross-domain knowledge within model wei
+  - id: CKU-0013
+    score: 0.8079
+    match_type: embedding
+    run: Run_004
+    label: Parametric memory → Rapid inference
+    preview: Parametric memory causes Rapid inference. Parametric memory is embedded
+      in model parameters, allowing direct access with
+  - id: CKU-0024
+    score: 0.7981
+    match_type: embedding
+    run: Run_008
+    label: Grounding outputs in structured memory → Reliance on parametric knowledge
+    preview: Grounding outputs in structured memory causes Reliance on parametric
+      knowledge. Structured memory provides verifiable co
+  - id: CKU-0021
+    score: 0.754
+    match_type: embedding
+    run: Run_010
+    label: Internal Parametric Memory → adding extra parameters
+    preview: Internal Parametric Memory causes adding extra parameters. Internal Parametric
+      Memory embeds knowledge directly into the
+  - id: CKU-0004
+    score: 0.7425
+    match_type: embedding
+    run: Run_009
+    label: Pretraining or post-training → embedding of Parametric Memory
+    preview: 'Pretraining or post-training causes embedding of Parametric Memory.
+      Parametric Memory is acquired during pretraining or '
+  - id: CKU-0001
+    score: 0.7368
+    match_type: embedding
+    run: Run_009
+    label: Categorizing memory into parametric and contextual forms → Identifying
+      four key research topics
+    preview: Categorizing memory into parametric and contextual forms causes Identifying
+      four key research topics. By defining six co
+  - id: CKU-0001
+    score: 0.732
+    match_type: embedding
+    run: Run_004
+    label: Memory → dynamic adaptation, complex reasoning, experiential learning
+    preview: Memory causes dynamic adaptation, complex reasoning, experiential learning.
+      Memory is described as a cornerstone of cogn
+  - id: CKU-0015
+    score: 0.7266
+    match_type: embedding
+    run: Run_009
+    label: Parametric memory unlearning → Selective forgetting
+    preview: 'Parametric memory unlearning causes Selective forgetting. By removing
+      specific memory while retaining unrelated memory, '
+  - id: CKU-0035
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - stable
+    run: Run_004
+    label: Storing stable preferences → Personalized responses
+    preview: Storing stable preferences causes Personalized responses. Stable preferences
+      (e.g., formatting, tone) are written over t
+  - id: CKU-0044
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_004
+    label: Hierarchical memory → long-term reasoning
+    preview: Hierarchical memory causes long-term reasoning. By organizing information
+      hierarchically, which allows for more efficien
+  - id: CKU-0042
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_008
+    label: Graph-based memory architectures → sophisticated reasoning, personalization,
+      continual learning
+    preview: Graph-based memory architectures causes sophisticated reasoning, personalization,
+      continual learning. By shifting from s
+  - id: CKU-0002
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_009
+    label: Storing temporally anchored experiences → reasoning and adapting
+    preview: Storing temporally anchored experiences causes reasoning and adapting.
+      Episodic memory stores experiences that provide c
+  - id: CKU-0010
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_009
+    label: Prior thinking processes → Intermediate reasoning steps
+    preview: Prior thinking processes causes Intermediate reasoning steps. Memory
+      of prior thinking processes is used to guide interm
+  - id: CKU-0017
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_009
+    label: Cross-textual integration → deeper reasoning
+    preview: Cross-textual integration causes deeper reasoning. by integrating multi-format
+      memory to generate factually and semantic
+  - id: CKU-0027
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_009
+    label: Abstraction-of-Thought → Better Reasoning
+    preview: Abstraction-of-Thought causes Better Reasoning. The integration of abstraction-of-thought
+      processes into language models
+  - id: CKU-0031
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_009
+    label: GPT-4o-mini's zero-shot reasoning → cost-effective topic relevance estimation
+    preview: GPT-4o-mini's zero-shot reasoning causes cost-effective topic relevance
+      estimation. The model's strong zero-shot reasoni
+  - id: CKU-0003
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_010
+    label: Reinforcement learning → Internalization of reasoning and tool-use
+    preview: Reinforcement learning causes Internalization of reasoning and tool-use.
+      Reinforcement learning allows these abilities t
+  - id: CKU-0012
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_010
+    label: Structural organization of stored tokens → Efficiency in search, update,
+      and reasoning
+    preview: Structural organization of stored tokens causes Efficiency in search,
+      update, and reasoning. The way tokens are organize
+  - id: CKU-0019
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - contextual
+    run: Run_010
+    label: Effective node linking → Comprehensive contextual knowledge
+    preview: Effective node linking causes Comprehensive contextual knowledge. By
+      establishing links between nodes, memories leverage
+  - id: CKU-0026
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_010
+    label: Generating compact latent representations → Efficient reasoning
+    preview: Generating compact latent representations causes Efficient reasoning.
+      By avoiding repeated processing of full context, c
+  - id: CKU-0060
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - more
+    run: Run_010
+    label: Fusion of heterogeneous retrieval signals → more comprehensive results
+    preview: Fusion of heterogeneous retrieval signals causes more comprehensive results.
+      By combining keyword matching precision wit
+  max_corpus_sim: 0.7605
+  corpus_relevant: true
+- id: Q24
+  type: WHY
+  text: Why does memory compression lead to performance degradation?
+  gold_ckus:
+  - CKU-0118
+  - CKU-0119
+  cross_paper: true
+  notes: 'Gold updated 2026-06-07: replaced CKU-0073 (Prompt compression → Accelerated
+    inference, wrong causal direction) with CKU-0013 (Compressing contextual memory
+    → performance drop) and CKU-0014 (KV cache eviction → information loss and degradation)
+    from Run_009.'
+  candidates:
+  - id: CKU-0013
+    score: 0.7886
+    match_type: embedding
+    run: Run_009
+    label: Compressing contextual memory → performance drop
+    preview: Compressing contextual memory causes performance drop. Compressing contextual
+      memory reduces memory cost but may lead to
+  - id: CKU-0014
+    score: 0.7556
+    match_type: embedding
+    run: Run_009
+    label: KV cache eviction methods → performance
+    preview: KV cache eviction methods causes performance. KV cache eviction methods
+      achieve higher compression rates, which result i
+  - id: CKU-0016
+    score: 0.6848
+    match_type: embedding
+    run: Run_010
+    label: Memory compression → Direct lookup
+    preview: Memory compression causes Direct lookup. Compact semantic representations
+      or query-response pairs allow faster access to
+  - id: CKU-0046
+    score: 0.6618
+    match_type: embedding
+    run: Run_008
+    label: Assessment of memory retrieval and structural properties → Evaluation of
+      impact on downstream task performance
+    preview: 'Assessment of memory retrieval and structural properties causes Evaluation
+      of impact on downstream task performance. '
+  - id: CKU-0037
+    score: 0.6582
+    match_type: embedding
+    run: Run_008
+    label: Memory failures → User experience
+    preview: Memory failures causes User experience. Memory failures directly lead
+      to a degraded user experience by causing inconsist
+  - id: CKU-0011
+    score: 0.6462
+    match_type: embedding
+    run: Run_008
+    label: Attention mechanism's capacity limitation → Retrieval performance
+    preview: 'Attention mechanism''s capacity limitation causes Retrieval performance.
+      The attention mechanism cannot maintain uniform '
+  - id: CKU-0023
+    score: 0.6425
+    match_type: embedding
+    run: Run_009
+    label: Reliance on RAG and long context windows → Diminishing signal-to-noise
+      ratio and computational costs
+    preview: Reliance on RAG and long context windows causes Diminishing signal-to-noise
+      ratio and computational costs. Expanding con
+  - id: CKU-0007
+    score: 0.6422
+    match_type: embedding
+    run: Run_009
+    label: Forgetting operation → memory efficiency
+    preview: Forgetting operation causes memory efficiency. Forgetting selectively
+      suppresses outdated/irrelevant/harmful content, re
+  - id: CKU-0012
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_004
+    label: Storing and reusing action sequences → better task performance
+    preview: Storing and reusing action sequences causes better task performance.
+      By reusing learned action sequences, procedural mem
+  - id: CKU-0010
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_008
+    label: Operating outside training distribution → LLM performance
+    preview: Operating outside training distribution causes LLM performance. LLMs
+      degrade rapidly when required to operate outside th
+  - id: CKU-0006
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_009
+    label: Training on execution data → consistent task performance
+    preview: Training on execution data causes consistent task performance. Training
+      on execution data like trajectories and CoT reas
+  - id: CKU-0073
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - compression
+    run: Run_010
+    label: Prompt compression → Accelerated inference
+    preview: Prompt compression causes Accelerated inference. Compressing prompts
+      reduces input size, allowing faster processing by t
+  max_corpus_sim: 0.6542
+  corpus_relevant: true
+- id: Q25
+  type: WHY
+  text: Why does cross-textual integration of multi-source memory enable deeper reasoning?
+  gold_ckus:
+  - CKU-0122
+  cross_paper: false
+  notes: 'Gold updated 2026-06-07: replaced multimodal-fusion CKUs (CKU-0020, CKU-0053,
+    CKU-0064) with CKU-0017 (Run_009, ''Cross-textual integration causes deeper reasoning'',
+    embedding score 0.9053) — the precise causal KU for this query.'
+  candidates:
+  - id: CKU-0017
+    score: 0.9053
+    match_type: embedding
+    run: Run_009
+    label: Cross-textual integration → deeper reasoning
+    preview: Cross-textual integration causes deeper reasoning. by integrating multi-format
+      memory to generate factually and semantic
+  - id: CKU-0064
+    score: 0.7386
+    match_type: embedding
+    run: Run_010
+    label: Integration of heterogeneous signals → Unified representations
+    preview: Integration of heterogeneous signals causes Unified representations.
+      Memory generation fuses fragmented signals into uni
+  - id: CKU-0005
+    score: 0.7135
+    match_type: embedding
+    run: Run_010
+    label: Formalizing memory system → Unified treatment of memory phenomena
+    preview: 'Formalizing memory system causes Unified treatment of memory phenomena.
+      By enabling read/write interactions between the '
+  - id: CKU-0044
+    score: 0.7109
+    match_type: embedding
+    run: Run_004
+    label: Hierarchical memory → long-term reasoning
+    preview: Hierarchical memory causes long-term reasoning. By organizing information
+      hierarchically, which allows for more efficien
+  - id: CKU-0027
+    score: 0.7084
+    match_type: embedding
+    run: Run_009
+    label: Abstraction-of-Thought → Better Reasoning
+    preview: Abstraction-of-Thought causes Better Reasoning. The integration of abstraction-of-thought
+      processes into language models
+  - id: CKU-0019
+    score: 0.703
+    match_type: embedding
+    run: Run_010
+    label: Effective node linking → Comprehensive contextual knowledge
+    preview: Effective node linking causes Comprehensive contextual knowledge. By
+      establishing links between nodes, memories leverage
+  - id: CKU-0039
+    score: 0.6969
+    match_type: embedding
+    run: Run_010
+    label: Hybrid design → balance grounded evidence with generalizable logic
+    preview: Hybrid design causes balance grounded evidence with generalizable logic.
+      Integrating multiple forms of experiential memo
+  - id: CKU-0007
+    score: 0.6961
+    match_type: embedding
+    run: Run_004
+    label: Validated memories → Knowledge
+    preview: Validated memories causes Knowledge. Through consolidation, summarization,
+      and schema alignment.
+  - id: CKU-0018
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - cross
+    - integration
+    run: Run_009
+    label: Fusion → cross-modal integration
+    preview: Fusion causes cross-modal integration. Fusion aligns retrieved information
+      across diverse modalities, serving as a key m
+  - id: CKU-0035
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    - reasoning
+    run: Run_009
+    label: Adding multimodal tasks → testing reasoning with images
+    preview: 'Adding multimodal tasks causes testing reasoning with images. By incorporating
+      multimodal tasks, the dataset allows for '
+  - id: CKU-0010
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - multi
+    - reasoning
+    run: Run_010
+    label: Graph structure → multi-hop relational reasoning
+    preview: Graph structure causes multi-hop relational reasoning. The graph representation
+      allows traversal and ranking algorithms,
+  - id: CKU-0020
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - integration
+    - deeper
+    run: Run_010
+    label: non-parametric continual-learning setting → deeper passage integration
+    preview: non-parametric continual-learning setting causes deeper passage integration.
+      By extending the design into a non-parametr
+  - id: CKU-0001
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_004
+    label: Memory → dynamic adaptation, complex reasoning, experiential learning
+    preview: Memory causes dynamic adaptation, complex reasoning, experiential learning.
+      Memory is described as a cornerstone of cogn
+  - id: CKU-0008
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - integration
+    run: Run_004
+    label: Context window processing → Memory integration
+    preview: Context window processing causes Memory integration. The context window
+      processes discrete memory entries from input dat
+  - id: CKU-0012
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - cross
+    run: Run_007
+    label: Lack of standardized evaluation harness → Cross-paper comparison reliability
+    preview: Lack of standardized evaluation harness causes Cross-paper comparison
+      reliability. The absence of a shared evaluation fr
+  - id: CKU-0013
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_007
+    label: Chain-of-thought prompting → reasoning
+    preview: 'Chain-of-thought prompting causes reasoning. '
+  - id: CKU-0034
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_008
+    label: Multi-round retrieval policies → Feedback-driven retrieval
+    preview: 'Multi-round retrieval policies causes Feedback-driven retrieval. Policies
+      that decide when to re-query, refine queries, '
+  - id: CKU-0041
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - integration
+    run: Run_008
+    label: Graph-based memory structures → structured integration
+    preview: Graph-based memory structures causes structured integration. Graph-based
+      memory structures allow structured integration,
+  - id: CKU-0042
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_008
+    label: Graph-based memory architectures → sophisticated reasoning, personalization,
+      continual learning
+    preview: Graph-based memory architectures causes sophisticated reasoning, personalization,
+      continual learning. By shifting from s
+  - id: CKU-0002
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_009
+    label: Storing temporally anchored experiences → reasoning and adapting
+    preview: Storing temporally anchored experiences causes reasoning and adapting.
+      Episodic memory stores experiences that provide c
+  - id: CKU-0021
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_009
+    label: Editing facts → general reasoning
+    preview: Editing facts causes general reasoning. Directly modifying LLM weights
+      through editing can cause ripple effects that dam
+  - id: CKU-0031
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_009
+    label: GPT-4o-mini's zero-shot reasoning → cost-effective topic relevance estimation
+    preview: GPT-4o-mini's zero-shot reasoning causes cost-effective topic relevance
+      estimation. The model's strong zero-shot reasoni
+  - id: CKU-0003
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_010
+    label: Reinforcement learning → Internalization of reasoning and tool-use
+    preview: Reinforcement learning causes Internalization of reasoning and tool-use.
+      Reinforcement learning allows these abilities t
+  - id: CKU-0026
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - reasoning
+    run: Run_010
+    label: Generating compact latent representations → Efficient reasoning
+    preview: Generating compact latent representations causes Efficient reasoning.
+      By avoiding repeated processing of full context, c
+  - id: CKU-0053
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - integration
+    run: Run_010
+    label: Global Integration → structured knowledge
+    preview: Global Integration causes structured knowledge. Global Integration consolidates
+      high-level, structured knowledge from th
+  max_corpus_sim: 0.8159
+  corpus_relevant: true
+- id: Q26
+  type: WHY
+  text: Why does the need to expunge sensitive content require active unlearning?
+  gold_ckus:
+  - CKU-0009
+  - CKU-0015
+  cross_paper: true
+  notes: ''
+  candidates:
+  - id: CKU-0009
+    score: 0.9274
+    match_type: embedding
+    run: Run_009
+    label: need to expunge sensitive content → active unlearning
+    preview: need to expunge sensitive content causes active unlearning. the need
+      to remove sensitive, harmful, or private content dr
+  - id: CKU-0015
+    score: 0.6387
+    match_type: embedding
+    run: Run_009
+    label: Parametric memory unlearning → Selective forgetting
+    preview: 'Parametric memory unlearning causes Selective forgetting. By removing
+      specific memory while retaining unrelated memory, '
+  - id: CKU-0029
+    score: 0.5997
+    match_type: embedding
+    run: Run_010
+    label: Low readability → privacy protection
+    preview: Low readability causes privacy protection. Intrinsic privacy protection
+      arises from the low readability of latent repres
+  - id: CKU-0007
+    score: 0.5923
+    match_type: embedding
+    run: Run_009
+    label: Forgetting operation → memory efficiency
+    preview: Forgetting operation causes memory efficiency. Forgetting selectively
+      suppresses outdated/irrelevant/harmful content, re
+  - id: CKU-0010
+    score: 0.5849
+    match_type: embedding
+    run: Run_004
+    label: Deliberate retention during task execution → Maintenance and manipulation
+      of information
+    preview: Deliberate retention during task execution causes Maintenance and manipulation
+      of information. Deliberate retention allo
+  - id: CKU-0036
+    score: 0.5686
+    match_type: embedding
+    run: Run_010
+    label: Prioritizing fidelity → Episodes can be replayed or reused
+    preview: Prioritizing fidelity causes Episodes can be replayed or reused. By preserving
+      original alignment between situations and
+  - id: CKU-0004
+    score: 0.5608
+    match_type: embedding
+    run: Run_008
+    label: Information not derived from system's own experience → qualification as
+      memory
+    preview: Information not derived from system's own experience causes qualification
+      as memory. The distinction between internal ex
+  - id: CKU-0055
+    score: 0.5562
+    match_type: embedding
+    run: Run_010
+    label: Retrieval behavior → Prioritizing memory
+    preview: Retrieval behavior causes Prioritizing memory. Frequency-based forgetting
+      uses retrieval behavior to determine which mem
+  - id: CKU-0030
+    score: 0.2857
+    match_type: keyword
+    matched_keywords:
+    - require
+    - active
+    run: Run_004
+    label: Design choice of caching full abstractive summaries → massive inflation
+      in storage requirements
+    preview: Design choice of caching full abstractive summaries causes massive inflation
+      in storage requirements. Caching full abstr
+  - id: CKU-0016
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - need
+    run: Run_009
+    label: Difficulty in applying methods → Need for further investigation
+    preview: Difficulty in applying methods causes Need for further investigation.
+      High costs make methods difficult to apply to larg
+  - id: CKU-0039
+    score: 0.1429
+    match_type: keyword
+    matched_keywords:
+    - unlearning
+    run: Run_009
+    label: Computing logit difference → unlearning
+    preview: Computing logit difference causes unlearning. Derives an unlearned LLM
+      by calculating the difference in logits between t
+  max_corpus_sim: 0.5728
+  corpus_relevant: false
+- id: Q27
+  type: WHY
+  text: Why does the advancement of LLMs lead to a surge in memory-related publications?
+  gold_ckus:
+  - CKU-0002
+  cross_paper: false
+  notes: ''
+  candidates:
+  - id: CKU-0032
+    score: 0.9071
+    match_type: embedding
+    run: Run_009
+    label: Advancement of LLMs → Surge in publications
+    preview: Advancement of LLMs causes Surge in publications. The advancement of
+      LLMs directly shaped the quantity and quality of pu
+  - id: CKU-0046
+    score: 0.7986
+    match_type: embedding
+    run: Run_004
+    label: long-term memory → enhanced LLMs
+    preview: long-term memory causes enhanced LLMs. Adding long-term memory improves
+      the capabilities of large language models.
+  - id: CKU-0004
+    score: 0.7159
+    match_type: embedding
+    run: Run_007
+    label: LLM instruction-following ability → Quality of archival memory search
+    preview: LLM instruction-following ability causes Quality of archival memory search.
+      The quality of archival memory search depend
+  - id: CKU-0033
+    score: 0.7148
+    match_type: embedding
+    run: Run_009
+    label: LLM optimization for sequential text → effective use of structured inputs
+    preview: 'LLM optimization for sequential text causes effective use of structured
+      inputs. LLMs are optimized for sequential text, '
+  - id: CKU-0012
+    score: 0.6944
+    match_type: embedding
+    run: Run_009
+    label: Advances in techniques → citation impact
+    preview: 'Advances in techniques causes citation impact. Advances in memory-aware
+      fine-tuning, summarization, retrieval-augmented '
+  - id: CKU-0002
+    score: 0.6932
+    match_type: embedding
+    run: Run_004
+    label: Absence of memory mechanisms → Effective reuse of historical data
+    preview: Absence of memory mechanisms causes Effective reuse of historical data.
+      Standard LLMs treat each interaction as isolated
+  - id: CKU-0075
+    score: 0.6828
+    match_type: embedding
+    run: Run_010
+    label: large-scale simulation of LLM-driven generative agents → advances understanding
+    preview: 'large-scale simulation of LLM-driven generative agents causes advances
+      understanding. '
+  - id: CKU-0039
+    score: 0.6754
+    match_type: embedding
+    run: Run_008
+    label: Structural optimization methods → knowledge graph upgrade
+    preview: 'Structural optimization methods causes knowledge graph upgrade. Structural
+      optimization methods (e.g., topic extraction '
+  max_corpus_sim: 0.8304
+  corpus_relevant: true
+- id: Q28
+  type: WHY
+  text: Why does reliance on RAG and long context windows create diminishing signal-to-noise
+    ratio?
+  gold_ckus:
+  - CKU-0128
+  - CKU-0039
+  cross_paper: true
+  notes: 'Gold updated 2026-06-07: added CKU-0023 (Run_009, ''Reliance on RAG and
+    long context windows → Diminishing signal-to-noise ratio'', score 0.9022) as primary
+    gold; retained CKU-0039 as supporting KU.'
+  candidates:
+  - id: CKU-0023
+    score: 0.9022
+    match_type: embedding
+    run: Run_009
+    label: Reliance on RAG and long context windows → Diminishing signal-to-noise
+      ratio and computational costs
+    preview: Reliance on RAG and long context windows causes Diminishing signal-to-noise
+      ratio and computational costs. Expanding con
+  - id: CKU-0013
+    score: 0.6887
+    match_type: embedding
+    run: Run_009
+    label: Compressing contextual memory → performance drop
+    preview: Compressing contextual memory causes performance drop. Compressing contextual
+      memory reduces memory cost but may lead to
+  - id: CKU-0037
+    score: 0.6779
+    match_type: embedding
+    run: Run_010
+    label: Reliance on raw data → retrieval efficiency and context window consumption
+    preview: Reliance on raw data causes retrieval efficiency and context window consumption.
+      Reliance on raw data imposes challenges
+  - id: CKU-0042
+    score: 0.6587
+    match_type: embedding
+    run: Run_010
+    label: Single-turn working memory → Maximize utility of context window
+    preview: Single-turn working memory causes Maximize utility of context window.
+      Through input condensation and observation abstrac
+  - id: CKU-0034
+    score: 0.6556
+    match_type: embedding
+    run: Run_004
+    label: Persistent memory components → Overcoming context window limitations
+    preview: Persistent memory components causes Overcoming context window limitations.
+      Persistent memory components allow systems to
+  - id: CKU-0039
+    score: 0.6556
+    match_type: embedding
+    run: Run_004
+    label: Finite context window → Long-term experience accommodation
+    preview: Finite context window causes Long-term experience accommodation. Finite
+      context windows cannot substitute for persistent
+  - id: CKU-0008
+    score: 0.647
+    match_type: embedding
+    run: Run_004
+    label: Context window processing → Memory integration
+    preview: Context window processing causes Memory integration. The context window
+      processes discrete memory entries from input dat
+  - id: CKU-0007
+    score: 0.6412
+    match_type: embedding
+    run: Run_007
+    label: Long-context models → Performance on selective retrieval tasks
+    preview: Long-context models causes Performance on selective retrieval tasks.
+      Long-context models consistently underperform purpo
+  - id: CKU-0064
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - signal
+    - ratio
+    run: Run_010
+    label: Integration of heterogeneous signals → Unified representations
+    preview: Integration of heterogeneous signals causes Unified representations.
+      Memory generation fuses fragmented signals into uni
+  - id: CKU-0017
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - ratio
+    run: Run_004
+    label: Heat-based segmented paging strategy → dynamic migration and eviction
+    preview: Heat-based segmented paging strategy causes dynamic migration and eviction.
+      The heat-based segmented paging strategy all
+  - id: CKU-0027
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_004
+    label: Long-term interaction → Dynamic updating capability
+    preview: Long-term interaction causes Dynamic updating capability. To maintain
+      long-term interaction, the system must dynamically
+  - id: CKU-0033
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - reliance
+    run: Run_004
+    label: Reliance on GPT-4 → Increased costs
+    preview: Reliance on GPT-4 causes Increased costs. Using expensive models like
+      GPT-4 for benchmarking directly increases financia
+  - id: CKU-0044
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_004
+    label: Hierarchical memory → long-term reasoning
+    preview: Hierarchical memory causes long-term reasoning. By organizing information
+      hierarchically, which allows for more efficien
+  - id: CKU-0046
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_004
+    label: long-term memory → enhanced LLMs
+    preview: long-term memory causes enhanced LLMs. Adding long-term memory improves
+      the capabilities of large language models.
+  - id: CKU-0009
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - noise
+    run: Run_007
+    label: Noise in stored interactions → Retrieval precision
+    preview: Noise in stored interactions causes Retrieval precision. Noise such as
+      small talk and redundant confirmations reduces th
+  - id: CKU-0024
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - reliance
+    run: Run_008
+    label: Grounding outputs in structured memory → Reliance on parametric knowledge
+    preview: Grounding outputs in structured memory causes Reliance on parametric
+      knowledge. Structured memory provides verifiable co
+  - id: CKU-0031
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - ratio
+    run: Run_008
+    label: Semantic retrieval → Candidate generation
+    preview: 'Semantic retrieval causes Candidate generation. Semantic retrieval supports
+      fuzzy matching and basic concept alignment, '
+  - id: CKU-0041
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - ratio
+    run: Run_008
+    label: Graph-based memory structures → structured integration
+    preview: Graph-based memory structures causes structured integration. Graph-based
+      memory structures allow structured integration,
+  - id: CKU-0045
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - ratio
+    run: Run_008
+    label: incorporation of new experience and feedback → memory update
+    preview: incorporation of new experience and feedback causes memory update. the
+      agent incorporates new experience and feedback in
+  - id: CKU-0005
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_009
+    label: Long-term memory → Continuity, personalization, knowledge grounding
+    preview: Long-term memory causes Continuity, personalization, knowledge grounding.
+      By storing, managing, and utilizing informatio
+  - id: CKU-0011
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - ratio
+    run: Run_009
+    label: compact memory formats → effective generation
+    preview: compact memory formats causes effective generation. Compact memory formats
+      (e.g., dialogue turns or task-level observati
+  - id: CKU-0018
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - ratio
+    run: Run_009
+    label: Fusion → cross-modal integration
+    preview: Fusion causes cross-modal integration. Fusion aligns retrieved information
+      across diverse modalities, serving as a key m
+  - id: CKU-0022
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - ratio
+    run: Run_009
+    label: Persistent storage systems → Operationalization of memory
+    preview: 'Persistent storage systems causes Operationalization of memory. Persistent
+      storage systems (e.g., Neo4j, vector stores) '
+  - id: CKU-0029
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_009
+    label: Recursively summarizing → long-term dialogue memory
+    preview: 'Recursively summarizing causes long-term dialogue memory. '
+  - id: CKU-0043
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_009
+    label: Recursive memory consolidation → Long-horizon consistency
+    preview: 'Recursive memory consolidation causes Long-horizon consistency. Through
+      recursive memory consolidation, agents maintain '
+  - id: CKU-0001
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_010
+    label: Agent memory → Long-horizon reasoning
+    preview: Agent memory causes Long-horizon reasoning. Memory underpins long-horizon
+      reasoning by providing a foundation for sustai
+  - id: CKU-0006
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - ratio
+    run: Run_010
+    label: Communication actions → Collaboration / negotiation
+    preview: 'Communication actions causes Collaboration / negotiation. Structured
+      messages produced by agents through autoregressive '
+  - id: CKU-0020
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - ratio
+    run: Run_010
+    label: non-parametric continual-learning setting → deeper passage integration
+    preview: non-parametric continual-learning setting causes deeper passage integration.
+      By extending the design into a non-parametr
+  - id: CKU-0047
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_010
+    label: Abstraction mechanisms → Long-term persona coherence
+    preview: Abstraction mechanisms causes Long-term persona coherence. By converting
+      dialogue turns into high-level thoughts or enri
+  - id: CKU-0050
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - signal
+    run: Run_010
+    label: Latent encoding → Semantic signal preservation
+    preview: Latent encoding causes Semantic signal preservation. By bypassing human-readable
+      formats and encoding experiences direct
+  - id: CKU-0053
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - ratio
+    run: Run_010
+    label: Global Integration → structured knowledge
+    preview: Global Integration causes structured knowledge. Global Integration consolidates
+      high-level, structured knowledge from th
+  - id: CKU-0060
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - signal
+    run: Run_010
+    label: Fusion of heterogeneous retrieval signals → more comprehensive results
+    preview: Fusion of heterogeneous retrieval signals causes more comprehensive results.
+      By combining keyword matching precision wit
+  - id: CKU-0063
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - ratio
+    run: Run_010
+    label: Retrieval of memories → Generation of refined representations
+    preview: Retrieval of memories causes Generation of refined representations. Retrieved
+      memory items serve as raw material for rec
+  - id: CKU-0068
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_010
+    label: Memory mechanism → long-term consistency
+    preview: Memory mechanism causes long-term consistency. Stores spatial/semantic
+      info from previous steps, ensuring next chunk ali
+  - id: CKU-0076
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_010
+    label: Recursively summarizing → long-term dialogue memory
+    preview: Recursively summarizing causes long-term dialogue memory. By recursively
+      summarizing information, the model can retain a
+  - id: CKU-0077
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_010
+    label: persistent memory and user profiles → personalized long-term interactions
+    preview: 'persistent memory and user profiles causes personalized long-term interactions.
+      persistent memory stores user data over '
+  max_corpus_sim: 0.6266
+  corpus_relevant: true
+- id: Q30
+  type: HOW-SURE
+  text: How confident is the literature that human short-term memory holds about four
+    meaningful chunks?
+  gold_pkus:
+  - PKU-0003
+  cross_paper: false
+  notes: ''
+  candidates:
+  - id: PKU-0003
+    score: 0.8762
+    match_type: embedding
+    run: Run_004
+    label: Human short-term memory capacity
+    preview: Human short-term memory can hold about four meaningful chunks.
+  - id: PKU-0002
+    score: 0.7122
+    match_type: embedding
+    run: Run_008
+    label: Memory capacity of AI systems
+    preview: Short-term memory is bounded by the context window, while long-term memory
+      is theoretically unbounded in capacity.
+  - id: PKU-0012
+    score: 0.6783
+    match_type: embedding
+    run: Run_010
+    label: Internal parameter memory suitability
+    preview: 'Internal parameter memory is more suitable for large-scale storage of
+      domain knowledge or task priors rather than short '
+  - id: PKU-0043
+    score: 0.6585
+    match_type: embedding
+    run: Run_010
+    label: Structural alignment between agent memory systems and human cognition models
+    preview: The architecture of contemporary agent memory systems has converged with
+      the Atkinson-Shiffrin multi-store model of huma
+  - id: PKU-0007
+    score: 0.6566
+    match_type: embedding
+    run: Run_004
+    label: Parametric memory
+    preview: Parametric memory is most suitable for relatively static foundational
+      knowledge rather than rapidly evolving information
+  - id: PKU-0021
+    score: 0.6496
+    match_type: embedding
+    run: Run_009
+    label: Memory volume in humans vs. agents
+    preview: Human memory is biologically limited in volume, while agent memory is
+      scalable and bounded only by storage and compute l
+  - id: PKU-0009
+    score: 0.6465
+    match_type: embedding
+    run: Run_010
+    label: Memory boundaries based on cognitive psychology
+    preview: Research has begun to define memory boundaries based on cognitive psychology.
+  - id: PKU-0005
+    score: 0.6438
+    match_type: embedding
+    run: Run_010
+    label: Token-level memory
+    preview: Token-level memory is the most common memory form and has the largest
+      body of existing work.
+  - id: PKU-0004
+    score: 0.1
+    match_type: keyword
+    matched_keywords:
+    - human
+    run: Run_007
+    label: Performance of Reflexion on HumanEval benchmark
+    preview: Reflexion achieves 91% pass@1 on HumanEval compared to 80% for GPT-4
+      without reflection.
+  - id: PKU-0006
+    score: 0.1
+    match_type: keyword
+    matched_keywords:
+    - human
+    run: Run_007
+    label: Performance of RAG-augmented LLMs vs. humans on temporal/causal tasks
+    preview: RAG-augmented LLMs lag far behind humans on tasks requiring temporal
+      and causal dynamics.
+  max_corpus_sim: 0.6694
+  corpus_relevant: true
+- id: Q31
+  type: HOW-SURE
+  text: How strong is the evidence that long-term memory will remain a core capability
+    of foundation models?
+  gold_pkus:
+  - PKU-0001
+  - PKU-0029
+  cross_paper: true
+  notes: ''
+  candidates:
+  - id: PKU-0001
+    score: 0.8418
+    match_type: embedding
+    run: Run_010
+    label: Memory as a core capability of foundation model-based agents
+    preview: Memory has emerged and will continue to remain a core capability of foundation
+      model-based agents.
+  - id: PKU-0005
+    score: 0.7271
+    match_type: embedding
+    run: Run_009
+    label: Long-term memory in LLM agents
+    preview: Long-term memory in LLM agents enables continuity, personalization, and
+      knowledge grounding in real-world applications s
+  - id: PKU-0003
+    score: 0.7239
+    match_type: embedding
+    run: Run_004
+    label: Human short-term memory capacity
+    preview: Human short-term memory can hold about four meaningful chunks.
+  - id: PKU-0002
+    score: 0.7031
+    match_type: embedding
+    run: Run_008
+    label: Memory capacity of AI systems
+    preview: Short-term memory is bounded by the context window, while long-term memory
+      is theoretically unbounded in capacity.
+  - id: PKU-0029
+    score: 0.7006
+    match_type: embedding
+    run: Run_004
+    label: Context window of LLMs
+    preview: The finite context window of large language models (LLMs) cannot substitute
+      for persistent storage in accommodating long
+  - id: PKU-0035
+    score: 0.6856
+    match_type: embedding
+    run: Run_009
+    label: MemoryBank dataset
+    preview: MemoryBank enhances LLMs with long-term memory, adapting to user personalities
+      and evolving contexts.
+  - id: PKU-0016
+    score: 0.6849
+    match_type: embedding
+    run: Run_009
+    label: Fusion methods in multi-modal coordination
+    preview: Current fusion methods often fall short in supporting long-term multimodal
+      memory management.
+  - id: PKU-0020
+    score: 0.673
+    match_type: embedding
+    run: Run_010
+    label: Working memory in LLMs
+    preview: Current large language models (LLMs) do not exhibit human-like working
+      memory characteristics.
+  - id: PKU-0013
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - core
+    run: Run_004
+    label: Heat score calculation
+    preview: The Heat score is calculated based on factors including access frequency,
+      interaction depth, and time decay.
+  - id: PKU-0009
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_008
+    label: Attention mechanism's performance in long contexts
+    preview: Performance collapses at context lengths beyond approximately fifty thousand
+      tokens.
+  - id: PKU-0011
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_009
+    label: Long-context LLMs' ability to retrieve information from the middle of the
+      context
+    preview: Long-context LLMs miss crucial information in the middle of the context
+      during tasks such as question answering and key-
+  - id: PKU-0014
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_009
+    label: Research attention distribution across editing, unlearning, and lifelong
+      learning.
+    preview: Editing has attracted more attention than unlearning and lifelong learning
+      in research publications.
+  - id: PKU-0026
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_009
+    label: Publication trends in long-context and parametric memory
+    preview: The publication quantity and quality for long-context and parametric
+      memory surged in 2023, directly shaped by the advan
+  - id: PKU-0033
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_009
+    label: LongMemEval dataset
+    preview: LongMemEval benchmarks chat assistants on long-term memory abilities,
+      including temporal reasoning.
+  - id: PKU-0006
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_010
+    label: Studies on long-horizon interaction tasks
+    preview: A series of studies began focusing on long-horizon interaction tasks
+      following the introduction of ReAct.
+  - id: PKU-0008
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - capability
+    run: Run_010
+    label: Multimodal capability of Optimus-1
+    preview: Optimus-1 supports multimodal capabilities beyond text.
+  - id: PKU-0010
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - long
+    run: Run_010
+    label: Performance of HAT in long-context question answering
+    preview: HAT (A et al., 2024) performs better than flat vector indices in long-context
+      question answering.
+  max_corpus_sim: 0.7247
+  corpus_relevant: true
+- id: Q33
+  type: HOW-SURE
+  text: How well do state-of-the-art models perform on memory retrieval benchmarks?
+  gold_pkus:
+  - PKU-0014
+  - PKU-0018
+  - PKU-0075
+  - PKU-0126
+  cross_paper: true
+  notes: ''
+  candidates:
+  - id: PKU-0008
+    score: 0.7622
+    match_type: embedding
+    run: Run_009
+    label: Performance of state-of-the-art models in memory retrieval tasks
+    preview: State-of-the-art models achieve Recall@5 above 90 on the 2Wiki and MemoryBank
+      datasets.
+  - id: PKU-0027
+    score: 0.6929
+    match_type: embedding
+    run: Run_009
+    label: Distribution of focus across memory types and operations
+    preview: Research predominantly focuses on parametric memory and contextual unstructured
+      memory, with most work centered on compr
+  - id: PKU-0028
+    score: 0.6667
+    match_type: embedding
+    run: Run_009
+    label: Memory indexing mechanisms in LLMs
+    preview: Memory indexing mechanisms for LLMs have received limited attention.
+  - id: PKU-0022
+    score: 0.6647
+    match_type: embedding
+    run: Run_009
+    label: Existing benchmarks
+    preview: Existing benchmarks rarely assess core operations such as consolidation,
+      updating, retrieval, and forgetting in dynamic,
+  - id: PKU-0041
+    score: 0.6558
+    match_type: embedding
+    run: Run_010
+    label: Memory management in world models
+    preview: Active memory management significantly outperforms static retrieval methods
+      in handling functional infinite context.
+  - id: PKU-0023
+    score: 0.6527
+    match_type: embedding
+    run: Run_008
+    label: Graph-based memory architectures
+    preview: Graph-based memory architectures demonstrate superior performance in
+      applications requiring multi-session coherence, per
+  - id: PKU-0030
+    score: 0.6519
+    match_type: embedding
+    run: Run_009
+    label: MemoryBench dataset
+    preview: MemoryBench is a comprehensive benchmark for memory correctness, persistence,
+      and continual learning.
+  - id: PKU-0011
+    score: 0.647
+    match_type: embedding
+    run: Run_008
+    label: Retrieval latency in RAG systems
+    preview: Retrieval latency in RAG systems is typically sub-100ms for approximate
+      nearest-neighbor search.
+  - id: PKU-0001
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - perform
+    - retrieval
+    run: Run_008
+    label: Attention-based retrieval performance in long contexts
+    preview: Models struggle to attend to information positioned in the middle of
+      long contexts.
+  - id: PKU-0017
+    score: 0.4
+    match_type: keyword
+    matched_keywords:
+    - perform
+    - retrieval
+    run: Run_008
+    label: Retrieval accuracy as a performance measure
+    preview: Retrieval accuracy is not an end-to-end performance measure but a proxy
+      metric.
+  - id: PKU-0010
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - retrieval
+    run: Run_004
+    label: Retrieval efficiency of H-MEM
+    preview: 'Hierarchical Memory Architecture (H-MEM) significantly improves retrieval
+      efficiency for large-scale memory by avoiding '
+  - id: PKU-0012
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - retrieval
+    run: Run_004
+    label: Zep's memory retrieval method
+    preview: Zep implements graph-based retrieval through its Graphiti engine.
+  - id: PKU-0014
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - perform
+    run: Run_004
+    label: Performance of Mem-0g compared to the base system
+    preview: Mem-0g delivers modest gains over the base system on long-dialogue benchmarks.
+  - id: PKU-0004
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - perform
+    run: Run_007
+    label: Performance of Reflexion on HumanEval benchmark
+    preview: Reflexion achieves 91% pass@1 on HumanEval compared to 80% for GPT-4
+      without reflection.
+  - id: PKU-0005
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - perform
+    run: Run_007
+    label: AgeMem's performance in memory management
+    preview: AgeMem consistently outperforms strong baselines across five long-horizon
+      benchmarks.
+  - id: PKU-0006
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - perform
+    run: Run_007
+    label: Performance of RAG-augmented LLMs vs. humans on temporal/causal tasks
+    preview: RAG-augmented LLMs lag far behind humans on tasks requiring temporal
+      and causal dynamics.
+  - id: PKU-0007
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - perform
+    run: Run_007
+    label: Performance of Voyager in open-world game agents
+    preview: Voyager achieves 3.3× more unique items and 15.3× faster milestone progression
+      than prior agents.
+  - id: PKU-0009
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - perform
+    run: Run_008
+    label: Attention mechanism's performance in long contexts
+    preview: Performance collapses at context lengths beyond approximately fifty thousand
+      tokens.
+  - id: PKU-0018
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - state
+    run: Run_008
+    label: Current state of application memory systems
+    preview: Current applications maintain independent memory stores without sharing
+      information across application boundaries.
+  - id: PKU-0024
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - perform
+    run: Run_008
+    label: Performance of LLM-based extraction versus traditional NER and relation
+      classification
+    preview: Large Language Models (LLMs) outperform traditional Named Entity Recognition
+      (NER) and relation classification pipelines
+  - id: PKU-0026
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - retrieval
+    run: Run_008
+    label: Structured retrieval's role in knowledge memory
+    preview: Structured retrieval is particularly central to knowledge memory.
+  - id: PKU-0029
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - retrieval
+    run: Run_008
+    label: Multi-round retrieval implementation
+    preview: 'Multi-round retrieval can be implemented with policies that decide whether
+      to re-query, how to refine queries, and when '
+  - id: PKU-0032
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - benchmarks
+    run: Run_008
+    label: Evaluation of memory updates in Interaction benchmarks
+    preview: Many Interaction benchmarks lack explicit supervision for memory updates
+      when dealing with conflicting facts.
+  - id: PKU-0033
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - benchmarks
+    run: Run_008
+    label: Effectiveness of memory in web interaction benchmarks
+    preview: Success in web interaction benchmarks can sometimes be achieved via simple
+      heuristics, requiring controlled settings lik
+  - id: PKU-0034
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - perform
+    run: Run_008
+    label: Memory system performance comparison
+    preview: The ENGRAM project demonstrated that a basic typed memory structure can
+      achieve comparable performance to complex memory
+  - id: PKU-0003
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - perform
+    run: Run_009
+    label: Log-log regression model performance
+    preview: The log-log regression model achieved the best fit with an R² value of
+      0.97 for the Relative Citation Index (RCI).
+  - id: PKU-0013
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - perform
+    run: Run_009
+    label: Performance of prompt-based vs. meta-learning methods
+    preview: Prompt-based methods achieve stronger overall performance compared to
+      meta-learning methods across all benchmarks.
+  - id: PKU-0049
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - perform
+    run: Run_009
+    label: Performance of SELF-PARAM in memory tasks
+    preview: SELF-PARAM achieves superior performance on factual, associative, and
+      sense-making memory tasks compared to other method
+  - id: PKU-0035
+    score: 0.2
+    match_type: keyword
+    matched_keywords:
+    - retrieval
+    run: Run_010
+    label: Generative retrieval vs. traditional retrieval methods
+    preview: Generative retrieval often outperforms traditional retrieval methods
+      in small-scale settings.
+  max_corpus_sim: 0.7585
+  corpus_relevant: true
+- id: Q35
+  type: HOW-SURE
+  text: How strong is the evidence that KV cache storage optimisation methods preserve
+    performance?
+  gold_pkus:
+  - PKU-0014
+  - PKU-0016
+  cross_paper: true
+  notes: ''
+  candidates:
+  - id: PKU-0012
+    score: 0.8686
+    match_type: embedding
+    run: Run_009
+    label: KV cache storage optimization methods
+    preview: KV cache storage optimization methods achieve the best trade-off between
+      effectiveness and efficiency compared to KV cac
+  - id: PKU-0034
+    score: 0.6524
+    match_type: embedding
+    run: Run_008
+    label: Memory system performance comparison
+    preview: The ENGRAM project demonstrated that a basic typed memory structure can
+      achieve comparable performance to complex memory
+  - id: PKU-0029
+    score: 0.6518
+    match_type: embedding
+    run: Run_010
+    label: VLN's pooling mechanism
+    preview: VLN improves precision and storage efficiency when capacity is saturated.
+  - id: PKU-0023
+    score: 0.627
+    match_type: embedding
+    run: Run_008
+    label: Graph-based memory architectures
+    preview: Graph-based memory architectures demonstrate superior performance in
+      applications requiring multi-session coherence, per
+  - id: PKU-0033
+    score: 0.6238
+    match_type: embedding
+    run: Run_008
+    label: Effectiveness of memory in web interaction benchmarks
+    preview: Success in web interaction benchmarks can sometimes be achieved via simple
+      heuristics, requiring controlled settings lik
+  - id: PKU-0012
+    score: 0.6232
+    match_type: embedding
+    run: Run_010
+    label: Internal parameter memory suitability
+    preview: 'Internal parameter memory is more suitable for large-scale storage of
+      domain knowledge or task priors rather than short '
+  - id: PKU-0008
+    score: 0.623
+    match_type: embedding
+    run: Run_004
+    label: Vector storage
+    preview: Vector storage is especially useful for capturing and retrieving information
+      based on semantic similarity rather than ex
+  - id: PKU-0015
+    score: 0.6171
+    match_type: embedding
+    run: Run_010
+    label: Latent memory transformation methods
+    preview: Latent memory transformation methods enable LLMs to extend usable context
+      length and improve reasoning performance witho
+  - id: PKU-0013
+    score: 0.25
+    match_type: keyword
+    matched_keywords:
+    - methods
+    - performance
+    run: Run_009
+    label: Performance of prompt-based vs. meta-learning methods
+    preview: Prompt-based methods achieve stronger overall performance compared to
+      meta-learning methods across all benchmarks.
+  - id: PKU-0014
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_004
+    label: Performance of Mem-0g compared to the base system
+    preview: Mem-0g delivers modest gains over the base system on long-dialogue benchmarks.
+  - id: PKU-0004
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_007
+    label: Performance of Reflexion on HumanEval benchmark
+    preview: Reflexion achieves 91% pass@1 on HumanEval compared to 80% for GPT-4
+      without reflection.
+  - id: PKU-0005
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_007
+    label: AgeMem's performance in memory management
+    preview: AgeMem consistently outperforms strong baselines across five long-horizon
+      benchmarks.
+  - id: PKU-0006
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_007
+    label: Performance of RAG-augmented LLMs vs. humans on temporal/causal tasks
+    preview: RAG-augmented LLMs lag far behind humans on tasks requiring temporal
+      and causal dynamics.
+  - id: PKU-0007
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_007
+    label: Performance of Voyager in open-world game agents
+    preview: Voyager achieves 3.3× more unique items and 15.3× faster milestone progression
+      than prior agents.
+  - id: PKU-0001
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_008
+    label: Attention-based retrieval performance in long contexts
+    preview: Models struggle to attend to information positioned in the middle of
+      long contexts.
+  - id: PKU-0009
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_008
+    label: Attention mechanism's performance in long contexts
+    preview: Performance collapses at context lengths beyond approximately fifty thousand
+      tokens.
+  - id: PKU-0017
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_008
+    label: Retrieval accuracy as a performance measure
+    preview: Retrieval accuracy is not an end-to-end performance measure but a proxy
+      metric.
+  - id: PKU-0024
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_008
+    label: Performance of LLM-based extraction versus traditional NER and relation
+      classification
+    preview: Large Language Models (LLMs) outperform traditional Named Entity Recognition
+      (NER) and relation classification pipelines
+  - id: PKU-0003
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_009
+    label: Log-log regression model performance
+    preview: The log-log regression model achieved the best fit with an R² value of
+      0.97 for the Relative Citation Index (RCI).
+  - id: PKU-0016
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - methods
+    run: Run_009
+    label: Fusion methods in multi-modal coordination
+    preview: Current fusion methods often fall short in supporting long-term multimodal
+      memory management.
+  - id: PKU-0049
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_009
+    label: Performance of SELF-PARAM in memory tasks
+    preview: SELF-PARAM achieves superior performance on factual, associative, and
+      sense-making memory tasks compared to other method
+  - id: PKU-0010
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - performance
+    run: Run_010
+    label: Performance of HAT in long-context question answering
+    preview: HAT (A et al., 2024) performs better than flat vector indices in long-context
+      question answering.
+  - id: PKU-0022
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - methods
+    run: Run_010
+    label: Methods for processing high-dimensional streams (Synapse, VideoAgent, MA-LMM,
+      Context as Memory)
+    preview: The methods Synapse, VideoAgent, MA-LMM, and Context as Memory effectively
+      rewrite high-dimensional, redundant streams i
+  - id: PKU-0026
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - methods
+    run: Run_010
+    label: Structured construction methods
+    preview: Structured construction methods offer explainability and the ability
+      to handle complex relational queries.
+  - id: PKU-0027
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - methods
+    run: Run_010
+    label: Knowledge internalization methods
+    preview: Knowledge internalization methods can incur off-target effects and remain
+      vulnerable to catastrophic forgetting in conti
+  - id: PKU-0035
+    score: 0.125
+    match_type: keyword
+    matched_keywords:
+    - methods
+    run: Run_010
+    label: Generative retrieval vs. traditional retrieval methods
+    preview: Generative retrieval often outperforms traditional retrieval methods
+      in small-scale settings.
+  max_corpus_sim: 0.7294
+  corpus_relevant: true
+- id: Q39
+  type: HOW-SURE
+  text: How reliable is the claim that fusion methods in multi-modal memory coordination
+    improve cross-modal integration?
+  gold_pkus:
+  - PKU-0014
+  cross_paper: false
+  notes: ''
+  candidates:
+  - id: PKU-0016
+    score: 0.7971
+    match_type: embedding
+    run: Run_009
+    label: Fusion methods in multi-modal coordination
+    preview: Current fusion methods often fall short in supporting long-term multimodal
+      memory management.
+  - id: PKU-0038
+    score: 0.7037
+    match_type: embedding
+    run: Run_010
+    label: Latent memory as a technical path for integration of heterogeneous signals
+    preview: Latent memory might be a promising technical path for integrating heterogeneous
+      signals.
+  - id: PKU-0015
+    score: 0.6711
+    match_type: embedding
+    run: Run_009
+    label: Unified reasoning over heterogeneous, multi-source memories
+    preview: Unified reasoning over heterogeneous, multi-source memories remains a
+      major open challenge.
+  - id: PKU-0014
+    score: 0.6628
+    match_type: embedding
+    run: Run_010
+    label: Compact latent representations in memory systems
+    preview: Generating compact latent representations enables models to capture key
+      dynamics, long-range dependencies, or cross-moda
+  - id: PKU-0040
+    score: 0.6553
+    match_type: embedding
+    run: Run_010
+    label: Memory mechanisms in image and video generation systems
+    preview: In image and video generation systems, memory mechanisms are leveraged
+      not primarily to support agent decision making, b
+  - id: PKU-0023
+    score: 0.6454
+    match_type: embedding
+    run: Run_008
+    label: Graph-based memory architectures
+    preview: Graph-based memory architectures demonstrate superior performance in
+      applications requiring multi-session coherence, per
+  - id: PKU-0011
+    score: 0.6415
+    match_type: embedding
+    run: Run_004
+    label: Graph-based memory systems vs. traditional RAG-based memory architectures
+    preview: Graph-based memory systems substantially enhance multi-hop and temporal
+      reasoning capabilities compared to traditional R
+  - id: PKU-0034
+    score: 0.6398
+    match_type: embedding
+    run: Run_008
+    label: Memory system performance comparison
+    preview: The ENGRAM project demonstrated that a basic typed memory structure can
+      achieve comparable performance to complex memory
+  - id: PKU-0009
+    score: 0.2727
+    match_type: keyword
+    matched_keywords:
+    - multi
+    - modal
+    - modal
+    run: Run_004
+    label: Embedding-based multimodal memory in Minecraft environments
+    preview: Embedding-based multimodal memory demonstrates effectiveness in long-horizon
+      decision-making and multi-task execution in
+  - id: PKU-0046
+    score: 0.2727
+    match_type: keyword
+    matched_keywords:
+    - multi
+    - modal
+    - modal
+    run: Run_009
+    label: SWE-bench Multimodal dataset
+    preview: The SWE-bench Multimodal dataset contains 517 instances.
+  - id: PKU-0008
+    score: 0.2727
+    match_type: keyword
+    matched_keywords:
+    - multi
+    - modal
+    - modal
+    run: Run_010
+    label: Multimodal capability of Optimus-1
+    preview: Optimus-1 supports multimodal capabilities beyond text.
+  - id: PKU-0037
+    score: 0.2727
+    match_type: keyword
+    matched_keywords:
+    - multi
+    - modal
+    - modal
+    run: Run_010
+    label: Multimodal memory support in open-source frameworks
+    preview: Some open-source memory frameworks support multimodal memory.
+  - id: PKU-0007
+    score: 0.0909
+    match_type: keyword
+    matched_keywords:
+    - methods
+    run: Run_008
+    label: Computational cost and effectiveness of retrieval methods
+    preview: Intelligent query generation is more computationally expensive than semantic
+      retrieval but can discover non-obvious conn
+  - id: PKU-0029
+    score: 0.0909
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_008
+    label: Multi-round retrieval implementation
+    preview: 'Multi-round retrieval can be implemented with policies that decide whether
+      to re-query, how to refine queries, and when '
+  - id: PKU-0012
+    score: 0.0909
+    match_type: keyword
+    matched_keywords:
+    - methods
+    run: Run_009
+    label: KV cache storage optimization methods
+    preview: KV cache storage optimization methods achieve the best trade-off between
+      effectiveness and efficiency compared to KV cac
+  - id: PKU-0013
+    score: 0.0909
+    match_type: keyword
+    matched_keywords:
+    - methods
+    run: Run_009
+    label: Performance of prompt-based vs. meta-learning methods
+    preview: Prompt-based methods achieve stronger overall performance compared to
+      meta-learning methods across all benchmarks.
+  - id: PKU-0027
+    score: 0.0909
+    match_type: keyword
+    matched_keywords:
+    - cross
+    run: Run_009
+    label: Distribution of focus across memory types and operations
+    preview: Research predominantly focuses on parametric memory and contextual unstructured
+      memory, with most work centered on compr
+  - id: PKU-0043
+    score: 0.0909
+    match_type: keyword
+    matched_keywords:
+    - multi
+    run: Run_009
+    label: 2WikiMultiHopQA dataset
+    preview: 2WikiMultiHopQA benchmarks multi-hop QA combining structured and unstructured
+      data with reasoning paths.
+  - id: PKU-0022
+    score: 0.0909
+    match_type: keyword
+    matched_keywords:
+    - methods
+    run: Run_010
+    label: Methods for processing high-dimensional streams (Synapse, VideoAgent, MA-LMM,
+      Context as Memory)
+    preview: The methods Synapse, VideoAgent, MA-LMM, and Context as Memory effectively
+      rewrite high-dimensional, redundant streams i
+  - id: PKU-0026
+    score: 0.0909
+    match_type: keyword
+    matched_keywords:
+    - methods
+    run: Run_010
+    label: Structured construction methods
+    preview: Structured construction methods offer explainability and the ability
+      to handle complex relational queries.
+  - id: PKU-0035
+    score: 0.0909
+    match_type: keyword
+    matched_keywords:
+    - methods
+    run: Run_010
+    label: Generative retrieval vs. traditional retrieval methods
+    preview: Generative retrieval often outperforms traditional retrieval methods
+      in small-scale settings.
+  max_corpus_sim: 0.7917
+  corpus_relevant: true

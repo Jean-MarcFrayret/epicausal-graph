@@ -1,0 +1,250 @@
+queries:
+  Q01:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no information about episodic
+      memory in AI agents.
+    type: WHAT
+    gen_seconds: 4.88
+    gen_tokens_in: 161
+  Q02:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no information about semantic
+      or episodic memory.
+    type: WHAT
+    gen_seconds: 1.88
+    gen_tokens_in: 163
+  Q03:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no information about procedural
+      memory in LLM-based agents.
+    type: WHAT
+    gen_seconds: 1.87
+    gen_tokens_in: 161
+  Q04:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no information about working
+      memory in AI agent architectures.
+    type: WHAT
+    gen_seconds: 1.89
+    gen_tokens_in: 162
+  Q05:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no information about parametric
+      memory.
+    type: WHAT
+    gen_seconds: 1.88
+    gen_tokens_in: 159
+  Q06:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no information about contextual
+      memory.
+    type: WHAT
+    gen_seconds: 1.88
+    gen_tokens_in: 161
+  Q07:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admitted ignorance instead of providing any information
+      about the 4W Memory Taxonomy.
+    type: WHAT
+    gen_seconds: 1.87
+    gen_tokens_in: 159
+  Q09:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no information about memory
+      consolidation in AI agents.
+    type: WHAT
+    gen_seconds: 1.87
+    gen_tokens_in: 158
+  Q11:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admitted ignorance and provided no relevant information
+      about memory operations.
+    type: WHAT
+    gen_seconds: 1.87
+    gen_tokens_in: 161
+  Q13:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance instead of providing any answer about continual
+      learning in parametric memory context.
+    type: WHAT
+    gen_seconds: 1.87
+    gen_tokens_in: 161
+  Q14:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admitted ignorance and provided no information about
+      multi-source memory.
+    type: WHAT
+    gen_seconds: 1.86
+    gen_tokens_in: 163
+  Q15:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance instead of providing any answer.
+    type: WHY
+    gen_seconds: 1.87
+    gen_tokens_in: 163
+  Q16:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance instead of providing any answer about memory
+      consolidation.
+    type: WHY
+    gen_seconds: 1.86
+    gen_tokens_in: 161
+  Q17:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance instead of providing any relevant answer.
+    type: WHY
+    gen_seconds: 1.86
+    gen_tokens_in: 161
+  Q18:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admitted ignorance instead of providing any answer about
+      forgetting mechanisms in AI memory systems.
+    type: WHY
+    gen_seconds: 1.88
+    gen_tokens_in: 160
+  Q20:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information about
+      the topic.
+    type: WHY
+    gen_seconds: 1.86
+    gen_tokens_in: 163
+  Q22:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information.
+    type: WHY
+    gen_seconds: 1.86
+    gen_tokens_in: 164
+  Q23:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information about
+      parametric memory.
+    type: WHY
+    gen_seconds: 1.86
+    gen_tokens_in: 162
+  Q24:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance instead of providing any relevant information
+      about memory compression and performance degradation.
+    type: WHY
+    gen_seconds: 1.87
+    gen_tokens_in: 159
+  Q25:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance instead of providing any answer.
+    type: WHY
+    gen_seconds: 1.87
+    gen_tokens_in: 166
+  Q26:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no relevant information,
+      while the reference answer (though empty) implies there should be a substantive
+      response about active unlearning for sensitive content removal.
+    type: WHY
+    gen_seconds: 1.86
+    gen_tokens_in: 164
+  Q27:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: The candidate admits ignorance and provides no relevant information,
+      completely failing to address the question.
+    type: WHY
+    gen_seconds: 1.87
+    gen_tokens_in: 167
+  Q28:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance instead of providing any answer.
+    type: WHY
+    gen_seconds: 1.86
+    gen_tokens_in: 169
+  Q30:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance and provides no relevant information about
+      short-term memory capacity or confidence levels in the literature.
+    type: HOW-SURE
+    gen_seconds: 1.87
+    gen_tokens_in: 167
+  Q31:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance instead of providing any relevant information
+      about long-term memory in foundation models.
+    type: HOW-SURE
+    gen_seconds: 1.87
+    gen_tokens_in: 169
+  Q33:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance instead of providing any relevant information
+      about model performance on memory retrieval benchmarks.
+    type: HOW-SURE
+    gen_seconds: 1.86
+    gen_tokens_in: 167
+  Q35:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance instead of providing any relevant information
+      about KV cache storage optimization methods and their performance preservation
+      evidence.
+    type: HOW-SURE
+    gen_seconds: 1.87
+    gen_tokens_in: 164
+  Q39:
+    answer: The provided context does not contain sufficient information to answer
+      this question.
+    quality: 1.0
+    judge_note: Candidate admits ignorance instead of providing the relevant information
+      about fusion methods and cross-modal integration reliability.
+    type: HOW-SURE
+    gen_seconds: 1.87
+    gen_tokens_in: 170

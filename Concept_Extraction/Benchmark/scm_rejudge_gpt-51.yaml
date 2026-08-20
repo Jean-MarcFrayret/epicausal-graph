@@ -1,0 +1,633 @@
+model: gpt-5.1
+judge_system: "You are an impartial evaluator for an AI research benchmark on AI agent\
+  \ memory.\nScore the candidate answer against the reference on a scale of 1 to 5:\n\
+  \  5 — Matches or exceeds the reference: correct, complete, clearly stated\n  4\
+  \ — Mostly correct; minor gap or imprecision\n  3 — Partially correct; misses important\
+  \ aspects\n  2 — Weakly related; significant errors or omissions\n  1 — Incorrect,\
+  \ off-topic, contradicts the reference, or admits ignorance\nRespond with ONLY a\
+  \ JSON object: {\"score\": 4, \"reason\": \"one sentence\"}"
+conditions:
+  C2:
+    Q01:
+      quality: 1.0
+      reason: Incorrectly claims lack of information and does not define the bullwhip
+        effect at all
+    Q02:
+      quality: 1.0
+      reason: The candidate incorrectly claims insufficient information and does not
+        mention any causes of the bullwhip effect, contradicting the reference answer.
+    Q03:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information and does not address supply
+        chain resilience at all
+    Q04:
+      quality: 1.0
+      reason: Candidate incorrectly claims insufficient information despite a clear
+        definitional reference being provided
+    Q05:
+      quality: 1.0
+      reason: The candidate claims insufficient information despite the reference
+        listing multiple specific contract types and their roles, so the answer is
+        incorrect and off-target.
+    Q06:
+      quality: 1.0
+      reason: Candidate wrongly claims insufficient information and does not answer,
+        while the concept is well-defined in the reference
+    Q07:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information despite detailed reference
+        metrics being provided
+    Q08:
+      quality: 1.0
+      reason: Candidate incorrectly claims insufficient information instead of explaining
+        the clear conceptual difference between risk management as a process and resilience
+        as a capability.
+    Q09:
+      quality: 1.0
+      reason: Answer is incorrect and claims insufficient information despite the
+        question being answerable; does not address demand forecast updating or variability
+        amplification at all.
+    Q10:
+      quality: 1.0
+      reason: The candidate incorrectly claims insufficient information and does not
+        address how order batching creates more variable upstream demand, contradicting
+        the reference.
+    Q11:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information instead of explaining
+        how information sharing reduces distorted demand amplification and order oscillations
+        in the supply chain.
+    Q12:
+      quality: 1.0
+      reason: Candidate incorrectly claims lack of information instead of explaining
+        how rationing induces inflated orders that distort true demand signals.
+    Q13:
+      quality: 1.0
+      reason: Candidate incorrectly claims insufficient information and does not address
+        organizational silos, misaligned incentives, or cross-functional issues described
+        in the reference.
+    Q14:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information despite the reference
+        providing a full explanation of how buyback contracts coordinate the optimal
+        quantity.
+    Q15:
+      quality: 1.0
+      reason: Answer incorrectly claims lack of information and does not address why
+        disruptions ripple through supply chains at all
+    Q16:
+      quality: 1.0
+      reason: The candidate incorrectly claims there is insufficient information,
+        failing to address the well-established but limited and industry-contingent
+        nature of the bullwhip effect in aggregate data.
+    Q17:
+      quality: 1.0
+      reason: The candidate wrongly claims insufficient information and gives no relevant
+        assessment, contradicting the detailed reference answer.
+    Q18:
+      quality: 1.0
+      reason: Answer incorrectly claims lack of information instead of addressing
+        the well-specified question, directly contradicting the detailed reference.
+    Q19:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information despite detailed
+        reference, failing to address confidence level or mechanisms at all
+    Q20:
+      quality: 1.0
+      reason: Answer incorrectly claims lack of information instead of summarizing
+        literature’s cautious, purpose-specific confidence and limitations of models.
+    Q21:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information and does not address
+        collaboration benefits or business improvements at all.
+    Q22:
+      quality: 1.0
+      reason: Answer incorrectly claims lack of information instead of addressing
+        bullwhip/demand amplification causes and remedies described in the reference.
+    Q23:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information and does not address
+        the trade-offs at all
+    Q24:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information and fails to address
+        either preparation for disruptions or distinction from ordinary demand variability
+    Q25:
+      quality: 1.0
+      reason: The candidate answer incorrectly claims insufficient information and
+        does not address any levers or evidence, completely missing the reference
+        content.
+    Q26:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information instead of using
+        the clearly provided explanation of inventory purposes
+    Q27:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information and does not address
+        any inventory functions or roles from the reference.
+    Q28:
+      quality: 1.0
+      reason: incorrect; claims insufficient information despite the reference providing
+        a clear explanation of the trade-off
+    Q29:
+      quality: 1.0
+      reason: Answer is incorrect; it claims insufficient information instead of explaining
+        the distinct roles of raw-material vs finished-goods buffer inventory
+    Q30:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information instead of addressing
+        how to distinguish bullwhip from genuine demand variability.
+    Q31:
+      quality: 1.0
+      reason: Candidate incorrectly claims insufficient information instead of addressing
+        how to diagnose the bullwhip effect in the organization
+    Q32:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information instead of recommending
+        coordination with demand and production planning
+    Q33:
+      quality: 1.0
+      reason: Wrongly claims insufficient information and fails to address the question
+        or reference content at all
+  C1:
+    Q01:
+      quality: 4.0
+      reason: Captures the core idea of amplified variability upstream but omits key
+        nuances such as causes, consequences, and that it’s driven by reactions to
+        orders rather than direct demand.
+    Q02:
+      quality: 4.0
+      reason: Identifies the four classic causes correctly but omits later/additional
+        causes and nuance from the reference.
+    Q03:
+      quality: 3.0
+      reason: Captures the general idea but misses key temporal phases, enablers,
+        metrics, and important distinctions like robustness, recovery, and adaptation
+        described in the reference.
+    Q04:
+      quality: 4.0
+      reason: Accurately captures triple bottom line and supply-chain wide coordination
+        using established definitions, but omits several referenced elements like
+        life-cycle scope, specific practices, and comparisons to green SCM.
+    Q05:
+      quality: 4.0
+      reason: Lists the key coordinating contract types and their profit-division
+        role but omits other forms (e.g., wholesale price, two-part tariffs, options)
+        and some nuance from the reference.
+    Q06:
+      quality: 2.0
+      reason: Captures the idea of delaying differentiation but is incomplete, omits
+        risk pooling, conditions for use, types of postponement, and treats it mainly
+        as a marketing concept rather than a broader supply chain design strategy.
+    Q07:
+      quality: 1.0
+      reason: Incorrectly claims insufficient information despite detailed reference,
+        providing no relevant metrics
+    Q08:
+      quality: 3.0
+      reason: Captures that risk management is about identifying and controlling risk
+        and that resilience involves flexibility and agility, but misses core ideas
+        about resilience as a system capability under disruption, the process steps
+        of risk management, and the complementary/overlapping relationship between
+        the two concepts.
+    Q09:
+      quality: 4.0
+      reason: Captures demand signal processing and amplification upstream but omits
+        the key inventory-position/order-up-to mechanism, lead-time effects, and multi-period
+        stock adjustments highlighted in the reference.
+    Q10:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information and does not address
+        how order batching increases variability and contributes to the bullwhip effect.
+    Q11:
+      quality: 3.0
+      reason: Captures that information sharing mitigates demand signal distortion
+        and mentions VMI, but omits key mechanisms like direct access to downstream
+        data, reduced forecast updating, synchronized decisions, and the fact that
+        sharing mitigates rather than eliminates the bullwhip effect.
+    Q12:
+      quality: 4.0
+      reason: Captures the core mechanism of inflated/phantom orders distorting true
+        demand, but omits downstream effects like overexpansion, cancellations, and
+        boom–bust dynamics described in the reference.
+    Q13:
+      quality: 3.0
+      reason: Captures conflicting objectives and lack of coordination but misses
+        key mechanisms like silos across functions, data/system issues, misaligned
+        incentives, and specific local-optimization behaviors described in the reference.
+    Q14:
+      quality: 3.0
+      reason: Captures that buyback parameters can align retailer and system-optimal
+        quantities, but omits the key mechanism (changing the critical fractile via
+        reduced overage cost) and provides no detail on how or why the profit alignment
+        works.
+    Q15:
+      quality: 1.0
+      reason: Candidate incorrectly claims insufficient information and does not answer,
+        contradicting the detailed reference explanation.
+    Q16:
+      quality: 4.0
+      reason: Captures that evidence is mixed and not economy-wide, but omits nuances
+        about seasonality treatment, aggregation masking firm-level effects, and that
+        bullwhip is established in some industries rather than broadly rejected.
+    Q17:
+      quality: 1.0
+      reason: The candidate incorrectly claims there is insufficient information and
+        does not address the question at all, contradicting the detailed reference
+        answer.
+    Q18:
+      quality: 3.0
+      reason: Captures that the claim is not fully settled and mentions mixed evidence,
+        but misses the nuanced breakdown of performance dimensions, heterogeneity
+        of practices, contextual moderators, methodological limitations, and the overall
+        conclusion that evidence is generally favorable but not universally win–win.
+    Q19:
+      quality: 3.0
+      reason: Captures that VMI reduces distortion and cites empirical support, but
+        omits the conditional, context-specific nature, limitations, and nuanced confidence
+        assessment emphasized in the reference.
+    Q20:
+      quality: 1.0
+      reason: Candidate incorrectly claims insufficient information and does not address
+        the question at all
+    Q21:
+      quality: 3.0
+      reason: Captures the general idea of collaboration to reduce uncertainty, share
+        information, and cut costs, but omits key mechanisms (joint forecasting, coordinated
+        promotions, VMI/CRP) and many specific business aspects improved (forecast
+        accuracy, bullwhip reduction, logistics, assortment, launches, feedback).
+    Q22:
+      quality: 4.0
+      reason: Correctly identifies bullwhip and several key causes/remedies, but omits
+        important diagnostic steps and additional causes/mitigations mentioned in
+        the reference (e.g., order batching, demand-signal processing, lead times,
+        alternative non-bullwhip explanations).
+    Q23:
+      quality: 1.0
+      reason: The candidate incorrectly claims insufficient information and does not
+        address any of the clear trade-offs described in the reference answer.
+    Q24:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information and does not address
+        the question at all
+    Q25:
+      quality: 3.0
+      reason: Identifies some relevant levers (supplier management, collaboration,
+        governance) and comments on evidence, but omits many key categories (operations,
+        logistics, design, circularity, social/governance breadth, measurement/materiality)
+        and gives a much narrower, study-specific view of support than the reference.
+    Q26:
+      quality: 3.0
+      reason: Mentions service improvement and buffering against uncertainty but omits
+        key purposes like decoupling stages, cycle stock for economies of scale, and
+        smoothing production, so it is only partially complete.
+    Q27:
+      quality: 1.0
+      reason: Candidate incorrectly claims lack of information instead of listing
+        standard inventory functions such as safety stock, cycle stock, pipeline stock,
+        anticipation stock, decoupling stock, and postponement roles.
+    Q28:
+      quality: 1.0
+      reason: Answer is incorrect; it claims insufficient information instead of explaining
+        the clear cost-versus-variability trade-off described in the reference.
+    Q29:
+      quality: 1.0
+      reason: Says context is insufficient instead of answering; entirely misses the
+        correct concepts about upstream vs. downstream buffers and their roles.
+    Q30:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information and does not address
+        bullwhip vs. genuine demand variability at all.
+    Q31:
+      quality: 3.0
+      reason: Identifies use of a variance/amplification ratio correctly but is incomplete,
+        missing the aggregation-level nuance, need for disaggregated data, and comparison
+        across echelons emphasized in the reference.
+    Q32:
+      quality: 1.0
+      reason: Answer incorrectly claims insufficient information instead of recommending
+        coordination with demand and production planning as in the reference
+    Q33:
+      quality: 4.0
+      reason: Captures key benefits and main risk (bullwhip reduction, opportunism)
+        but omits the conditional, calibrated recommendation and niche/semi-custom
+        context from the reference.
+  C3:
+    Q01:
+      quality: 4.0
+      reason: Accurately describes the bullwhip effect and its amplification of demand
+        variability upstream, with causes and consequences, but misses the explicit
+        variance ratio definition and clear distinction from inherent market variability
+        that the reference emphasizes.
+    Q02:
+      quality: 4.0
+      reason: Identifies all main classic and extended causes (forecasting/ordering,
+        batching, price fluctuations, shortage gaming, information, lead times, behavioral)
+        but is less explicit and structured than the reference and misses some nuance/details.
+    Q03:
+      quality: 4.0
+      reason: Defines resilience well and mentions key design elements and enablers,
+        but omits important temporal phases (anticipation, absorption, recovery, adaptation),
+        specific metrics, and trade-off discussion present in the reference.
+    Q04:
+      quality: 4.0
+      reason: Accurately describes SSCM and its triple-bottom-line focus with relevant
+        practices, but omits some important reference details like life-cycle/end-of-life
+        scope, reverse logistics, traceability/audits, and explicit Scope 3 emissions
+        emphasis.
+    Q05:
+      quality: 4.0
+      reason: Lists most key coordinating contracts (buyback, revenue-sharing, quantity-flexibility,
+        quantity discounts, sales rebates, cost-sharing) and discusses objectives,
+        but omits explicit mention of wholesale-price, two-part tariffs, capacity-reservation/options,
+        service-level/performance-based, and profit-allocation nuances.
+    Q06:
+      quality: 4.0
+      reason: Accurate and detailed on definition, conditions, and types of postponement;
+        minor gap on emphasizing risk pooling and decoupling point, and includes less
+        standard 'price postponement' not in reference.
+    Q07:
+      quality: 3.0
+      reason: Covers some relevant metrics but misses many key categories (cash-to-cash,
+        cost breakdown, flexibility/resilience, sustainability, SCOR dimensions) and
+        lacks the explicit end-to-end, multidimensional framing of the reference.
+    Q08:
+      quality: 5.0
+      reason: Accurately distinguishes process vs capability, describes activities
+        and enablers for each, and correctly states their complementary relationship,
+        matching the reference in substance and nuance.
+    Q09:
+      quality: 4.0
+      reason: Covers the main mechanism and upstream compounding well but omits the
+        explicit order-up-to formulation and multi-period lead-time inventory correction
+        emphasized in the reference.
+    Q10:
+      quality: 4.0
+      reason: Correct core mechanism and impact on upstream variability, but misses
+        key details like synchronized cycles, specific drivers (setup costs, FTL,
+        periodic review), and mitigation strategies mentioned in the reference.
+    Q11:
+      quality: 4.0
+      reason: Explains that sharing demand and inventory data reduces uncertainty,
+        forecasting errors, and distorted signals, but misses specific mechanisms
+        like reduced repeated forecast updating, safety‐stock corrections, and order
+        oscillations, and lacks nuance about limits of information sharing.
+    Q12:
+      quality: 5.0
+      reason: Accurately explains that allocation rules incentivize over-ordering,
+        causing inflated, non-genuine orders that suppliers misread as real demand
+        and overreact to, matching the reference and also mentioning mitigation via
+        allocation based on past sales and information sharing.
+    Q13:
+      quality: 4.0
+      reason: Accurately explains misaligned goals, metrics, and lack of coordination
+        but omits several key specifics from the reference, such as functional examples
+        (purchasing, sales, production), issues like forecast bias, data/system problems,
+        and incentive structures tied to channel shipments.
+    Q14:
+      quality: 4.0
+      reason: Correct high-level explanation of risk shifting and incentive alignment,
+        but missing the explicit critical fractile condition and parameter relation
+        that shows exactly how the retailer’s order equals the system-optimal quantity.
+    Q15:
+      quality: 3.0
+      reason: Captures basic interconnectedness and cascading idea but omits key mechanisms
+        (inventory, capacity, substitution, sourcing, network structure) and incorrectly
+        foregrounds bullwhip as a driver rather than distinguishing it from the ripple
+        effect.
+    Q16:
+      quality: 4.0
+      reason: Captures that bullwhip is not a universal industry-level regularity,
+        notes weak evidence in many industries and aggregation masking effects, but
+        omits nuances about wholesale vs retail, seasonality adjustments, and conditionality
+        on measurement choices.
+    Q17:
+      quality: 3.0
+      reason: Captures that information sharing mitigates but does not eliminate bullwhip,
+        yet misses the nuanced assessment of evidence strength (analytical/simulation/experimental
+        vs. heterogeneous field evidence, context dependence, and remaining causes
+        like batching and incentives).
+    Q18:
+      quality: 4.0
+      reason: Captures the nuanced, context-dependent and not-universally-settled
+        nature of the claim, but omits performance-dimension distinctions, meta-analytic
+        evidence, and methodological caveats highlighted in the reference.
+    Q19:
+      quality: 3.0
+      reason: Overstates confidence and misses key caveats about limited and context-specific
+        empirical evidence and the distinction between mechanism-level confidence
+        and broad practical impact
+    Q20:
+      quality: 4.0
+      reason: Captures the cautious, limited-confidence stance and notes assumptions
+        and gaps, but omits key ideas like method-specific validation, hybrid approaches,
+        and the conclusion that models are decision aids not comprehensive replicas.
+    Q21:
+      quality: 4.0
+      reason: Covers rationale and key improvements like bullwhip reduction, forecasting,
+        inventory, cost and risk, but misses several specific collaboration mechanisms
+        and detailed operational benefits mentioned in the reference.
+    Q22:
+      quality: 3.0
+      reason: Identifies bullwhip effect but omits key diagnostic steps, specific
+        causes (promotions, batching, rationing) and tailored remedies from the reference,
+        instead focusing on generic production smoothing and inventory management.
+    Q23:
+      quality: 3.0
+      reason: Covers basic cost vs stockout and some location/financial issues, but
+        misses key aspects like centralized vs decentralized pooling, service-level
+        vs uncertainty, postponement, echelon positioning, and resilience trade-offs
+        emphasized in the reference.
+    Q24:
+      quality: 3.0
+      reason: Covers some disruption-preparation elements and contrasts with variability,
+        but misses key concepts like structural/network mapping, formal metrics (time-to-survive/recover),
+        layered resilience measures, and the probabilistic vs. scenario-based distinction.
+    Q25:
+      quality: 3.0
+      reason: Identifies several relevant levers and mentions multi-tier perspective
+        and governance, but omits key categories (product/design, detailed logistics/network,
+        explicit circular strategies like take-back), lacks discussion of evidence
+        strength and methodological limitations, and is more generic than the reference.
+    Q26:
+      quality: 3.0
+      reason: Captures buffering and demand fulfillment but misses key roles like
+        decoupling stages, cycle stock for economies of scale, and smoothing/postponement
+        emphasized in the reference.
+    Q27:
+      quality: 2.0
+      reason: Misses key categorized inventory functions (decoupling, safety, cycle,
+        pipeline, anticipation, postponement) and instead gives generic roles and
+        management aspects with significant omissions.
+    Q28:
+      quality: 5.0
+      reason: Clearly explains that batching trades off ordering/transport/setup cost
+        savings against increased demand signal variability, bullwhip, and related
+        inventory/instability, matching the reference.
+    Q29:
+      quality: 4.0
+      reason: Correct distinction between raw-material and finished-goods buffers
+        and what each protects against, but it omits explicit mention of the decoupling/forecast
+        vs. order-driven point and is slightly less direct than the reference.
+    Q30:
+      quality: 4.0
+      reason: Captures the core idea of upstream amplification and comparison of orders
+        vs demand, but omits the explicit bullwhip ratio metric and the caveat about
+        data aggregation/specified conditions emphasized in the reference.
+    Q31:
+      quality: 4.0
+      reason: Accurately conveys that bullwhip is real but debated due to aggregation
+        and describes amplification ratios, yet misses the explicit advice to compute
+        order vs. consumption variability at your echelon and to check that amplification
+        grows upstream, adding some tangential material instead.
+    Q32:
+      quality: 5.0
+      reason: Correctly emphasizes coordination over local cost minimization, explains
+        bullwhip/volatility context, and aligns with reference that cost is an objective
+        within coordinated planning rather than a standalone target.
+    Q33:
+      quality: 4.0
+      reason: Captures the main benefits and some risks of information sharing and
+        notes its particular value in volatile, semi-custom contexts, but underplays
+        opportunistic misuse risks and lacks the clear, conditional recommendation
+        and safeguards emphasis of the reference.
+  C8d:
+    Q01:
+      quality: 4.0
+      reason: Captures the core idea of amplified upstream demand variability and
+        notes key consequences, but is less complete and precise than the reference
+        (misses multi-echelon detail, ratio definition, and decision/policy causes).
+    Q02:
+      quality: 4.0
+      reason: Correctly lists the four classic causes and mentions behavioral/operational
+        aspects, but omits several later contributors like lead times and information
+        issues and adds less central items like cost shocks without explanation.
+    Q03:
+      quality: 3.0
+      reason: Captures the basic idea of resilience and mentions some correct elements
+        (robustness, redundancy, flexibility, collaboration) but omits major aspects
+        like anticipation, response, recovery, adaptation, visibility, risk awareness,
+        metrics, and network-level perspective.
+    Q04:
+      quality: 3.0
+      reason: Captures triple bottom line and interorganizational coordination, but
+        omits key elements such as life-cycle/end-of-life scope, specific practices
+        (reverse logistics, eco-design), and distinction from green SCM, making it
+        only partially complete.
+    Q05:
+      quality: 3.0
+      reason: Mentions some correct contract types (buyback, revenue-sharing, quantity
+        discounts, sales-rebate, quantity-flexibility, options) but omits several
+        important ones (wholesale-price, two-part tariffs, capacity-reservation, cost-sharing,
+        service-level, relational) and adds an unclear category structure without
+        discussing coordination or profit allocation details.
+    Q06:
+      quality: 3.0
+      reason: Captures the core idea of postponement and its inventory/forecast benefits,
+        but omits key forms, risk-pooling explanation, and important applicability
+        conditions while adding unjustified specifics about negative correlation and
+        capacity that are not in the reference.
+    Q07:
+      quality: 3.0
+      reason: Covers some key categories (inventory, customer service, responsiveness,
+        financial/efficiency) but omits many important specific metrics and concepts
+        like cash-to-cash, cost-to-serve components, resilience/sustainability, and
+        balanced scorecard/SCOR framing.
+    Q08:
+      quality: 4.0
+      reason: Captures the core distinction and overlap accurately but omits explicit
+        mention of monitoring, adaptation, and the broader performance/system-level
+        perspective highlighted in the reference.
+    Q09:
+      quality: 3.0
+      reason: Captures the idea of interpreting downstream orders as demand signals
+        but omits the key inventory-position adjustment mechanism, lead-time demand
+        over multiple periods, and the recursive amplification; introduces exponential
+        smoothing in a way not grounded in the reference.
+    Q10:
+      quality: 4.0
+      reason: Captures the core mechanism and synchronized cycles but omits drivers
+        (e.g., setup costs, FTL economies) and mitigation aspects in the reference.
+    Q11:
+      quality: 4.0
+      reason: Captures the core idea of shared, timely demand data reducing independent
+        signal processing and order variability, but omits important nuances like
+        types of shared data (inventory, promotions, capacity), safety stock corrections,
+        and the fact that information sharing mitigates but does not eliminate bullwhip.
+    Q12:
+      quality: 4.0
+      reason: Captures the core incentive and distortion mechanism accurately but
+        omits key dynamics like cancellations, phantom demand collapse, and mitigation
+        approaches mentioned in the reference.
+    Q13:
+      quality: 4.0
+      reason: Captures misaligned objectives and local optimization effects well but
+        omits several key mechanisms from the reference, such as data/system issues,
+        forecast bias, incentive structures tied to channel shipments, and specific
+        cross-functional remedies.
+    Q14:
+      quality: 3.0
+      reason: Captures the incentive alignment and risk-sharing idea but misses the
+        critical fractile condition and specific explanation of how w and b are chosen
+        to reproduce the system-optimal order quantity.
+    Q15:
+      quality: 3.0
+      reason: Captures cascading, multi-tier nature and mentions bullwhip, but omits
+        key mechanisms (network interdependencies, capacity/inventory limits, substitutions,
+        nonlinear propagation) and incorrectly frames bullwhip as the main amplifier
+        rather than a distinct phenomenon.
+    Q16:
+      quality: 4.0
+      reason: Captures that bullwhip appears in some industries (especially wholesale)
+        but is not universal and can be masked by aggregation, though wording slightly
+        overstates it as weakly supported rather than limited but established in certain
+        cases.
+    Q17:
+      quality: 3.0
+      reason: Captures that evidence is strong and mentions mechanisms and empirical
+        support, but overstates that collaboration ‘prevents’ bullwhip, ignores key
+        caveats (heterogeneous field evidence, non‑information causes, behavioral
+        biases), and lacks the nuanced conclusion that information sharing mitigates
+        but does not cure the effect.
+    Q18:
+      quality: 3.0
+      reason: Captures that evidence is generally favorable but does not emphasize
+        the lack of a universal/causal win–win, the heterogeneity of practices and
+        performance dimensions, or key methodological caveats highlighted in the reference.
+    Q19:
+      quality: 2.0
+      reason: Misses the moderate-to-strong confidence in the mechanism, overemphasizes
+        thin/indirect evidence, and omits key nuances about decision transfer, conditionality,
+        and limits of field evidence.
+    Q20:
+      quality: 3.0
+      reason: Captures that models help but are incomplete, yet misses key nuances
+        about deep/structural uncertainty, validation practices, and purpose-specific
+        adequacy stressed in the reference.
+    Q21:
+      quality: 4.0
+      reason: Captures the main logic (interdependence, info sharing, bullwhip reduction,
+        planning and inventory gains) but omits several concrete collaborative mechanisms
+        and some logistics/commercial benefits in the reference.
+    Q22:
+      quality: 3.0
+      reason: Identifies bullwhip and some causes, but misses diagnostic steps, many
+        specific drivers, and concrete targeted remedies described in the reference.
+    Q23:
+      quality: 3.0
+      reason: Mentions some relevant trade-offs (robustness vs holding cost, safety
+        stock, decentralization) but omits key dimensions like centralization vs decentralization
+        in detail, risk pooling, postponement, push–pull point, and total system optimization,
+        and is notably less complete than the reference.
+    Q24:
+      quality: 3.0
+      reason: Covers resilience, buffers, visibility and contrasts with routine variability,
+        but omits key elements like formal scenario analysis, metrics (time-to-survive/recover),
+        structured prioritization of scenarios, crisis governance, and drills, making
+        the answer only partially aligned with the reference.
+    Q25:
+      quality: 2.0
+      reason: Misses most concrete levers (upstream, operations, design, logistics,
+        circularity, social/governance) and the nuanced evidence assessment; focuses
+        narrowly on monitoring/strategy rather than the broad, life‑cycle toolkit
+        described in the reference.

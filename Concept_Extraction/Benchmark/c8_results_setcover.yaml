@@ -1,0 +1,1463 @@
+condition: C8
+generator: gemma4:31b
+queries:
+  Q01:
+    text: What is episodic memory in the context of AI agents?
+    type: WHAT
+    profile_type: DEFINITIONAL
+    retrieved:
+    - id: 2602.05665v1/OKU-0024
+      pool: oku
+      score: 1.0133
+    - id: 2602.05665v1/OKU-0089
+      pool: oku
+      score: 0.9583
+    - id: Survey_of_Memory_SSRN/OKU-0037
+      pool: oku
+      score: 0.9505
+    - id: SET-8
+      pool: reports
+      score: 0.4122
+    - id: 2602.05665v1/CKU-0043
+      pool: cku
+      score: 0.4053
+    - id: SET-42
+      pool: reports
+      score: 0.3961
+    - id: SET-90
+      pool: reports
+      score: 0.381
+    - id: 2603.07670v1/CKU-0073
+      pool: cku
+      score: 0.3769
+    - id: 2602.05665v1/CKU-0104
+      pool: cku
+      score: 0.3683
+    - id: 2602.05665v1/ECKU-0011
+      pool: ecku
+      score: 0.3266
+    coherence: 0.5588
+    context_tokens: 173
+    answer: In the context of AI agents, episodic memory is a type of experience memory
+      that records the chronological sequence of past sessions to transform transient
+      working memory into a persistent, queryable autobiographical history. It provides
+      temporal grounding by storing session-specific details (such as order cancellations
+      or user requests), allowing the agent to maintain a coherent timeline and faithful
+      history of state changes, which is essential for reasoning over time and supporting
+      domain-specific performance in environments like gaming.
+    quality: 3.0
+    judge_note: The candidate correctly identifies episodic memory as storing past
+      experiences/events in AI agents, but focuses on technical implementation details
+      while missing the key reference point about associated risks requiring dedicated
+      study as highlighted at the 2025 IEEE Conference on Secure and Trustworthy Machine
+      Learning.
+  Q02:
+    text: What is semantic memory and how does it differ from episodic memory?
+    type: WHAT
+    profile_type: COMPARATIVE
+    retrieved:
+    - id: 2602.05665v1/OKU-0024
+      pool: oku
+      score: 0.7322
+    - id: 2602.05665v1/OKU-0020
+      pool: oku
+      score: 0.7315
+    - id: 2512.13564v2/OKU-0042
+      pool: oku
+      score: 0.7221
+    - id: SET-8
+      pool: reports
+      score: 0.684
+    - id: SET-117
+      pool: reports
+      score: 0.6682
+    - id: SET-109
+      pool: reports
+      score: 0.6611
+    - id: 2603.07670v1/ECKU-0007
+      pool: ecku
+      score: 0.5527
+    - id: 2603.07670v1/CKU-0073
+      pool: cku
+      score: 0.5413
+    - id: 2603.07670v1/ECKU-0068
+      pool: ecku
+      score: 0.535
+    - id: 2603.07670v1/ECKU-0006
+      pool: ecku
+      score: 0.5336
+    coherence: 0.6362
+    context_tokens: 231
+    answer: Semantic memory is a type of knowledge memory that stores passive, static,
+      and decontextualized world knowledge, such as common sense and objective facts,
+      to provide a stable ontology for reasoning. It differs from episodic memory
+      in that episodic memory is a form of experience memory that records the chronological
+      sequence of past sessions to create a queryable autobiographical history of
+      specific events ("what happened and when"). While semantic memory provides general
+      policies or knowledge, episodic memory provides the specific details of a current
+      case.
+    quality: 5.0
+    judge_note: The candidate answer correctly defines semantic memory as general,
+      decontextualized factual knowledge and accurately contrasts it with episodic
+      memory as experience-based, event-specific memory, matching the reference's
+      key distinctions.
+  Q03:
+    text: What is procedural memory in LLM-based agents?
+    type: WHAT
+    profile_type: DEFINITIONAL
+    retrieved:
+    - id: 2505.00675v3/OKU-0012
+      pool: oku
+      score: 0.9889
+    - id: 2602.05665v1/OKU-0021
+      pool: oku
+      score: 0.9662
+    - id: 2603.07670v1/OKU-0016
+      pool: oku
+      score: 0.9464
+    - id: 2602.05665v1/CKU-0006
+      pool: cku
+      score: 0.3986
+    - id: SET-37
+      pool: reports
+      score: 0.3941
+    - id: 2512.13564v2/CKU-0058
+      pool: cku
+      score: 0.3935
+    - id: SET-23
+      pool: reports
+      score: 0.3907
+    - id: SET-90
+      pool: reports
+      score: 0.3901
+    - id: 2602.05665v1/CKU-0016
+      pool: cku
+      score: 0.3736
+    - id: 2602.05665v1/ECKU-0083
+      pool: ecku
+      score: 0.3113
+    coherence: 0.5553
+    context_tokens: 154
+    answer: Procedural memory in LLM-based agents is a passive and static type of
+      knowledge memory that encodes "how-to" knowledge, such as skills, routines,
+      standard operating procedures, and immutable rules. It consists of task execution
+      routines, execution traces, and action sequences, allowing agents to automatically
+      execute complex tasks under standard conditions by providing the required internal
+      representations of task-specific actions.
+    quality: 3.0
+    judge_note: Captures the 'how-to' and action sequence aspects but incorrectly
+      describes it as 'passive and static' when it adapts over time, and misses key
+      details like hierarchical organization, tool-calling sequences, and specific
+      examples like Generative Agents or Minecraft behaviors.
+  Q04:
+    text: What is working memory in the context of AI agent architectures?
+    type: WHAT
+    profile_type: DEFINITIONAL
+    retrieved:
+    - id: 2505.00675v3/OKU-0021
+      pool: oku
+      score: 0.9793
+    - id: 2602.05665v1/OKU-0023
+      pool: oku
+      score: 0.9692
+    - id: 2505.00675v3/OKU-0031
+      pool: oku
+      score: 0.9592
+    - id: SET-11
+      pool: reports
+      score: 0.4202
+    - id: SET-90
+      pool: reports
+      score: 0.4112
+    - id: SET-127
+      pool: reports
+      score: 0.4108
+    - id: 2603.07670v1/CKU-0073
+      pool: cku
+      score: 0.3844
+    - id: 2602.05665v1/CKU-0018
+      pool: cku
+      score: 0.3737
+    - id: 2512.13564v2/CKU-0027
+      pool: cku
+      score: 0.3673
+    - id: 2602.05665v1/ECKU-0073
+      pool: ecku
+      score: 0.3066
+    coherence: 0.5582
+    context_tokens: 184
+    answer: "In AI agent architectures, working memory is an ephemeral \"mental scratchpad\"\
+      \ and the entry point for all experience memory. It is used to hold current\
+      \ conversation turns, intermediate reasoning steps, and transient variables.\
+      \ \n\nCharacterized by fast access and a capacity limited by the context window,\
+      \ it directly influences the agent's immediate next action. Its functions include:\n\
+      * **Internal self-evolution:** Facilitated through structured scratchpads.\n\
+      * **Real-time processing:** Enabling the handling of immediate experiences.\n\
+      * **State preservation:** Acting as an externalized state carrier in multi-turn\
+      \ settings to maintain task states and goals."
+    quality: 3.0
+    judge_note: Captures the temporary/scratchpad nature and processing functions
+      of working memory, but misses the cognitive psychology (Working Memory model)
+      and Atkinson–Shiffrin theoretical foundations mentioned in the reference, and
+      adds some details not in the reference.
+  Q05:
+    text: What is parametric memory in large language models?
+    type: WHAT
+    profile_type: DEFINITIONAL
+    retrieved:
+    - id: 2512.13564v2/OKU-0011
+      pool: oku
+      score: 1.0444
+    - id: 2505.00675v3/OKU-0001
+      pool: oku
+      score: 1.0144
+    - id: 2505.00675v3/OKU-0005
+      pool: oku
+      score: 0.9821
+    - id: 2512.13564v2/CKU-0017
+      pool: cku
+      score: 0.4152
+    - id: 2505.00675v3/CKU-0005
+      pool: cku
+      score: 0.4073
+    - id: 2505.00675v3/CKU-0020
+      pool: cku
+      score: 0.405
+    - id: SET-3
+      pool: reports
+      score: 0.3934
+    - id: SET-111
+      pool: reports
+      score: 0.3833
+    - id: SET-52
+      pool: reports
+      score: 0.378
+    - id: 2505.00675v3/ECKU-0004
+      pool: ecku
+      score: 0.3283
+    coherence: 0.5751
+    context_tokens: 202
+    answer: "Parametric memory is a form of long-term, persistent memory where knowledge\
+      \ is implicitly stored within a model's internal parameters (weights) during\
+      \ pretraining or post-training. Accessed via feedforward computation at inference,\
+      \ it allows for the fast, context-free retrieval of factual and commonsense\
+      \ knowledge, as well as knowledge consolidation, persistence, and generalization\
+      \ to unseen tasks. \n\nIt is divided into two categories:\n*   **Internal Parametric\
+      \ Memory:** Knowledge embedded directly into original weights through gradient-based\
+      \ learning.\n*   **External Parametric Memory:** Information isolated within\
+      \ auxiliary parameter sets.\n\nA primary limitation of parametric memory is\
+      \ its lack of transparency and the difficulty of updating it selectively for\
+      \ new experiences or task-specific contexts."
+    quality: 4.0
+    judge_note: Mostly correct and covers the key aspects of parametric memory (knowledge
+      in weights, acquired through training, retrieval-free inference), but introduces
+      a distinction between 'internal' and 'external' parametric memory not present
+      in the reference, and omits the specific mention of catastrophic forgetting
+      as a drawback.
+  Q06:
+    text: What is contextual memory and what forms does it take?
+    type: WHAT
+    profile_type: DEFINITIONAL
+    retrieved:
+    - id: 2505.00675v3/OKU-0007
+      pool: oku
+      score: 1.0227
+    - id: 2505.00675v3/OKU-0002
+      pool: oku
+      score: 1.0218
+    - id: 2505.00675v3/OKU-0035
+      pool: oku
+      score: 1.0108
+    - id: 2505.00675v3/CKU-0006
+      pool: cku
+      score: 0.4169
+    - id: 2505.00675v3/CKU-0021
+      pool: cku
+      score: 0.3962
+    - id: 2505.00675v3/CKU-0022
+      pool: cku
+      score: 0.3944
+    - id: SET-115
+      pool: reports
+      score: 0.3842
+    - id: SET-20
+      pool: reports
+      score: 0.3694
+    - id: SET-68
+      pool: reports
+      score: 0.3651
+    - id: 2505.00675v3/ECKU-0005
+      pool: ecku
+      score: 0.3238
+    coherence: 0.5705
+    context_tokens: 191
+    answer: "Contextual memory is a type of memory consisting of explicit, external\
+      \ information that complements model parameters to support reasoning, personalization,\
+      \ and adaptability in AI agents. It takes two primary forms:\n\n*   **Structured\
+      \ memory:** Organized into predefined formats such as knowledge graphs, relational\
+      \ tables, and ontologies.\n*   **Unstructured memory:** Stores situational information\
+      \ without predefined schemas (e.g., embeddings, text, audio, images, or videos).\
+      \ This is further divided into:\n    *   **Short-term forms:** Concatenated\
+      \ prompts and Key–Value (KV) cache.\n    *   **Long-term forms:** Memory buffers,\
+      \ retrieval databases, and episodic storage."
+    quality: 2.0
+    judge_note: The candidate describes contextual memory as external/explicit information
+      with structured/unstructured forms, missing the core definition as the immediate
+      execution environment (context window) holding active tokens and system prompts,
+      and the key distinction from parametric memory embedded in model weights.
+  Q07:
+    text: What is the 4W Memory Taxonomy?
+    type: WHAT
+    profile_type: DEFINITIONAL
+    retrieved:
+    - id: Survey_of_Memory_SSRN/OKU-0001
+      pool: oku
+      score: 1.0393
+    - id: 2603.07670v1/OKU-0016
+      pool: oku
+      score: 0.8221
+    - id: 2603.07670v1/OKU-0132
+      pool: oku
+      score: 0.8177
+    - id: 2505.00675v3/CKU-0003
+      pool: cku
+      score: 0.3529
+    - id: 2603.07670v1/CKU-0073
+      pool: cku
+      score: 0.3474
+    - id: SET-109
+      pool: reports
+      score: 0.3468
+    - id: SET-21
+      pool: reports
+      score: 0.3375
+    - id: 2505.00675v3/CKU-0027
+      pool: cku
+      score: 0.3323
+    - id: SET-123
+      pool: reports
+      score: 0.3293
+    - id: 2602.05665v1/ECKU-0050
+      pool: ecku
+      score: 0.2719
+    coherence: 0.4997
+    context_tokens: 137
+    answer: 'The 4W Memory Taxonomy is a structured framework used to classify AI
+      memory systems across four core dimensions: When (memory lifecycle), What (memory
+      type), How (memory storage), and Which (memory modality). It provides a systematic
+      method for analyzing and categorizing memory mechanisms in AI agents to allow
+      for consistent comparison and evaluation across different architectures.'
+    quality: 4.0
+    judge_note: Correctly identifies all four dimensions with accurate labels, but
+      lacks the detailed descriptions of each dimension (e.g., transient vs. persistent
+      for When, procedural/declarative for What, parametric vs. explicit formats for
+      How, single vs. multimodal for Which) present in the reference.
+  Q09:
+    text: What is memory consolidation in AI agents?
+    type: WHAT
+    profile_type: DEFINITIONAL
+    retrieved:
+    - id: 2602.05665v1/OKU-0060
+      pool: oku
+      score: 0.9921
+    - id: 2602.05665v1/OKU-0072
+      pool: oku
+      score: 0.9822
+    - id: 2505.00675v3/OKU-0031
+      pool: oku
+      score: 0.9651
+    - id: SET-122
+      pool: reports
+      score: 0.4317
+    - id: SET-87
+      pool: reports
+      score: 0.4289
+    - id: SET-88
+      pool: reports
+      score: 0.4279
+    - id: 2602.05665v1/CKU-0073
+      pool: cku
+      score: 0.3935
+    - id: AI_Memory/CKU-0006
+      pool: cku
+      score: 0.3896
+    - id: 2505.00675v3/CKU-0010
+      pool: cku
+      score: 0.3884
+    - id: 2602.05665v1/ECKU-0076
+      pool: ecku
+      score: 0.3056
+    coherence: 0.5705
+    context_tokens: 191
+    answer: Memory consolidation in AI agents is an internal, self-evolving process
+      that reorganizes and refines a memory graph to improve knowledge persistence,
+      retrieval efficiency, logical consistency, and generalization capabilities.
+      It transforms short-term context and sparse trajectories into durable representations
+      and a densely connected knowledge web for long-term storage. This process mimics
+      human memory consolidation during rest by using mechanisms such as dialogue
+      summarization, parametric consolidation, and the merging of similar subgraph
+      instances into generalized schemas to abstract high-level rules from raw experiential
+      data without needing new external sensory input.
+    quality: 4.0
+    judge_note: The candidate answer captures the core concepts accurately — reorganization,
+      efficiency, biological inspiration, summarization, and abstraction — but emphasizes
+      graph-based structures and 'parametric consolidation' not mentioned in the reference,
+      while missing the specific architectural detail of volatile buffer vs. stable
+      repository separation.
+  Q11:
+    text: What are the main memory operations identified in the literature?
+    type: WHAT
+    profile_type: ENUMERATIVE
+    retrieved:
+    - id: 2602.05665v1/OKU-0013
+      pool: oku
+      score: 0.7211
+    - id: 2505.00675v3/OKU-0010
+      pool: oku
+      score: 0.6769
+    - id: 2505.00675v3/OKU-0003
+      pool: oku
+      score: 0.6753
+    - id: SET-21
+      pool: reports
+      score: 0.6405
+    - id: SET-109
+      pool: reports
+      score: 0.6392
+    - id: SET-64
+      pool: reports
+      score: 0.635
+    - id: 2603.07670v1/CKU-0073
+      pool: cku
+      score: 0.4446
+    - id: 2505.00675v3/CKU-0003
+      pool: cku
+      score: 0.4404
+    - id: Survey_of_Memory_SSRN/CKU-0034
+      pool: cku
+      score: 0.4371
+    - id: 2602.05665v1/ECKU-0050
+      pool: ecku
+      score: 0.3644
+    coherence: 0.5675
+    context_tokens: 431
+    answer: 'The main memory operations identified in the literature are:
+
+
+      *   **Memory Encoding:** The transformation of raw data into storable representations
+      and linking them for future use. This includes **consolidation** (transforming
+      short-term experiences into persistent memory) and **indexing** (creating auxiliary
+      codes or structures for efficient retrieval).
+
+      *   **Memory Storage:** The process of maintaining information, consisting of
+      archival storage and recall storage.
+
+      *   **Memory Retrieval:** The extraction of relevant information to support
+      tasks such as reasoning, planning, decision-making, and response correctness;
+      this includes structured and semantic retrieval.
+
+      *   **Memory Erasure/Forgetting:** Active mechanisms used to expunge specific
+      data, including algorithmic "memory forgetting" used to remove sensitive or
+      harmful content from parametric memory while preserving unrelated knowledge.'
+    quality: 4.0
+    judge_note: Covers consolidation, indexing, and retrieval correctly, and adds
+      relevant detail; includes updating implicitly through erasure/forgetting but
+      misses explicit 'updating' operation from the reference, while adding extra
+      categories not in the reference.
+  Q13:
+    text: What is continual learning in the context of parametric memory?
+    type: WHAT
+    profile_type: DEFINITIONAL
+    retrieved:
+    - id: 2602.05665v1/OKU-0117
+      pool: oku
+      score: 0.977
+    - id: 2505.00675v3/OKU-0001
+      pool: oku
+      score: 0.9621
+    - id: 2512.13564v2/OKU-0011
+      pool: oku
+      score: 0.9298
+    - id: 2505.00675v3/CKU-0012
+      pool: cku
+      score: 0.3981
+    - id: 2505.00675v3/CKU-0001
+      pool: cku
+      score: 0.3955
+    - id: SET-33
+      pool: reports
+      score: 0.3833
+    - id: 2602.05665v1/CKU-0122
+      pool: cku
+      score: 0.3815
+    - id: SET-94
+      pool: reports
+      score: 0.3743
+    - id: SET-2
+      pool: reports
+      score: 0.3692
+    - id: 2512.13564v2/ECKU-0015
+      pool: ecku
+      score: 0.3114
+    coherence: 0.5482
+    context_tokens: 169
+    answer: In the context of parametric memory, continual learning is a method of
+      parametric modification that incrementally incorporates new knowledge while
+      ensuring long-term memory persistence. It allows models to adapt to new information
+      and maintain proficiency in previous tasks by mitigating catastrophic forgetting,
+      typically through regularization-based methods or replay-based methods.
+    quality: 4.0
+    judge_note: Correctly identifies continual learning as incremental knowledge incorporation
+      while mitigating catastrophic forgetting, and mentions relevant approaches;
+      misses the detail about expensive gradient-based retraining and the specific
+      learning strategies (task/class/domain incremental).
+  Q14:
+    text: What is multi-source memory and what challenges does it introduce?
+    type: WHAT
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: 2505.00675v3/CKU-0002
+      pool: cku
+      score: 0.8422
+    - id: Survey_of_Memory_SSRN/CKU-0041
+      pool: cku
+      score: 0.8029
+    - id: 2505.00675v3/CKU-0013
+      pool: cku
+      score: 0.8024
+    - id: SET-14
+      pool: reports
+      score: 0.6427
+    - id: SET-90
+      pool: reports
+      score: 0.6269
+    - id: SET-93
+      pool: reports
+      score: 0.626
+    - id: 2505.00675v3/OKU-0006
+      pool: oku
+      score: 0.5867
+    - id: 2505.00675v3/ECKU-0002
+      pool: ecku
+      score: 0.5136
+    - id: 2505.00675v3/OKU-0057
+      pool: oku
+      score: 0.5064
+    - id: 2512.13564v2/OKU-0030
+      pool: oku
+      score: 0.5041
+    coherence: 0.6454
+    context_tokens: 191
+    answer: "Multi-source memory is the ability of AI systems to integrate and reason\
+      \ over information from multiple distinct sources, combining structured data\
+      \ (such as knowledge graphs and tables) with unstructured multi-modal content\
+      \ (including videos, images, audio, and text). \n\nIt introduces substantial\
+      \ complexity in processing diverse modalities simultaneously, specifically creating\
+      \ technical challenges in integrating parameterized memories with external knowledge\
+      \ and unifying these various sources into coherent storable representations."
+    quality: 3.0
+    judge_note: Captures the multi-modal integration aspect but misses key challenges
+      like aligning heterogeneous data streams, short-term compactness vs long-term
+      traceability, and multi-agent concerns (concurrency, provenance, access control).
+  Q15:
+    text: Why does context window saturation cause performance degradation in LLM
+      agents?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: Survey_of_Memory_SSRN/CKU-0005
+      pool: cku
+      score: 0.9141
+    - id: 2602.19320v2/CKU-0013
+      pool: cku
+      score: 0.9093
+    - id: 2602.19320v2/CKU-0002
+      pool: cku
+      score: 0.8708
+    - id: SET-68
+      pool: reports
+      score: 0.6894
+    - id: SET-52
+      pool: reports
+      score: 0.6666
+    - id: SET-115
+      pool: reports
+      score: 0.6515
+    - id: 2602.19320v2/OKU-0006
+      pool: oku
+      score: 0.5606
+    - id: 2602.05665v1/ECKU-0029
+      pool: ecku
+      score: 0.5596
+    - id: 2602.19320v2/ECKU-0010
+      pool: ecku
+      score: 0.5554
+    - id: 2505.00675v3/OKU-0052
+      pool: oku
+      score: 0.547
+    coherence: 0.6924
+    context_tokens: 152
+    answer: Context window saturation causes performance degradation because it limits
+      the model's ability to access and integrate relevant data from the full interaction
+      history, leading to omitted critical details and incomplete or inaccurate inferences.
+      Furthermore, excessive resident text can lead to attentional dilution and degrade
+      computational budgets, impairing the agent's ability to effectively utilize
+      available information.
+    quality: 3.0
+    judge_note: Captures some correct aspects (inability to access full history, performance
+      degradation) but misses the key architectural points about persistent external
+      memory systems, retrieval bottlenecks, and the fundamental conflict between
+      LLM limitations and agent memory requirements.
+  Q16:
+    text: Why does memory consolidation improve long-term agent performance?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: 2505.00675v3/CKU-0010
+      pool: cku
+      score: 0.8956
+    - id: 2602.05665v1/CKU-0006
+      pool: cku
+      score: 0.8607
+    - id: 2603.07670v1/CKU-0053
+      pool: cku
+      score: 0.8572
+    - id: SET-122
+      pool: reports
+      score: 0.7538
+    - id: SET-87
+      pool: reports
+      score: 0.7454
+    - id: SET-85
+      pool: reports
+      score: 0.7311
+    - id: 2602.05665v1/OKU-0060
+      pool: oku
+      score: 0.5659
+    - id: 2602.05665v1/OKU-0012
+      pool: oku
+      score: 0.5534
+    - id: 2602.05665v1/ECKU-0010
+      pool: ecku
+      score: 0.5526
+    - id: 2505.00675v3/ECKU-0006
+      pool: ecku
+      score: 0.5357
+    coherence: 0.7051
+    context_tokens: 194
+    answer: Memory consolidation improves long-term agent performance by transforming
+      short-term context into durable representations, which enables knowledge persistence,
+      generalization, and an extended temporal memory horizon. This process creates
+      a densely connected knowledge web that enhances retrieval efficiency, logical
+      consistency, and the persistent retention of contextual, episodic, and semantic
+      memory. Additionally, by refining and reorganizing the memory graph, consolidation
+      prevents performance degradation caused by retrieval errors and the accumulation
+      of outdated or irrelevant information that would otherwise overwhelm system
+      resources.
+    quality: 4.0
+    judge_note: Covers key mechanisms (transformation of transient to durable knowledge,
+      persistence, generalization, retrieval efficiency) and temporal continuity,
+      but lacks specific mention of procedural memory and action sequence reuse, and
+      the consolidation stages (local/cluster/global) from the reference.
+  Q18:
+    text: Why does forgetting improve memory efficiency in AI systems?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: 2512.13564v2/CKU-0045
+      pool: cku
+      score: 0.8915
+    - id: 2603.07670v1/CKU-0002
+      pool: cku
+      score: 0.8425
+    - id: 2603.07670v1/CKU-0059
+      pool: cku
+      score: 0.8401
+    - id: SET-119
+      pool: reports
+      score: 0.7304
+    - id: SET-73
+      pool: reports
+      score: 0.7273
+    - id: SET-45
+      pool: reports
+      score: 0.7129
+    - id: Survey_of_Memory_SSRN/OKU-0020
+      pool: oku
+      score: 0.5908
+    - id: 2505.00675v3/OKU-0025
+      pool: oku
+      score: 0.5574
+    - id: 2512.13564v2/ECKU-0030
+      pool: ecku
+      score: 0.5568
+    - id: Survey_of_Memory_SSRN/OKU-0037
+      pool: oku
+      score: 0.5548
+    coherence: 0.7005
+    context_tokens: 175
+    answer: Forgetting improves memory efficiency by selectively removing irrelevant,
+      redundant, outdated, or low-value information to prevent knowledge overload.
+      By using mechanisms such as time-based decay, importance-driven scoring, and
+      frequency-based forgetting (e.g., LFU, LRU), the system discards obsolete entries
+      while retaining high-value memories. This optimizes storage efficiency and increases
+      capacity, freeing up space for new, pertinent knowledge necessary for adaptability
+      and performance.
+    quality: 4.0
+    judge_note: Covers the core concepts well including frequency-based forgetting,
+      importance-driven approaches, and storage efficiency, but lacks detail on heat-based
+      strategies and the dynamic equilibrium between storage capacity and retrieval
+      performance mentioned in the reference.
+  Q20:
+    text: Why does merging multi-source memory without conflict checks cause hallucinations?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: 2602.05665v1/CKU-0087
+      pool: cku
+      score: 0.8306
+    - id: 2505.00675v3/CKU-0013
+      pool: cku
+      score: 0.777
+    - id: 2603.07670v1/CKU-0087
+      pool: cku
+      score: 0.7668
+    - id: SET-19
+      pool: reports
+      score: 0.6164
+    - id: SET-72
+      pool: reports
+      score: 0.6119
+    - id: SET-106
+      pool: reports
+      score: 0.6009
+    - id: 2505.00675v3/ECKU-0010
+      pool: ecku
+      score: 0.5394
+    - id: 2505.00675v3/OKU-0014
+      pool: oku
+      score: 0.5315
+    - id: 2512.13564v2/OKU-0064
+      pool: oku
+      score: 0.5111
+    - id: 2602.05665v1/OKU-0074
+      pool: oku
+      score: 0.5016
+    coherence: 0.6287
+    context_tokens: 157
+    answer: Merging multi-source memory without conflict checks causes hallucinations
+      by creating memory conflicts—inconsistencies or contradictions that occur when
+      retrieved content and parametric memory are integrated without consistency verification
+      or source attribution. This lack of verification allows the agent to rely on
+      unverified, unstable, or conflicting information, leading to error propagation
+      during retrieval. These unresolved contradictions ultimately degrade information
+      generation, resulting in factual inaccuracies and the production of false or
+      misleading information.
+    quality: 4.0
+    judge_note: Correctly identifies that unresolved contradictions from multiple
+      sources cause hallucinations, though it introduces 'parametric memory' and 'source
+      attribution' concepts not in the reference, and misses the specific point about
+      information silos and redundant storage from isolated memory models.
+  Q22:
+    text: Why does long-term memory enable continuity and personalisation in AI agents?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: 2602.05665v1/CKU-0014
+      pool: cku
+      score: 0.8878
+    - id: 2602.05665v1/CKU-0088
+      pool: cku
+      score: 0.8698
+    - id: 2602.05665v1/CKU-0105
+      pool: cku
+      score: 0.866
+    - id: SET-78
+      pool: reports
+      score: 0.7799
+    - id: SET-42
+      pool: reports
+      score: 0.7583
+    - id: SET-2
+      pool: reports
+      score: 0.7508
+    - id: Survey_of_Memory_SSRN/OKU-0037
+      pool: oku
+      score: 0.5652
+    - id: 2505.00675v3/OKU-0028
+      pool: oku
+      score: 0.5511
+    - id: Survey_of_Memory_SSRN/ECKU-0018
+      pool: ecku
+      score: 0.5492
+    - id: Survey_of_Memory_SSRN/OKU-0009
+      pool: oku
+      score: 0.5449
+    coherence: 0.7123
+    context_tokens: 173
+    answer: Long-term memory enables continuity and personalisation by storing persistent
+      information across sessions—such as user preferences, historical interactions,
+      learned patterns, and accumulated knowledge. This provides a stable repository
+      that allows agents to maintain coherent dialogues, refine behavior based on
+      past experiences and evolving contexts, and maintain user-specific profiles
+      to ensure tailored responses.
+    quality: 4.0
+    judge_note: Captures the core ideas of persistent storage, user profiles, and
+      tailored responses, but omits the contrast with stateless systems lacking temporal
+      continuity and the abstraction mechanisms for persona coherence.
+  Q23:
+    text: Why does parametric memory provide more stable reasoning than contextual
+      memory?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: 2505.00675v3/CKU-0005
+      pool: cku
+      score: 0.9202
+    - id: 2505.00675v3/CKU-0019
+      pool: cku
+      score: 0.9026
+    - id: 2603.07670v1/CKU-0050
+      pool: cku
+      score: 0.8739
+    - id: SET-52
+      pool: reports
+      score: 0.7417
+    - id: SET-3
+      pool: reports
+      score: 0.7271
+    - id: SET-72
+      pool: reports
+      score: 0.7223
+    - id: 2505.00675v3/OKU-0019
+      pool: oku
+      score: 0.6003
+    - id: 2505.00675v3/OKU-0001
+      pool: oku
+      score: 0.573
+    - id: 2505.00675v3/ECKU-0013
+      pool: ecku
+      score: 0.5684
+    - id: 2505.00675v3/ECKU-0034
+      pool: ecku
+      score: 0.5623
+    coherence: 0.7192
+    context_tokens: 172
+    answer: Parametric memory provides more stable reasoning because it stores knowledge
+      implicitly within model weights, which allows for seamless integration and fast,
+      context-free retrieval that is tightly coupled with the agent's processing.
+      Unlike non-parametric memory—which can lead to ignored or inconsistent retrieval
+      from external stores—parametric memory can be dynamically adapted through continual
+      learning, editing, and unlearning to maintain consistency and reliability over
+      time.
+    quality: 3.0
+    judge_note: Captures the core idea of knowledge stored in weights enabling stable
+      retrieval, but incorrectly claims parametric memory 'can be dynamically adapted
+      through continual learning' when the reference emphasizes this is actually a
+      weakness (catastrophic forgetting, expensive gradient updates), and misses the
+      key point about no external retrieval dependency.
+  Q24:
+    text: Why does memory compression lead to performance degradation?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: 2603.07670v1/CKU-0109
+      pool: cku
+      score: 0.8289
+    - id: 2603.07670v1/CKU-0053
+      pool: cku
+      score: 0.8078
+    - id: 2602.05665v1/CKU-0092
+      pool: cku
+      score: 0.776
+    - id: SET-61
+      pool: reports
+      score: 0.6238
+    - id: SET-122
+      pool: reports
+      score: 0.6127
+    - id: SET-52
+      pool: reports
+      score: 0.6096
+    - id: 2602.05665v1/OKU-0100
+      pool: oku
+      score: 0.5357
+    - id: 2603.07670v1/ECKU-0059
+      pool: ecku
+      score: 0.5112
+    - id: 2603.07670v1/OKU-0118
+      pool: oku
+      score: 0.5104
+    - id: 2602.05665v1/ECKU-0066
+      pool: ecku
+      score: 0.4945
+    coherence: 0.6311
+    context_tokens: 136
+    answer: Memory compression leads to performance degradation because aggressive
+      strategies (such as rolling summaries and hierarchical condensation) silently
+      discard low-frequency details during each pass. Over multiple cycles, these
+      critical details are replaced by generic versions, resulting in a loss of memory
+      fidelity that removes information essential for correct decision-making, especially
+      in edge cases.
+    quality: 4.0
+    judge_note: Correctly identifies information loss as the core mechanism, with
+      valid specific examples, but focuses narrowly on multi-cycle compression artifacts
+      rather than the general trade-off between input size reduction and context fidelity
+      described in the reference.
+  Q25:
+    text: Why does cross-textual integration of multi-source memory enable deeper
+      reasoning?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: 2505.00675v3/CKU-0013
+      pool: cku
+      score: 0.878
+    - id: 2512.13564v2/CKU-0004
+      pool: cku
+      score: 0.8683
+    - id: 2505.00675v3/CKU-0002
+      pool: cku
+      score: 0.8354
+    - id: SET-19
+      pool: reports
+      score: 0.666
+    - id: SET-14
+      pool: reports
+      score: 0.6624
+    - id: SET-107
+      pool: reports
+      score: 0.6487
+    - id: 2505.00675v3/ECKU-0017
+      pool: ecku
+      score: 0.5497
+    - id: 2505.00675v3/OKU-0006
+      pool: oku
+      score: 0.5466
+    - id: 2505.00675v3/OKU-0056
+      pool: oku
+      score: 0.5334
+    - id: 2512.13564v2/ECKU-0004
+      pool: ecku
+      score: 0.5264
+    coherence: 0.6715
+    context_tokens: 167
+    answer: Cross-textual integration enables deeper reasoning by combining unstructured
+      textual and modal sources with structured data, such as tables and knowledge
+      graphs, to produce responses that are factually and semantically consistent.
+      This is achieved through mechanisms like multi-step conflict resolution and
+      epistemic calibration, which resolve contradictions between diverse internal
+      parameters and external knowledge bases to ground reasoning in a broader context.
+    quality: 3.0
+    judge_note: Captures some relevant ideas (combining heterogeneous sources, conflict
+      resolution, grounding reasoning) but misses key mechanisms like early/global
+      fusion, reference resolution, memory continuity, long-term traceability, and
+      cross-task planning that are central to the reference answer.
+  Q27:
+    text: Why does the advancement of LLMs lead to a surge in memory-related publications?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: 2602.05665v1/CKU-0131
+      pool: cku
+      score: 0.8275
+    - id: 2602.05665v1/CKU-0088
+      pool: cku
+      score: 0.7947
+    - id: 2505.00675v3/CKU-0003
+      pool: cku
+      score: 0.7946
+    - id: SET-94
+      pool: reports
+      score: 0.7565
+    - id: SET-116
+      pool: reports
+      score: 0.7563
+    - id: SET-48
+      pool: reports
+      score: 0.7545
+    - id: 2602.05665v1/ECKU-0083
+      pool: ecku
+      score: 0.5241
+    - id: 2603.07670v1/ECKU-0029
+      pool: ecku
+      score: 0.497
+    - id: 2603.07670v1/ECKU-0026
+      pool: ecku
+      score: 0.4943
+    - id: 2603.07670v1/OKU-0010
+      pool: oku
+      score: 0.3757
+    coherence: 0.6575
+    context_tokens: 241
+    answer: The surge in memory-related publications is driven by the need for more
+      advanced and efficient LLM agent systems capable of overcoming challenges in
+      personalized interaction, self-evolution, long-term knowledge retention, and
+      multi-step reasoning. This research is further motivated by the limitations
+      of RAG-augmented LLMs (which struggle with temporal and causal dynamics) and
+      linear memory (which degrades multi-step reasoning and structured queries).
+    quality: 3.0
+    judge_note: The candidate identifies relevant motivations (personalization, long-term
+      retention, multi-step reasoning, RAG limitations) but misses the core explanation
+      about LLMs being stateless/isolated per interaction and the transition from
+      single-task to continuous adaptation in dynamic environments, which is the primary
+      driver in the reference.
+  Q28:
+    text: Why does reliance on RAG and long context windows create diminishing signal-to-noise
+      ratio?
+    type: WHY
+    profile_type: MECHANISTIC
+    retrieved:
+    - id: 2505.00675v3/CKU-0033
+      pool: cku
+      score: 0.8257
+    - id: 2603.07670v1/CKU-0054
+      pool: cku
+      score: 0.8091
+    - id: 2603.07670v1/CKU-0085
+      pool: cku
+      score: 0.7973
+    - id: SET-68
+      pool: reports
+      score: 0.6223
+    - id: SET-115
+      pool: reports
+      score: 0.5704
+    - id: 2505.00675v3/ECKU-0026
+      pool: ecku
+      score: 0.5631
+    - id: SET-52
+      pool: reports
+      score: 0.5626
+    - id: 2603.07670v1/ECKU-0016
+      pool: ecku
+      score: 0.5037
+    - id: 2505.00675v3/OKU-0052
+      pool: oku
+      score: 0.4916
+    - id: 2603.07670v1/ECKU-0029
+      pool: ecku
+      score: 0.4759
+    coherence: 0.6222
+    context_tokens: 195
+    answer: Reliance on RAG and long context windows diminishes the signal-to-noise
+      ratio by expanding the context window to include more information, which increases
+      the volume of redundant or irrelevant data alongside relevant signals.
+    quality: 3.0
+    judge_note: 'Captures the basic idea of noise increasing with more content, but
+      misses key aspects: finite context window limitations, retrieval bottlenecks,
+      semantic relevance matching failures, and the specific mechanism of long-term
+      experience accumulation overwhelming the system.'
+  Q30:
+    text: How confident is the literature that human short-term memory holds about
+      four meaningful chunks?
+    type: HOW-SURE
+    profile_type: EPISTEMIC
+    retrieved:
+    - id: 2602.05665v1/ECKU-0084
+      pool: ecku
+      score: 0.7742
+    - id: 2512.13564v2/ECKU-0030
+      pool: ecku
+      score: 0.7534
+    - id: 2512.13564v2/ECKU-0009
+      pool: ecku
+      score: 0.7412
+    - id: SET-8
+      pool: reports
+      score: 0.6871
+    - id: SET-42
+      pool: reports
+      score: 0.6671
+    - id: SET-112
+      pool: reports
+      score: 0.6617
+    - id: 2602.05665v1/OKU-0016
+      pool: oku
+      score: 0.448
+    - id: 2602.05665v1/CKU-0011
+      pool: cku
+      score: 0.4291
+    - id: 2602.05665v1/OKU-0075
+      pool: oku
+      score: 0.4236
+    - id: 2602.05665v1/OKU-0129
+      pool: oku
+      score: 0.4159
+    coherence: 0.6001
+    context_tokens: 1558
+    answer: 'Based on the provided sources, there is no mention of "human short-term
+      memory" or the specific claim that it "holds about four meaningful chunks."
+      The sources focus exclusively on AI agent memory architectures (e.g., volatile
+      buffers, parametric memory, and graph-based systems).
+
+
+      **Confidence Qualifications:**
+
+      *   No relations, epistemic confidence levels, or bases are provided regarding
+      human cognitive limits or chunking.
+
+
+      **Overall Verdict:**
+
+      The evidence is **non-existent**. The sources do not contain information regarding
+      human memory capacity.'
+    quality: 1.0
+    judge_note: The candidate claims no relevant information exists and admits ignorance,
+      directly contradicting the reference which states strong confidence grounded
+      in the Atkinson-Shiffrin model.
+  Q31:
+    text: How strong is the evidence that long-term memory will remain a core capability
+      of foundation models?
+    type: HOW-SURE
+    profile_type: EPISTEMIC
+    retrieved:
+    - id: 2603.07670v1/ECKU-0026
+      pool: ecku
+      score: 0.8342
+    - id: 2505.00675v3/ECKU-0001
+      pool: ecku
+      score: 0.834
+    - id: 2603.07670v1/ECKU-0062
+      pool: ecku
+      score: 0.8204
+    - id: SET-78
+      pool: reports
+      score: 0.7432
+    - id: SET-94
+      pool: reports
+      score: 0.7261
+    - id: SET-2
+      pool: reports
+      score: 0.7192
+    - id: 2602.05665v1/OKU-0075
+      pool: oku
+      score: 0.4666
+    - id: 2505.00675v3/OKU-0018
+      pool: oku
+      score: 0.4625
+    - id: 2505.00675v3/CKU-0002
+      pool: cku
+      score: 0.4514
+    - id: 2505.00675v3/CKU-0018
+      pool: cku
+      score: 0.4461
+    coherence: 0.6504
+    context_tokens: 1739
+    answer: "Based on the provided sources, here are the enumerated confidence qualifications\
+      \ regarding AI agent memory capabilities:\n\n**1. Epistemic Confidence: \"Suggests\"\
+      \ (Lower/Hypothetical Strength)**\n*   **Relation:** Accurate modeling of memory\
+      \ systems $\\rightarrow$ very long-term conversational memory. (**Basis:** Integration\
+      \ of Ebbinghaus curves, hierarchical virtual context, and policy-learned management;\
+      \ benchmarks LoCoMo and MemoryArena). [ECKU-0026]\n*   **Relation:** Long-context\
+      \ memory $\\rightarrow$ long-term memory. (**Basis:** Consolidation and indexing\
+      \ processes in LLM agents; hedged by stability/adaptability challenges). [ECKU-0001]\n\
+      *   **Relation:** Foundation model for memory control $\\rightarrow$ general\
+      \ competence in memory operations. (**Basis:** Analogy to instruction-tuned\
+      \ LLMs; noted as currently \"unrealized\" due to daunting data requirements).\
+      \ [ECKU-0062]\n*   **Relation:** Memory provenance tracking and agent-computer\
+      \ interfaces $\\rightarrow$ long-range understanding. (**Basis:** General evidence\
+      \ in cluster SET-78). [REPORTS — SET-78]\n*   **Relation:** Selective forgetting\
+      \ policies $\\rightarrow$ long-term utility maximization. (**Basis:** Proposed\
+      \ mechanism in cluster SET-78). [REPORTS — SET-78]\n*   **Relation:** Session-aware\
+      \ updates $\\rightarrow$ learned memory control. (**Basis:** General evidence\
+      \ in cluster SET-94). [REPORTS — SET-94]\n*   **Relation:** Flexible memory\
+      \ $\\rightarrow$ enhanced personalization and retrieval performance (though\
+      \ may degrade reflection grounding). (**Basis:** General data in cluster SET-2).\
+      \ [REPORTS — SET-2]\n\n**2. Epistemic Confidence: \"Established\" (Higher/Firm\
+      \ Strength)**\n*   **Relation:** Lifelong learning and token-level memory $\\\
+      rightarrow$ persistent long-term memory. (**Basis:** Cluster SET-78). [REPORTS\
+      \ — SET-78]\n*   **Relation:** Dynamic memory management and internal parametric\
+      \ memory $\\rightarrow$ long-range adaptation. (**Basis:** Cluster SET-78).\
+      \ [REPORTS — SET-78]\n*   **Relation:** Semantic clustering $\\rightarrow$ creation\
+      \ of representational structures. (**Basis:** Cluster SET-78). [REPORTS — SET-78]\n\
+      *   **Relation:** Lifelong learning, parametric memory, and token-level memory\
+      \ $\\rightarrow$ persistent long-term memory and knowledge persistence. (**Basis:**\
+      \ Cluster SET-94). [REPORTS — SET-94]\n*   **Relation:** Semantic and structured\
+      \ retrieval $\\rightarrow$ Knowledge Memory. (**Basis:** Cluster SET-94). [REPORTS\
+      \ — SET-94]\n*   **Relation:** Session-aware memory updates $\\rightarrow$ persistent\
+      \ cross-session storage and retrieval performance. (**Basis:** Cluster SET-2).\
+      \ [REPORTS — SET-2]\n*   **Relation:** Lifelong learning $\\rightarrow$ maintaining\
+      \ persistent long-term memory (via mitigating catastrophic forgetting). (**Basis:**\
+      \ Cluster SET-2). [REPORTS — SET-2]\n*   **Relation:** Lack of cross-session\
+      \ continuity/persistent long-term memory $\\rightarrow$ degrades system efficiency\
+      \ and leads to memory drift. (**Basis:** Cluster SET-2). [REPORTS — SET-2]\n\
+      *   **Relation:** Multi-source memory $\\rightarrow$ long-term memory. (**Basis:**\
+      \ Integration of structured/unstructured info via consolidation and indexing).\
+      \ [CKU-0002]\n*   **Relation:** No persistent long-term memory $\\rightarrow$\
+      \ degrades efficiency / reliability. (**Basis:** Prevention of cross-session\
+      \ continuity and personalization). [CKU-0018]\n\n***\n\n**Overall Verdict on\
+      \ Strength of Evidence**\nThe evidence is **strong regarding the necessity and\
+      \ functional components** of long-term memory, but **speculative regarding its\
+      \ future implementation as a generalized foundation model capability**. \n\n\
+      There is \"established\" evidence that persistent long-term memory is critical\
+      \ for efficiency and reliability, and that specific mechanisms (lifelong learning,\
+      \ parametric memory, multi-source integration) enable it. However, the evidence\
+      \ that these will be integrated into a general \"foundation model for memory\
+      \ control\" is thin; this specific relation is only \"suggested\" and explicitly\
+      \ described as \"unrealized\" due to daunting training data requirements [ECKU-0062]."
+    quality: 3.0
+    judge_note: The candidate correctly identifies that evidence is strong for long-term
+      memory's necessity but adds nuance about implementation uncertainty; however,
+      it misses the specific reference points (ChatGPT's 2024 Memory feature launch
+      and the architectural argument about finite context windows) that the reference
+      answer uses to establish the strength of evidence, and the verbose format obscures
+      the core conclusion.
+  Q33:
+    text: How well do state-of-the-art models perform on memory retrieval benchmarks?
+    type: HOW-SURE
+    profile_type: EPISTEMIC
+    retrieved:
+    - id: SET-52
+      pool: reports
+      score: 0.8676
+    - id: SET-7
+      pool: reports
+      score: 0.848
+    - id: SET-69
+      pool: reports
+      score: 0.8459
+    - id: 2603.07670v1/ECKU-0072
+      pool: ecku
+      score: 0.8364
+    - id: 2603.07670v1/ECKU-0058
+      pool: ecku
+      score: 0.7924
+    - id: 2505.00675v3/ECKU-0034
+      pool: ecku
+      score: 0.7719
+    - id: 2603.07670v1/CKU-0036
+      pool: cku
+      score: 0.4719
+    - id: 2602.19320v2/CKU-0010
+      pool: cku
+      score: 0.4268
+    - id: 2512.13564v2/CKU-0046
+      pool: cku
+      score: 0.4256
+    - id: 2602.19320v2/OKU-0008
+      pool: oku
+      score: 0.2941
+    coherence: 0.6581
+    context_tokens: 1633
+    answer: "Based on the provided sources, here are the confidence qualifications\
+      \ for every relation mentioned:\n\n**Confidence Qualifications**\n\n*   **Established\
+      \ (High Confidence)**\n    *   Parametric memory $\\rightarrow$ knowledge persistence,\
+      \ consolidation, and adaptive retrieval [SET-52]\n    *   Post-retrieval processing\
+      \ $\\rightarrow$ enhances retrieval performance [SET-52, SET-7]\n    *   Generative\
+      \ memory $\\rightarrow$ degrades benchmark scalability [SET-52]\n    *   Session-aware\
+      \ memory updates $\\rightarrow$ improve retrieval performance and mitigate benchmark\
+      \ saturation effects [SET-52, SET-7]\n    *   Memory retrieval $\\rightarrow$\
+      \ enables response correctness [SET-7, SET-69]\n    *   Poor memory storage/lack\
+      \ of temporal perception/insufficient retrieval performance $\\rightarrow$ degrades\
+      \ retrieval errors [SET-7, SET-69]\n    *   Session-aware updates $\\rightarrow$\
+      \ enable retrieval [SET-7]\n    *   Semantic retrieval $\\rightarrow$ supports\
+      \ knowledge memory [SET-7]\n    *   Hybrid-source retrieval $\\rightarrow$ improves\
+      \ retrieval performance and ensures comprehensive coverage [SET-69]\n    * \
+      \  Structured and semantic retrieval $\\rightarrow$ enable formation of knowledge\
+      \ memory [SET-69]\n    *   Retrieval from a 2-trillion-token corpus $\\rightarrow$\
+      \ enables model performance on benchmarks (specifically for 7.5B models) [CKU-0036]\n\
+      \    *   Benchmark saturation effects $\\rightarrow$ degrades performance variability\
+      \ [CKU-0010]\n    *   Memory retrieval $\\rightarrow$ enables reasoning accuracy\
+      \ [CKU-0046]\n\n*   **Supports (Moderate Confidence)**\n    *   Sparse retrieval\
+      \ $\\rightarrow$ enables memory efficiency [ECKU-0058]\n    *   Multi-round\
+      \ retrieval $\\rightarrow$ cause memory drift [SET-7]\n    *   Reinforcement\
+      \ learning-based operators $\\rightarrow$ enhance overall retrieval performance\
+      \ [SET-7]\n\n*   **Suggests (Low/Preliminary Confidence)**\n    *   Memory compression\
+      \ techniques $\\rightarrow$ enable better benchmark scalability [SET-52]\n \
+      \   *   Retrieval strategies $\\rightarrow$ improve system efficiency and multimodal\
+      \ summarization [SET-7]\n    *   Semantic retrieval $\\rightarrow$ degrades\
+      \ multi-step reasoning and memory lookup [SET-69]\n    *   7.5B-parameter model\
+      \ (with 2T token corpus) $\\rightarrow$ enables performance on 10/16 benchmarks\
+      \ [ECKU-0072]\n    *   Parametric memory retrieval $\\rightarrow$ enables selective\
+      \ knowledge retrieval [ECKU-0034]\n\n**Overall Verdict**\nThe evidence regarding\
+      \ the *mechanisms* of memory retrieval (e.g., post-retrieval processing, hybrid-source\
+      \ strategies) is **strong**, with many relations marked as \"established.\"\
+      \ However, evidence regarding the actual *performance levels* of state-of-the-art\
+      \ models on benchmarks is **thin**. \n\nThe sources provide specific data for\
+      \ only one model configuration (a 7.5B-parameter model using a 2-trillion-token\
+      \ corpus), and even this is qualified as \"suggests\" in the ECKU source. Furthermore,\
+      \ there is significant evidence that benchmark results are currently unreliable\
+      \ due to \"benchmark saturation effects,\" which degrade performance variability\
+      \ and make it difficult to isolate the actual value of memory systems."
+    quality: 2.0
+    judge_note: The candidate answer is largely a structured list of memory retrieval
+      mechanisms and confidence qualifications that doesn't directly address how well
+      state-of-the-art models perform on benchmarks; it misses key reference points
+      like Mem-0g, ENGRAM, SELF-PARAM, and the lack of unified assessment criteria,
+      providing only tangential overlap with the reference answer.
+  Q35:
+    text: How strong is the evidence that KV cache storage optimisation methods preserve
+      performance?
+    type: HOW-SURE
+    profile_type: EPISTEMIC
+    retrieved:
+    - id: Survey_of_Memory_SSRN/ECKU-0001
+      pool: ecku
+      score: 0.8002
+    - id: SET-116
+      pool: reports
+      score: 0.799
+    - id: 2512.13564v2/ECKU-0013
+      pool: ecku
+      score: 0.7787
+    - id: SET-52
+      pool: reports
+      score: 0.7738
+    - id: SET-85
+      pool: reports
+      score: 0.7661
+    - id: 2603.07670v1/ECKU-0047
+      pool: ecku
+      score: 0.7561
+    - id: 2505.00675v3/CKU-0034
+      pool: cku
+      score: 0.4036
+    - id: 2602.05665v1/CKU-0092
+      pool: cku
+      score: 0.4015
+    - id: 2512.13564v2/CKU-0045
+      pool: cku
+      score: 0.3988
+    - id: 2505.00675v3/OKU-0027
+      pool: oku
+      score: 0.2716
+    coherence: 0.6149
+    context_tokens: 1633
+    answer: "Based on the provided sources, here are the enumerated confidence qualifications\
+      \ regarding memory and KV cache mechanisms:\n\n**1. Epistemic Confidence: \"\
+      Established\" (High)**\n*   **Long-context dependency $\\rightarrow$ degrades\
+      \ computational costs:** Based on quadratic growth in memory requirements for\
+      \ KV cache storage and the \"lost-in-the-middle\" phenomenon [CKU-0034].\n*\
+      \   **Memory system complexity $\\rightarrow$ degrades performance:** Based\
+      \ on the ENGRAM project showing simpler structures can achieve comparable performance\
+      \ to complex ones [CKU-0092].\n*   **Memory forgetting $\\rightarrow$ enables\
+      \ storage efficiency:** Based on frequency, importance, and time-based decay\
+      \ techniques [CKU-0045].\n*   **Linear memory $\\rightarrow$ degrades multi-step\
+      \ reasoning/structured queries** [REPORTS — SET-116].\n*   **Semantic clustering\
+      \ $\\rightarrow$ enables long-term reasoning beyond context window** [REPORTS\
+      \ — SET-116].\n*   **Post-retrieval processing/hybrid-source retrieval $\\rightarrow$\
+      \ enables retrieval performance** [REPORTS — SET-116, SET-52].\n*   **Generative\
+      \ memory $\\rightarrow$ degrades benchmark scalability** [REPORTS — SET-116,\
+      \ SET-52].\n*   **Parametric memory $\\rightarrow$ enables knowledge persistence/consolidation/adaptive\
+      \ retrieval** [REPORTS — SET-52].\n*   **Session-aware memory updates $\\rightarrow$\
+      \ improve retrieval performance/mitigate benchmark saturation** [REPORTS — SET-52].\n\
+      *   **Memory Consolidation $\\rightarrow$ enables knowledge persistence/generalization**\
+      \ [REPORTS — SET-85].\n*   **Token-level Memory $\\rightarrow$ provides foundation\
+      \ for persistent long-term memory/cross-session coherence** [REPORTS — SET-85].\n\
+      *   **Poor maintenance of Memory Storage $\\rightarrow$ degrades system performance\
+      \ (retrieval errors)** [REPORTS — SET-85].\n\n**2. Epistemic Confidence: \"\
+      Suggests\" / \"Potentially\" (Medium/Low)**\n*   **KV Cache $\\rightarrow$ enables\
+      \ autoregressive generation:** Based on efficient storage/retrieval of intermediate\
+      \ hidden states [ECKU-0001].\n*   **Reuse-type latent memory $\\rightarrow$\
+      \ degrades memory consumption:** Based on raw KV caches growing rapidly with\
+      \ context length [ECKU-0013].\n*   **Cache layers for high-frequency records\
+      \ $\\rightarrow$ enables improved retrieval efficiency:** Based on reducing\
+      \ access to slower systems [ECKU-0047].\n*   **Memory compression techniques\
+      \ $\\rightarrow$ improve benchmark scalability:** Mentioned as evidence in [REPORTS\
+      \ — SET-116] and [REPORTS — SET-52].\n*   **Memory provenance tracking $\\rightarrow$\
+      \ potentially enables long-range understanding** [REPORTS — SET-116].\n*   **Cache\
+      \ layers $\\rightarrow$ may improve retrieval performance** [REPORTS — SET-85].\n\
+      *   **Retrieval-augmented memory stores $\\rightarrow$ could enable dynamic\
+      \ schema learning** [REPORTS — SET-85].\n\n**Overall Verdict on Evidence Strength:**\n\
+      The evidence specifically regarding whether KV cache storage optimization methods\
+      \ **preserve performance** is **thin**. \n\nWhile the sources establish that\
+      \ raw KV caches increase computational costs [CKU-0034] and degrade memory consumption\
+      \ [ECKU-0013], and they mention \"Prompt-based memory operations\" (such as\
+      \ KV cache eviction) to optimize utilization [OKU-0027], there is no explicit\
+      \ evidence or confidence qualification stating that these specific optimizations\
+      \ *preserve* performance. The sources focus on the *necessity* of optimization\
+      \ to avoid degradation, rather than confirming the *preservation* of performance\
+      \ levels after such optimizations are applied."
+    quality: 2.0
+    judge_note: The candidate answer fails to address the core question about evidence
+      strength for KV cache optimization preserving performance, instead providing
+      a broad taxonomy of memory mechanisms. It misses the key reference points about
+      latent representation compression showing strong evidence of competitive performance
+      and graph-based memory showing modest gains, and its 'overall verdict' incorrectly
+      claims evidence is 'thin' when the reference indicates moderate to strong evidence
+      exists.
+  Q39:
+    text: How reliable is the claim that fusion methods in multi-modal memory coordination
+      improve cross-modal integration?
+    type: HOW-SURE
+    profile_type: EPISTEMIC
+    retrieved:
+    - id: 2505.00675v3/ECKU-0032
+      pool: ecku
+      score: 0.8621
+    - id: 2505.00675v3/ECKU-0017
+      pool: ecku
+      score: 0.8498
+    - id: 2602.05665v1/ECKU-0074
+      pool: ecku
+      score: 0.8038
+    - id: SET-14
+      pool: reports
+      score: 0.6956
+    - id: SET-117
+      pool: reports
+      score: 0.6482
+    - id: SET-66
+      pool: reports
+      score: 0.647
+    - id: 2505.00675v3/OKU-0049
+      pool: oku
+      score: 0.4825
+    - id: 2505.00675v3/CKU-0046
+      pool: cku
+      score: 0.4518
+    - id: 2505.00675v3/CKU-0026
+      pool: cku
+      score: 0.4368
+    - id: 2505.00675v3/CKU-0027
+      pool: cku
+      score: 0.4359
+    coherence: 0.6313
+    context_tokens: 1584
+    answer: "Based on the provided sources, here are the enumerated confidence qualifications\
+      \ regarding the relations between multi-modal memory/coordination and its functional\
+      \ outcomes:\n\n**Confidence Qualifications**\n\n*   **[ECKU-0032]:** Multi-modal\
+      \ memory alignment $\\rightarrow$ effective retrieval and reasoning. \n    *\
+      \   **Confidence:** Suggests. \n    *   **Basis:** Integration of diverse modalities\
+      \ via fusion strategies (unified semantic projection, long-term cross-modal\
+      \ memory integration).\n*   **[ECKU-0017]:** Limited multimodal memory functions\
+      \ $\\rightarrow$ degrades integrated cross-modal reasoning. \n    *   **Confidence:**\
+      \ Suggests. \n    *   **Basis:** Reliance on similarity-based retrieval and\
+      \ lack of dynamic updates leading to hallucinations/inconsistencies.\n*   **[ECKU-0074]:**\
+      \ Memory synchronization mechanisms $\\rightarrow$ improved coordination efficiency.\
+      \ \n    *   **Confidence:** Suggests. \n    *   **Basis:** Ensuring a consistent,\
+      \ up-to-date view of memory state across agents/sessions to reduce conflicts.\n\
+      *   **[REPORTS — SET-14]:** \n    *   Hybrid multimodal memory $\\rightarrow$\
+      \ dynamic memory management (**Established**).\n    *   Multimodal memory $\\\
+      rightarrow$ supports self-representation (**Established**).\n    *   Multimodal\
+      \ memory $\\rightarrow$ degrades multi-modal coordination (**Suggests/Tentative**).\n\
+      *   **[REPORTS — SET-117]:** Multi-modal coordination $\\rightarrow$ enhance\
+      \ reasoning over retrieved content (**Suggests**).\n*   **[CKU-0046]:** Cross-modal\
+      \ information integration $\\rightarrow$ multi-hop reasoning capability. \n\
+      \    *   **Confidence:** Speculative. \n    *   **Basis:** Alignment and synthesis\
+      \ across modalities; noted that current fusion methods often lack reasoning-driven\
+      \ retrieval.\n*   **[CKU-0026]:** Frameworks $\\rightarrow$ multi-modal memory\
+      \ modules. \n    *   **Confidence:** Established. \n    *   **Basis:** Abstraction\
+      \ of complex processes into configurable pipelines.\n*   **[CKU-0027]:** Persistent\
+      \ memory modules $\\rightarrow$ multi-modal memory systems. \n    *   **Confidence:**\
+      \ Established. \n    *   **Basis:** Configurable pipelines supporting storage,\
+      \ retrieval, and adaptation across modalities.\n\n**Overall Verdict on Strength\
+      \ of Evidence**\n\nThe evidence for the specific claim that fusion methods improve\
+      \ cross-modal integration is **thin and contradictory**. \n\nWhile several sources\
+      \ link multi-modal alignment/integration to improved reasoning (ECKU-0032, CKU-0046)\
+      \ or coordination (REPORTS SET-117), these claims are qualified as \"suggests\"\
+      \ or \"speculative.\" Furthermore, the evidence is conflicted: [REPORTS — SET-14]\
+      \ explicitly notes that findings are tentative and suggests that multimodal\
+      \ memory may actually *degrade* multi-modal coordination. Additionally, [CKU-0046]\
+      \ and [ECKU-0032] both highlight significant current failures in fusion methods,\
+      \ such as a lack of reasoning-driven retrieval and struggles with dynamic updates.\
+      \ The only \"established\" evidence relates to the architectural frameworks\
+      \ used to build these systems (CKU-0026, CKU-0027), rather than the efficacy\
+      \ of the fusion methods themselves."
+    quality: 3.0
+    judge_note: The candidate correctly identifies that evidence is limited and qualified
+      (suggesting moderate reliability), but focuses on different sources and frameworks
+      rather than the specific Mem-0g graph-based fusion example from the reference;
+      it also characterizes evidence as 'thin and contradictory' which is somewhat
+      stronger than the reference's 'moderately reliable with incremental gains' conclusion.
